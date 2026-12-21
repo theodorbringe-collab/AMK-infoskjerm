@@ -1,0 +1,36 @@
+# Henter siste nyheter fra BA, BT og NRK Vestland hvert 10. minutt og lagrer overskriftene i nyheter.json,
+# som infoskjermen leser. (BA og BT kan ikke hentes direkte fra nettleseren, derfor gjør GitHub det.)
+name: Hent nyheter
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nyheter
+  cancel-in-progress: true
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Hent nyhetsstrømmer
+        run: python3 .github/hent_nyheter.py
+
+      - name: Lagre hvis noe er nytt
+        run: |
+          if git diff --quiet -- nyheter.json; then
+            echo "Ingen nye saker"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nyheter.json
+          git commit -m "Oppdaterte nyheter"
+          git push

@@ -21,6 +21,16 @@ html,body{margin:0;background:#EEF2F6;overflow:hidden;}
 .fane.aktiv{background:var(--cyan);border-color:var(--cyan);color:var(--navy);}
 .fremdrift{position:absolute;left:0;bottom:0;height:3px;background:var(--navy);opacity:0.5;width:0;animation:frem linear forwards;}
 @keyframes frem{to{width:100%;}}
+/* Nyheter: én kolonne per avis */
+.nyhetskol{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5vw;}
+.avis-hode{display:flex;align-items:center;gap:0.6em;padding:0.8em 1.2em;color:white;font-size:1.4em;font-weight:900;}
+.avis-hode.BA{background:#E30613;}.avis-hode.BT{background:#1F5FAD;}.avis-hode.NRK{background:#0B2545;}
+.avis-hode small{font-size:0.55em;font-weight:600;opacity:0.85;margin-left:auto;}
+.sak{display:flex;gap:0.8em;align-items:baseline;padding:0.7em 0;border-top:1px solid var(--kant);}
+.sak:first-child{border-top:0;}
+.sak-tid{font-weight:800;color:var(--dempet);font-variant-numeric:tabular-nums;min-width:2.8em;}
+.sak-tittel{font-weight:800;font-size:1.2em;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.sak.ny .sak-tid{color:#DC2626;}
 .fs-hint{position:fixed;z-index:10;left:50%;bottom:3vh;transform:translateX(-50%);background:rgba(11,37,69,0.92);color:white;
   font:800 clamp(14px,1.2vw,28px) system-ui,'Segoe UI',sans-serif;padding:0.7em 1.6em;border-radius:999px;box-shadow:0 4px 20px rgba(0,0,0,0.3);
   display:none;cursor:pointer;animation:puls 2s ease-in-out infinite;}
@@ -157,6 +167,11 @@ html,body{margin:0;background:#EEF2F6;overflow:hidden;}
         </section>
       </div>
     </section>
+    <!-- Siste nytt fra BA, BT og NRK Vestland (med i rulleringen når nyheter.json finnes) -->
+    <section class="visning" data-navn="Nyheter" id="vis-nyheter">
+      <div class="nyhetskol" id="nyhetskol"></div>
+      <div class="kilde" id="nyheter-tid">Overskrifter fra ba.no, bt.no og nrk.no/vestland</div>
+    </section>
   </main>
 </div>
 
@@ -217,7 +232,7 @@ klokke(); setInterval(klokke, 1000)
 const visninger = [...document.querySelectorAll('.visning')]
 const sek = Math.max(5, Number(q.get('sek')) || BYTT_SEK)
 let aktiv = 0, pause = false, timer = null
-const iBruk = () => visninger.filter(v => v.id !== 'vis-trafikk' || MELDINGER_URL)
+const iBruk = () => visninger.filter(v => (v.id !== 'vis-trafikk' || MELDINGER_URL) && (v.id !== 'vis-nyheter' || harNyheter))
 function vis(v) {
   aktiv = v
   visninger.forEach(x => x.classList.toggle('synlig', x === v))
@@ -487,6 +502,38 @@ async function hentMeldinger() {
   }
 }
 hentMeldinger(); setInterval(hentMeldinger, 2 * 60000)
+
+// ─── Siste nytt: overskrifter fra BA, BT og NRK Vestland ───
+// nyheter.json oppdateres hvert 10. minutt av GitHub (se .github/workflows/nyheter.yml)
+const AVISER = [
+  { kode: 'BA', navn: 'Bergensavisen' },
+  { kode: 'BT', navn: 'Bergens Tidende' },
+  { kode: 'NRK', navn: 'NRK Vestland' },
+]
+let harNyheter = false
+async function hentNyheter() {
+  try {
+    const d = await json('nyheter.json?t=' + Date.now())
+    const saker = d.saker || []
+    if (!saker.length) return
+    const tidTekst = t => {
+      const dag = x => new Intl.DateTimeFormat('sv-SE', { timeZone: OSLO }).format(new Date(x))
+      return dag(t) === dag(Date.now()) ? kl(t) : 'i går'
+    }
+    $('nyhetskol').innerHTML = AVISER.map(a => `
+      <section class="panel">
+        <div class="avis-hode ${a.kode}">${a.navn}<small>siste saker</small></div>
+        <div class="panel-kropp">${saker.filter(s => s.kilde === a.kode).slice(0, 7).map(s => `
+          <div class="sak ${s.tid && Date.now() - new Date(s.tid) < 3600e3 ? 'ny' : ''}">
+            <span class="sak-tid">${s.tid ? tidTekst(s.tid) : ''}</span>
+            <span class="sak-tittel">${esc(s.tittel)}</span>
+          </div>`).join('') || '<div class="tom">Ingen saker nå</div>'}</div>
+      </section>`).join('')
+    $('nyheter-tid').textContent = `Overskrifter fra ba.no, bt.no og nrk.no/vestland · oppdatert kl. ${kl(Date.now())}`
+    if (!harNyheter) { harNyheter = true; tegnFaner() }
+  } catch {}
+}
+hentNyheter(); setInterval(hentNyheter, 2 * 60000)
 
 // ─── Start ───
 const start = visninger.find(v => v.dataset.navn.toLowerCase() === (q.get('vis') || '').toLowerCase())
