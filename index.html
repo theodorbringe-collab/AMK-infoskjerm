@@ -88,12 +88,8 @@ html,body{margin:0;background:#EEF2F6;overflow:hidden;}
 .dager .min{font-weight:700;color:#1D4ED8;}
 .dager .ned{color:#0369A1;font-weight:700;text-align:right;}
 .dager .vind{color:var(--dempet);text-align:right;}
-.trafikk{flex:1;min-height:0;display:grid;grid-template-columns:1fr;gap:1.5vw;}
-.trafikk.med-meldinger{grid-template-columns:2.2fr 1fr;}
-.trafikk #meldinger-panel{display:none;}
-.trafikk.med-meldinger #meldinger-panel{display:flex;}
-.kart .panel-kropp{padding:0;}
-.kart iframe{width:100%;height:100%;border:0;display:block;}
+.trafikk{flex:1;min-height:0;display:flex;}
+.trafikk .panel{flex:1;}
 .melding{border-left:5px solid #F59E0B;padding:0.2em 0 0.2em 0.9em;}
 .melding.stengt{border-left-color:#DC2626;}
 .melding-tittel{font-weight:800;font-size:1.2em;}
@@ -134,13 +130,9 @@ html,body{margin:0;background:#EEF2F6;overflow:hidden;}
       <div class="kameraer" id="kameraer"></div>
       <div class="kilde" id="kam-tid">Statens vegvesen</div>
     </section>
-    <!-- 4 · Trafikk: direktekart med kø og hendelser, og trafikkmeldinger når de er koblet til -->
-    <section class="visning" data-navn="Trafikk">
-      <div class="trafikk" id="trafikk">
-        <section class="panel kart">
-          <div class="panel-hode"><span>Trafikkbilde · Bergen</span><span class="panel-hoyre">Kø og hendelser direkte · Waze</span></div>
-          <div class="panel-kropp"><iframe id="kart" title="Trafikkart Bergen" loading="eager"></iframe></div>
-        </section>
+    <!-- 4 · Trafikkmeldinger (med i rulleringen først når MELDINGER_URL er satt) -->
+    <section class="visning" data-navn="Trafikk" id="vis-trafikk">
+      <div class="trafikk">
         <section class="panel" id="meldinger-panel">
           <div class="panel-hode"><span>Trafikkmeldinger</span><span class="panel-hoyre">Statens vegvesen</span></div>
           <div class="panel-kropp" id="meldinger"></div>
@@ -189,7 +181,6 @@ const TRAFIKKAMERA = [
 // Tom = visningen er skjult til kilden er koblet til.
 const MELDINGER_URL = ''
 const STED = { navn: 'Bergen', lat: 60.393, lon: 5.324 }
-const KART_ZOOM = 11                                // trafikkartet: 10 = hele Bergensregionen, 12 = sentrum
 const FYLKE = '46'                                  // Vestland (farevarsler fra Varsom og MET)
 const SNOSKRED_REGIONER = [3027, 3029, 3031, 3034]  // Indre Fjordane, Indre Sogn, Voss, Hardanger
 // ─────────────────────────────────────────────────────────────────
@@ -221,7 +212,7 @@ klokke(); setInterval(klokke, 1000)
 const visninger = [...document.querySelectorAll('.visning')]
 const sek = Math.max(5, Number(q.get('sek')) || BYTT_SEK)
 let aktiv = 0, pause = false, timer = null
-const iBruk = () => visninger
+const iBruk = () => visninger.filter(v => v.id !== 'vis-trafikk' || MELDINGER_URL)
 function vis(v) {
   aktiv = v
   visninger.forEach(x => x.classList.toggle('synlig', x === v))
@@ -463,12 +454,6 @@ async function hentFarevarsler() {
 hentFarevarsler().catch(() => {}); setInterval(() => hentFarevarsler().catch(() => {}), 10 * 60000)
 
 // ─── Trafikkmeldinger ───
-// Trafikkartet: lastes én gang og frisker seg selv; lastes på nytt hvert 10. minutt
-const KART = `https://embed.waze.com/iframe?zoom=${KART_ZOOM}&lat=${STED.lat}&lon=${STED.lon}&ct=livemap`
-const lastKart = () => { $('kart').src = KART + '&t=' + Date.now() }
-lastKart(); setInterval(lastKart, 10 * 60000)
-$('trafikk').classList.toggle('med-meldinger', !!MELDINGER_URL)
-
 async function hentMeldinger() {
   if (!MELDINGER_URL) return
   const boks = $('meldinger')
