@@ -1,100 +1,124 @@
 {
  "saker": [
   {
-   "kilde": "BT",
-   "tittel": "Nytt varsel: Slik blir juleværet",
-   "tid": "2026-12-21T04:40:41+00:00",
-   "lenke": "https://www.bt.no/vaer/i/Xo6eGb/slik-blir-vaeret-i-dag-faa-oppdatert-vaermelding-for-bergen?utm_medium=rss"
+   "kilde": "NRK",
+   "tittel": "Drapsforsøk-siktet løslatt tirsdag – søndag ble han tatt for ran",
+   "tid": "2026-12-21T12:40:20+00:00",
+   "lenke": "https://www.nrk.no/artikkel/drapsforsok-siktet-loslatt-tirsdag-sondag-ble-han-tatt-for-ran-1536682"
   },
   {
    "kilde": "BT",
-   "tittel": "Stor økning i nettleien til BKK",
-   "tid": "2026-12-21T04:26:58+00:00",
-   "lenke": "https://www.bt.no/nyheter/okonomi/i/WmqLrL/i-januar-oeker-nettleien-folk-maa-bli-klar-over-blaamandagen-som-kommer?utm_medium=rss"
+   "tittel": "Krise for Fosse-senteret. Nå kan også 60 millioner forsvinne.",
+   "tid": "2026-12-21T12:13:32+00:00",
+   "lenke": "https://www.bt.no/kultur/i/Wmq3K2/jon-fosse-senteret-i-strandebarm-kan-miste-60-millioner?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "Byrådens to tunger: – Villedende, unnvikende og ullen",
-   "tid": "2026-12-20T23:30:50+00:00",
-   "lenke": "https://www.ba.no/byradens-to-tunger-villedende-unnvikende-og-ullen/s/80-8-163327"
+   "tittel": "Her vil de bygge ny sykkelvei til 230 millioner",
+   "tid": "2026-12-21T12:04:30+00:00",
+   "lenke": "https://www.ba.no/her-vil-de-bygge-ny-sykkelvei-til-230-millioner/s/80-8-164431"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Ny luftradar på plass: – Styrkjer overvakinga av norsk luftrom",
+   "tid": "2026-12-21T11:47:54+00:00",
+   "lenke": "https://www.nrk.no/artikkel/ny-luftradar-pa-plass-styrkjer-overvakinga-av-norsk-luftrom-1536662"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Siktet for drapsforsøk i november. Søndag ble han pågrepet igjen.",
+   "tid": "2026-12-21T11:47:13+00:00",
+   "lenke": "https://www.ba.no/siktet-for-drapsforsok-i-november-sondag-ble-han-pagrepet-igjen/s/80-8-164398"
   },
   {
    "kilde": "BT",
-   "tittel": "Bombegruppen til Bergen",
-   "tid": "2026-12-20T22:52:03+00:00",
-   "lenke": "https://www.bt.no/stories/128627?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "– Det er altfor mange med risikoaversjon!",
-   "tid": "2026-12-20T22:50:45+00:00",
-   "lenke": "https://www.ba.no/ingvild-tennfjord-opplever-vekst-og-okt-inntekt-boken-smak-er-norges-mest-leste-og-hun-holder-vinkurs/f/80-8-128830"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Rykket ut til Gyldenpris etter funn av mistenkelig gjenstand",
-   "tid": "2026-12-20T21:13:09+00:00",
-   "lenke": "https://www.ba.no/rykket-ut-til-mo-senteret-etter-funn-av-mistenkelig-gjenstand/s/80-8-163600"
+   "tittel": "Tatt fem dager etter han ble løslatt",
+   "tid": "2026-12-21T11:32:29+00:00",
+   "lenke": "https://www.bt.no/krim/i/Wmqdgk/tatt-fem-dager-etter-han-ble-loeslatt?utm_medium=rss"
   },
   {
    "kilde": "BT",
-   "tittel": "Zelenskyj: 180 ukrainske energianlegg angrepet på en uke",
-   "tid": "2026-12-20T20:34:55+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/0v4X7M/zelenskyj-180-ukrainske-energianlegg-angrepet-paa-en-uke?utm_medium=rss"
+   "tittel": "Koordinatoren styrer sensoroppdragene. Og er med på hver tredje prøve selv.",
+   "tid": "2026-12-21T11:15:02+00:00",
+   "lenke": "https://www.bt.no/politikk/i/ARlxQr/koordinator-for-sensoroppdragene-er-med-paa-hvert-tredje-oppdrag-det-ga-millionutbetaling?utm_medium=rss"
   },
   {
    "kilde": "BT",
-   "tittel": "Nok en baby død av kulde på Gazastripen",
-   "tid": "2026-12-20T20:31:15+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/GPQnbV/nok-en-baby-doed-av-kulde-paa-gazastripen?utm_medium=rss"
+   "tittel": "Ung mann skal ha misbrukt gutter i ungdomsforening",
+   "tid": "2026-12-21T10:32:33+00:00",
+   "lenke": "https://www.bt.no/krim/i/2v3JRy/ung-mann-skal-ha-misbrukt-gutter-i-ungdomsforening?utm_medium=rss"
   },
   {
    "kilde": "BT",
-   "tittel": "Brann- og redningssjefer etterlyser tiltak for bedre beredskap",
-   "tid": "2026-12-20T19:42:20+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/0v4XJA/brann-og-redningssjefer-etterlyser-tiltak-for-bedre-beredskap?utm_medium=rss"
+   "tittel": "BT erfarer: I nye Brann-forhandlinger",
+   "tid": "2026-12-21T09:51:34+00:00",
+   "lenke": "https://www.bt.no/sport/ballspark/i/qORR7O/brann-vil-kjoepe-sander-christiansen-fra-sarpsborg-08?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "Prosjekt mot ensomhet får 16 millioner kroner: – En fantastisk nyhet",
-   "tid": "2026-12-20T19:32:55+00:00",
-   "lenke": "https://www.ba.no/prosjekt-mot-ensomhet-far-16-millioner-kroner-en-fantastisk-nyhet/s/80-8-163555"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Øystein (82) syns flere på hans alder burde begynne på skøyter",
-   "tid": "2026-12-20T19:23:03+00:00",
-   "lenke": "https://www.ba.no/oystein-82-syns-flere-pa-hans-alder-burde-begynne-pa-skoyter/s/80-8-163372"
+   "tittel": "Her er bombegruppen på plass",
+   "tid": "2026-12-21T09:50:07+00:00",
+   "lenke": "https://www.ba.no/mistenkelig-gjenstand-funnet-i-gangtunnelen-ved-mo-senteret/v/80-8-164161"
   },
   {
    "kilde": "BT",
-   "tittel": "Slik går overgriperne frem på nett",
-   "tid": "2026-12-20T19:00:27+00:00",
-   "lenke": "https://www.bt.no/krim/i/R1yrqa/slik-gaar-overgriperne-frem-paa-snapchat?utm_medium=rss"
+   "tittel": "Bekreftet: Rune Støstad ny landbruksminister",
+   "tid": "2026-12-21T09:08:50+00:00",
+   "lenke": "https://www.bt.no/politikk/i/Lo1q7V/flere-medier-landbruksminister-nils-kristen-sandtroeen-gaar-ut-av-regjeringen?utm_medium=rss"
   },
   {
    "kilde": "BT",
-   "tittel": "De stikker deg sånn at det gjør vondt i hjertet",
-   "tid": "2026-12-20T18:47:42+00:00",
-   "lenke": "https://www.bt.no/btmeninger/kommentar/i/GPaW9J/vepsestikk-bjoern-tomren-aurora-kjetil-moester-og-store-p-er-blant-artistene-som-har-levert-stor-musikk-i-2026?utm_medium=rss"
+   "tittel": "I dag er årets mørkeste dag",
+   "tid": "2026-12-21T07:21:54+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/kM3bvk/i-dag-er-aarets-moerkeste-dag?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "Sjokktap og protest etter det som skulle vært bergenserens siste landslagskamp",
-   "tid": "2026-12-20T18:36:16+00:00",
-   "lenke": "https://www.ba.no/sjokktap-og-protest-etter-det-som-skulle-vart-bergenserens-siste-landslagskamp/s/80-8-163510"
+   "tittel": "Horneland om comebacket: – Jeg har ikke gjort det godt nok",
+   "tid": "2026-12-21T07:20:33+00:00",
+   "lenke": "https://www.ba.no/horneland-om-comebacket-jeg-har-ikke-gjort-det-godt-nok/s/80-8-155836"
   },
   {
    "kilde": "BA",
-   "tittel": "Julens store TV-guide 2026: Klassikere, premierer og romjulssport",
-   "tid": "2026-12-20T18:11:37+00:00",
-   "lenke": "https://www.ba.no/tv-guide/tv-julen-2026/grevinnen-og-hovmesteren/den-store-guiden-til-julen-pa-tv-og-stromming-klassikere-premierer-og-romjulssport/f/80-95-352315"
+   "tittel": "Sånn selger Horneland inn Brann",
+   "tid": "2026-12-21T07:20:28+00:00",
+   "lenke": "https://www.ba.no/sann-selger-horneland-inn-brann/v/80-8-161512"
   },
   {
    "kilde": "BA",
-   "tittel": "Kutter ut én aktør: – Vi slipper nyheten rett over nyttår",
-   "tid": "2026-12-20T17:53:23+00:00",
-   "lenke": "https://www.ba.no/bergen-kommune-kutter-antall-el-sparkesykkelselskaper-fra-tre-til-to-fra-juni-2027/s/80-8-161212"
+   "tittel": "– De må piske de andre",
+   "tid": "2026-12-21T07:20:17+00:00",
+   "lenke": "https://www.ba.no/de-ma-piske-de-andre/v/80-8-161503"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "– Jeg har ikke gjort det godt nok",
+   "tid": "2026-12-21T07:19:56+00:00",
+   "lenke": "https://www.ba.no/jeg-har-ikke-gjort-det-godt-nok/v/80-8-161494"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Brann havner midt på «pyrotabellen»",
+   "tid": "2026-12-21T07:15:35+00:00",
+   "lenke": "https://www.bt.no/sport/i/JnEq6b/brann-havner-midt-paa-pyrotabellen?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Stor test av stavmiksere: Én har livstidsgaranti",
+   "tid": "2026-12-21T07:13:23+00:00",
+   "lenke": "https://www.ba.no/stavmikser/best-i-test-stavmikser/kjokken/stor-test-av-stavmiksere-n-har-livstidsgaranti/r/80-95-355120"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Bombegruppa i Bergen: Gjenstanden hadde lite skadepotensial",
+   "tid": "2026-12-21T05:50:47+00:00",
+   "lenke": "https://www.nrk.no/artikkel/bombegruppa-i-bergen-gjenstanden-hadde-lite-skadepotensial-1536614"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "E134 Haukelivegen opna for trafikk igjen etter trafikkulukke",
+   "tid": "2026-12-21T05:05:38+00:00",
+   "lenke": "https://www.nrk.no/artikkel/e134-haukelivegen-opna-for-trafikk-igjen-etter-trafikkulukke-1536612"
   },
   {
    "kilde": "NRK",
@@ -119,30 +143,6 @@
    "tittel": "To personar til sjukehus: Bil traff trafikklys og køyrde inn i bygning",
    "tid": "2026-12-20T07:57:27+00:00",
    "lenke": "https://www.nrk.no/artikkel/to-personar-til-sjukehus-bil-traff-trafikklys-og-koyrde-inn-i-bygning-1536578"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
-   "tid": "2026-12-20T07:44:07+00:00",
-   "lenke": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "16 år og klar for bryllup",
-   "tid": "2026-12-20T07:04:19+00:00",
-   "lenke": "https://www.nrk.no/artikkel/16-ar-og-klar-for-bryllup-1529268"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Pågripen på russcene: Politiet trur han lyg om heimlandet",
-   "tid": "2026-12-19T17:19:18+00:00",
-   "lenke": "https://www.nrk.no/artikkel/pagripen-pa-russcene-politiet-trur-han-lyg-om-heimlandet-1536558"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Stoppar laksekutt på Vestlandet: – Gigantisk angrep på villaksen",
-   "tid": "2026-12-19T08:28:44+00:00",
-   "lenke": "https://www.nrk.no/artikkel/stoppar-laksekutt-pa-vestlandet-gigantisk-angrep-pa-villaksen-1536332"
   }
  ]
 }
