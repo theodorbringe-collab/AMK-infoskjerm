@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMK Bergen · Infoskjerm</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<style>
+html,body{margin:0;background:#EEF2F6;overflow:hidden;}
+.tv{--navy:#0B2545;--side:#EEF2F6;--kort:#FFFFFF;--kant:#DCE3EB;--tekst:#0B2545;--dempet:#5B6B7F;--cyan:#22C3E6;
+  position:fixed;inset:0;display:flex;flex-direction:column;background:var(--side);color:var(--tekst);
+  font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:clamp(14px,1.15vw,30px);}
+
+/* Topplinje */
+.topp{display:flex;align-items:center;gap:1.6vw;padding:1.3vh 2vw;background:var(--navy);color:white;}
+.logo{min-width:13vw;}
+.enhet{font-size:1.9em;font-weight:900;letter-spacing:-0.01em;line-height:1.05;}
+.undertittel{color:#A9B8CC;font-size:0.85em;font-weight:600;}
+.faner{display:flex;gap:0.6vw;flex:1;align-items:center;}
+.fane{position:relative;overflow:hidden;font:inherit;font-weight:800;font-size:0.95em;padding:0.5em 1.2em;border-radius:999px;border:1px solid #2C4A70;background:#12335C;color:white;cursor:pointer;white-space:nowrap;}
+.fane.aktiv{background:var(--cyan);border-color:var(--cyan);color:var(--navy);}
+.fremdrift{position:absolute;left:0;bottom:0;height:3px;background:var(--navy);opacity:0.5;width:0;animation:frem linear forwards;}
+@keyframes frem{to{width:100%;}}
+.pause{font-size:0.8em;font-weight:700;color:#FCD34D;}
+.klokke{text-align:right;}
+.tid{font-size:2.6em;font-weight:900;font-variant-numeric:tabular-nums;line-height:1;}
+.dato{color:#A9B8CC;font-weight:600;margin-top:0.2em;font-size:0.9em;}
+
+/* Visninger som bytter */
+.innhold{position:relative;flex:1;min-height:0;}
+.visning{position:absolute;inset:0;padding:2vh 2vw;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s;display:flex;flex-direction:column;gap:2vh;}
+.visning.synlig{opacity:1;visibility:visible;}
+.panel{background:var(--kort);border:1px solid var(--kant);border-radius:0.9vw;display:flex;flex-direction:column;min-height:0;overflow:hidden;}
+.panel-hode{display:flex;justify-content:space-between;align-items:baseline;gap:1em;padding:0.9em 1.3em 0.4em;font-size:1.5em;font-weight:900;}
+.panel-hoyre{font-size:0.55em;font-weight:600;color:var(--dempet);}
+.panel-kropp{padding:0.5em 1.3em 1.2em;display:flex;flex-direction:column;gap:0.9em;min-height:0;overflow:hidden;flex:1;}
+.dempet{color:var(--dempet);}
+.tom{color:var(--dempet);font-style:italic;font-size:1.2em;}
+
+/* Livekamera */
+.live{flex:1;position:relative;border-radius:0.9vw;overflow:hidden;background:#0B1C30;}
+.live video{width:100%;height:100%;object-fit:cover;display:block;}
+.live-feil{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#A9B8CC;font-size:1.6em;}
+.live-navn{position:absolute;left:1.2vw;top:1.2vw;display:flex;align-items:center;gap:0.5em;background:rgba(11,37,69,0.78);color:white;font-size:1.9em;font-weight:900;padding:0.25em 0.8em;border-radius:999px;}
+.live-merke{font-size:0.55em;font-weight:900;letter-spacing:0.12em;background:#DC2626;padding:0.2em 0.6em;border-radius:999px;}
+.prikk{display:inline-block;width:0.6em;height:0.6em;border-radius:50%;background:white;}
+.puls{animation:puls 1.4s ease-in-out infinite;}
+@keyframes puls{50%{opacity:0.3;}}
+.live-vaer{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1vw;padding:5vh 1.2vw 1.2vw;background:linear-gradient(transparent,rgba(11,37,69,0.88));color:white;}
+.live-vaer div{padding:0 0.6em;}
+.live-vaer span{display:block;font-weight:700;opacity:0.8;}
+.live-vaer b{font-size:2.6em;font-weight:900;line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.live-vaer small{display:block;font-weight:600;opacity:0.8;font-size:0.9em;}
+
+/* Trafikkamera */
+.kameraer{flex:1;min-height:0;display:grid;gap:0.8vw;}
+.kamera{position:relative;border-radius:0.7vw;overflow:hidden;background:#D5DDE6;min-height:0;}
+.kamera video{width:100%;height:100%;object-fit:cover;display:block;background:#0B1C30;}
+.kamera-live{position:absolute;top:0.6em;left:0.6em;display:flex;align-items:center;gap:0.4em;background:#DC2626;color:white;font-weight:900;font-size:0.75em;letter-spacing:0.1em;padding:0.2em 0.6em;border-radius:999px;}
+.kamera.ute .kamera-live{background:rgba(11,37,69,0.8);font-size:0;padding:0.25em 0.7em;}
+.kamera.ute .kamera-live::after{content:'📷 Bilde · fornyes hvert 20. sek';font-size:clamp(10px,0.75vw,20px);letter-spacing:0;font-weight:700;}
+.retning{font-weight:600;opacity:0.85;}
+.kamera-navn{position:absolute;left:0;right:0;bottom:0;padding:1.6em 0.8em 0.5em;background:linear-gradient(transparent,rgba(11,37,69,0.9));color:white;font-weight:800;font-size:1.05em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.vei{display:inline-block;background:#FDE68A;color:#713F12;font-weight:900;font-size:0.85em;padding:0.05em 0.45em;border-radius:0.3em;margin-right:0.4em;}
+.vei.e{background:#15803D;color:white;}
+.kilde{font-size:0.8em;color:var(--dempet);text-align:right;}
+
+/* Varsler og vær */
+.to-kol{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:1.5vw;}
+.fare-rad{display:flex;align-items:center;gap:0.8em;padding:0.45em 0;border-top:1px solid var(--kant);}
+.fare-rad:first-child{border-top:0;}
+.fare-navn{font-weight:900;font-size:1.35em;min-width:6.5em;}
+.fare-tekst{flex:1;min-width:0;color:var(--dempet);font-size:1.05em;line-height:1.3;}
+.niva{display:inline-flex;align-items:center;justify-content:center;min-width:2.2em;height:2.2em;border-radius:0.4em;font-weight:900;font-size:1.15em;color:white;flex-shrink:0;}
+.niva.n1{background:#22C55E;}.niva.n2{background:#FACC15;color:#422006;}.niva.n3{background:#F97316;}.niva.n4{background:#DC2626;}.niva.n0{background:#CBD5E1;color:#475569;}
+.skred{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0.45em 1em;}
+.skred span{display:flex;align-items:center;gap:0.5em;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.skred .niva{min-width:1.7em;height:1.7em;font-size:0.9em;}
+.met-varsel{display:flex;gap:0.8em;align-items:flex-start;border-radius:0.6em;padding:0.7em 0.9em;background:#FEF9C3;}
+.met-varsel.orange{background:#FFEDD5;}.met-varsel.red{background:#FEE2E2;}
+.met-varsel b{display:block;font-size:1.2em;}
+.dager{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:1.35em;}
+.dager td{padding:0.42em 0.3em;border-top:1px solid var(--kant);white-space:nowrap;}
+.dager tr:first-child td{border-top:0;}
+.dager .dag{font-weight:900;}
+.dager .sym{font-size:1.5em;text-align:center;}
+.dager .maks{font-weight:900;color:#C2410C;text-align:right;}
+.dager .min{font-weight:700;color:#1D4ED8;}
+.dager .ned{color:#0369A1;font-weight:700;text-align:right;}
+.dager .vind{color:var(--dempet);text-align:right;}
+.trafikk{flex:1;min-height:0;display:grid;grid-template-columns:1fr;gap:1.5vw;}
+.trafikk.med-meldinger{grid-template-columns:2.2fr 1fr;}
+.trafikk #meldinger-panel{display:none;}
+.trafikk.med-meldinger #meldinger-panel{display:flex;}
+.kart .panel-kropp{padding:0;}
+.kart iframe{width:100%;height:100%;border:0;display:block;}
+.melding{border-left:5px solid #F59E0B;padding:0.2em 0 0.2em 0.9em;}
+.melding.stengt{border-left-color:#DC2626;}
+.melding-tittel{font-weight:800;font-size:1.2em;}
+</style>
+</head>
+<body>
+<div class="tv">
+  <header class="topp">
+    <div class="logo">
+      <div class="enhet">AMK Bergen</div>
+      <div class="undertittel">Infoskjerm</div>
+    </div>
+    <div class="faner" id="faner"></div>
+    <div class="klokke"><div class="tid" id="tid">--:--:--</div><div class="dato" id="dato"></div></div>
+  </header>
+
+  <main class="innhold">
+    <!-- 0 · Livekamera Fløyen -->
+    <section class="visning" data-navn="Fløyen">
+      <div class="live">
+        <video id="video-0" muted autoplay playsinline></video>
+        <div class="live-feil" id="feil-0">Får ikke kontakt med kameraet. Prøver igjen …</div>
+        <div class="live-navn"><span class="live-merke"><span class="prikk puls"></span> LIVE</span><span id="navn-0"></span></div>
+        <div class="live-vaer" id="vaer-0"></div>
+      </div>
+    </section>
+    <!-- 1 · Livekamera Finse -->
+    <section class="visning" data-navn="Finse">
+      <div class="live">
+        <video id="video-1" muted autoplay playsinline></video>
+        <div class="live-feil" id="feil-1">Får ikke kontakt med kameraet. Prøver igjen …</div>
+        <div class="live-navn"><span class="live-merke"><span class="prikk puls"></span> LIVE</span><span id="navn-1"></span></div>
+        <div class="live-vaer" id="vaer-1"></div>
+      </div>
+    </section>
+    <!-- 2 · Alle trafikkamera -->
+    <section class="visning" data-navn="Trafikkamera">
+      <div class="kameraer" id="kameraer"></div>
+      <div class="kilde" id="kam-tid">Statens vegvesen</div>
+    </section>
+    <!-- 4 · Trafikk: direktekart med kø og hendelser, og trafikkmeldinger når de er koblet til -->
+    <section class="visning" data-navn="Trafikk">
+      <div class="trafikk" id="trafikk">
+        <section class="panel kart">
+          <div class="panel-hode"><span>Trafikkbilde · Bergen</span><span class="panel-hoyre">Kø og hendelser direkte · Waze</span></div>
+          <div class="panel-kropp"><iframe id="kart" title="Trafikkart Bergen" loading="eager"></iframe></div>
+        </section>
+        <section class="panel" id="meldinger-panel">
+          <div class="panel-hode"><span>Trafikkmeldinger</span><span class="panel-hoyre">Statens vegvesen</span></div>
+          <div class="panel-kropp" id="meldinger"></div>
+        </section>
+      </div>
+    </section>
+    <!-- 3 · Farevarsler og vær -->
+    <section class="visning" data-navn="Varsler og vær">
+      <div class="to-kol">
+        <section class="panel">
+          <div class="panel-hode"><span>Farevarsler · Vestland</span><span class="panel-hoyre" id="fare-tid">Varsom · MET</span></div>
+          <div class="panel-kropp" id="farevarsler"><div class="tom">Henter farevarsler …</div></div>
+        </section>
+        <section class="panel">
+          <div class="panel-hode"><span>Værvarsel · Bergen</span><span class="panel-hoyre">MET Norge / yr</span></div>
+          <div class="panel-kropp" id="dager"><div class="tom">Henter værvarsel …</div></div>
+        </section>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+// ─── Oppsett: endre her ──────────────────────────────────────────
+const BYTT_SEK = 15   // hvor lenge hver visning står (kan også settes i adressen: ?sek=20)
+
+// Livekameraene (direktestrømmene BT bruker på bt.no/vaer), med været på stedet
+const LIVEKAMERA = [
+  { navn: 'Fløyen', hls: 'https://stream1.vossaskyen.no/bt/Floyen_1.stream/playlist.m3u8', lat: 60.394, lon: 5.344 },
+  { navn: 'Finse', hls: 'https://stream1.vossaskyen.no/bt/FinseStasjon.stream/playlist.m3u8', lat: 60.602, lon: 7.504 },
+]
+// Trafikkameraer fra Statens vegvesen – live video.
+// ID = tallet i adressen på vegvesen.no/trafikk/vaerveikamera/<tall>, pluss _1 eller _2 for hvilket kamera på stedet.
+const TRAFIKKAMERA = [
+  { id: '1229038_2', navn: 'Sotrabrua vest', retning: 'Bergen', vei: 'Rv. 555' },
+  { id: '3001168_1', navn: 'Storavatn', retning: 'Bergen', vei: 'Rv. 555' },
+  { id: '3000061_1', navn: 'Fjøsangerveien v/BKK', retning: 'sentrum', vei: 'E39' },
+  { id: '3000061_2', navn: 'Fjøsangerveien v/BKK', retning: 'Flesland', vei: 'E39' },
+  { id: '3000060_1', navn: 'Åsaneveien v/Glassknag', retning: 'Åsane', vei: 'E39' },
+  { id: '1229013_2', navn: 'Vågsbotn', retning: 'Arna', vei: 'E39' },
+  { id: '1229030_1', navn: 'Indre Arna', retning: 'Arnanipatunnelen', vei: 'E16' },
+  { id: '1229015_1', navn: 'Nordhordlandsbrua', retning: 'Knarvik', vei: 'E39' },
+  { id: '1229056_1', navn: 'Kvamskogen', retning: 'Hardanger', vei: 'Fv. 49' },
+]
+// Trafikkmeldinger: adresse til en tjeneste som gir JSON-liste [{vei, tittel, tekst, stengt}].
+// Tom = visningen er skjult til kilden er koblet til.
+const MELDINGER_URL = ''
+const STED = { navn: 'Bergen', lat: 60.393, lon: 5.324 }
+const KART_ZOOM = 11                                // trafikkartet: 10 = hele Bergensregionen, 12 = sentrum
+const FYLKE = '46'                                  // Vestland (farevarsler fra Varsom og MET)
+const SNOSKRED_REGIONER = [3027, 3029, 3031, 3034]  // Indre Fjordane, Indre Sogn, Voss, Hardanger
+// ─────────────────────────────────────────────────────────────────
+
+const q = new URLSearchParams(location.search)
+const $ = id => document.getElementById(id)
+const OSLO = 'Europe/Oslo'
+const kl = d => new Intl.DateTimeFormat('nb-NO', { timeZone: OSLO, hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(d))
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
+const json = u => fetch(u, { headers: { Accept: 'application/json' }, cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json() })
+
+// ─── Klokke ───
+const UKEDAG = ['søndag', 'mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag']
+const MND = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember']
+function uke(d) {
+  const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()))
+  t.setUTCDate(t.getUTCDate() + 4 - (t.getUTCDay() || 7))
+  return Math.ceil(((t - new Date(Date.UTC(t.getUTCFullYear(), 0, 1))) / 86400000 + 1) / 7)
+}
+function klokke() {
+  const n = new Date()
+  $('tid').textContent = new Intl.DateTimeFormat('nb-NO', { timeZone: OSLO, hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(n)
+  const d = UKEDAG[n.getDay()]
+  $('dato').textContent = `${d[0].toUpperCase() + d.slice(1)} ${n.getDate()}. ${MND[n.getMonth()]} · uke ${uke(n)}`
+}
+klokke(); setInterval(klokke, 1000)
+
+// ─── Visninger som bytter automatisk ───
+const visninger = [...document.querySelectorAll('.visning')]
+const sek = Math.max(5, Number(q.get('sek')) || BYTT_SEK)
+let aktiv = 0, pause = false, timer = null
+const iBruk = () => visninger
+function vis(v) {
+  aktiv = v
+  visninger.forEach(x => x.classList.toggle('synlig', x === v))
+  tegnFaner()
+  clearTimeout(timer)
+  if (!pause) timer = setTimeout(neste, sek * 1000)
+}
+function neste(retning = 1) {
+  const liste = iBruk()
+  const i = liste.indexOf(aktiv)
+  vis(liste[(i + retning + liste.length) % liste.length])
+}
+function tegnFaner() {
+  const f = $('faner')
+  f.innerHTML = ''
+  for (const v of iBruk()) {
+    const b = document.createElement('button')
+    b.className = 'fane' + (v === aktiv ? ' aktiv' : '')
+    b.textContent = v.dataset.navn
+    if (v === aktiv && !pause) {
+      const p = document.createElement('span')
+      p.className = 'fremdrift'
+      p.style.animationDuration = sek + 's'
+      b.appendChild(p)
+    }
+    b.onclick = () => vis(v)
+    f.appendChild(b)
+  }
+  if (pause) f.insertAdjacentHTML('beforeend', '<span class="pause">⏸ Pause (mellomrom)</span>')
+}
+function fullskjerm() {
+  if (document.fullscreenElement) document.exitFullscreen()
+  else document.documentElement.requestFullscreen?.().catch(() => {})
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'f' || e.key === 'F') fullskjerm()
+  if (e.key === 'ArrowRight') neste(1)
+  if (e.key === 'ArrowLeft') neste(-1)
+  if (e.key === ' ') { pause = !pause; vis(aktiv) }
+})
+document.addEventListener('dblclick', fullskjerm)
+
+// ─── Livekamera: begge strømmene går hele tiden i bakgrunnen ───
+const spillere = {}
+function spill(nr) {
+  const k = LIVEKAMERA[nr], video = $('video-' + nr), feil = $('feil-' + nr)
+  $('navn-' + nr).textContent = k.navn
+  spillere[nr]?.destroy?.()
+  feil.style.display = 'none'
+  const igjen = () => { feil.style.display = 'flex'; setTimeout(() => spill(nr), 15000) }
+  if (window.Hls && Hls.isSupported()) {
+    const h = new Hls({ liveSyncDurationCount: 3 })
+    spillere[nr] = h
+    h.loadSource(k.hls)
+    h.attachMedia(video)
+    h.on(Hls.Events.MANIFEST_PARSED, () => video.play().catch(() => {}))
+    h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) { h.destroy(); delete spillere[nr]; igjen() } })
+  } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+    video.src = k.hls
+    video.onerror = igjen
+    video.play().catch(() => {})
+  } else feil.style.display = 'flex'
+}
+LIVEKAMERA.forEach((_, nr) => spill(nr))
+// Fryser bildet, startes strømmen på nytt
+const sistTid = {}
+setInterval(() => LIVEKAMERA.forEach((_, nr) => {
+  const v = $('video-' + nr)
+  if (v.currentTime === sistTid[nr]) spill(nr)
+  sistTid[nr] = v.currentTime
+}), 30000)
+
+// ─── Trafikkamera: alle på én skjerm, live video som går hele tiden ───
+// Faller en strøm ut, vises siste stillbilde til videoen er tilbake.
+const kamSpillere = {}
+const stillbilde = id => `https://kamera.atlas.vegvesen.no/api/images/${encodeURIComponent(id)}?t=${Date.now()}`
+function byggKameraer() {
+  const n = TRAFIKKAMERA.length
+  const kol = n <= 4 ? 2 : n <= 9 ? 3 : n <= 12 ? 4 : 5
+  const g = $('kameraer')
+  g.style.gridTemplateColumns = `repeat(${kol}, 1fr)`
+  g.style.gridTemplateRows = `repeat(${Math.ceil(n / kol)}, 1fr)`
+  g.innerHTML = TRAFIKKAMERA.map((k, i) => `
+    <div class="kamera">
+      <video id="kam-${i}" muted autoplay playsinline poster="${stillbilde(k.id)}"></video>
+      <div class="kamera-live"><span class="prikk puls"></span> LIVE</div>
+      <div class="kamera-navn">${k.vei ? `<span class="vei ${/^E/.test(k.vei) ? 'e' : ''}">${esc(k.vei)}</span>` : ''}${esc(k.navn)}${k.retning ? `<span class="retning"> · mot ${esc(k.retning)}</span>` : ''}</div>
+    </div>`).join('')
+  TRAFIKKAMERA.forEach((_, i) => spillKamera(i))
+  $('kam-tid').textContent = 'Statens vegvesen · direkte'
+}
+function spillKamera(i) {
+  const k = TRAFIKKAMERA[i], v = $('kam-' + i)
+  const url = `https://kamera.vegvesen.no/public/${encodeURIComponent(k.id)}/manifest.m3u8`
+  kamSpillere[i]?.destroy?.()
+  const igjen = () => { v.poster = stillbilde(k.id); v.closest('.kamera').classList.add('ute'); setTimeout(() => spillKamera(i), 20000) }
+  v.closest('.kamera').classList.remove('ute')
+  if (window.Hls && Hls.isSupported()) {
+    const h = new Hls({ liveSyncDurationCount: 3, maxBufferLength: 10 })
+    kamSpillere[i] = h
+    h.loadSource(url)
+    h.attachMedia(v)
+    h.on(Hls.Events.MANIFEST_PARSED, () => v.play().catch(() => {}))
+    h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) { h.destroy(); delete kamSpillere[i]; igjen() } })
+  } else if (v.canPlayType('application/vnd.apple.mpegurl')) {
+    v.src = url
+    v.onerror = igjen
+    v.play().catch(() => {})
+  } else v.closest('.kamera').classList.add('ute')
+}
+// Fryser et kamera, startes det på nytt
+const kamSist = {}
+setInterval(() => TRAFIKKAMERA.forEach((_, i) => {
+  const v = $('kam-' + i)
+  if (v && v.currentTime === kamSist[i]) spillKamera(i)
+  kamSist[i] = v?.currentTime
+}), 30000)
+
+// ─── Vær (MET Norge) ───
+const IKON = s => {
+  s = s || ''
+  if (s.includes('thunder')) return '⛈'
+  if (s.includes('snow') || s.includes('sleet')) return '🌨'
+  if (s.includes('rain')) return '🌧'
+  if (s.includes('fog')) return '🌫'
+  if (s.includes('partlycloudy')) return '⛅'
+  if (s.includes('cloudy')) return '☁'
+  if (s.includes('fair')) return '🌤'
+  if (s.includes('clear')) return s.includes('night') ? '🌙' : '☀'
+  return '🌡'
+}
+const VIND = ['N', 'NØ', 'Ø', 'SØ', 'S', 'SV', 'V', 'NV']
+const varsel = (lat, lon) => json(`https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${lat}&lon=${lon}`)
+
+// Været nederst på livekameraene
+async function vaerPaKamera(nr) {
+  const k = LIVEKAMERA[nr]
+  try {
+    const d = await varsel(k.lat, k.lon)
+    const n = d.properties.timeseries[0].data, i = n.instant.details
+    const neste = n.next_1_hours || n.next_6_hours
+    $('vaer-' + nr).innerHTML = `
+      <div><span>Nå på ${esc(k.navn)}</span><b>${IKON(neste?.summary?.symbol_code)} ${Math.round(i.air_temperature)}°</b></div>
+      <div><span>Vind</span><b>${Math.round(i.wind_speed)} m/s</b><small>fra ${VIND[Math.round(i.wind_from_direction / 45) % 8]}</small></div>
+      <div><span>Nedbør</span><b>${(neste?.details?.precipitation_amount ?? 0).toFixed(1)} mm</b><small>neste ${n.next_1_hours ? 'time' : '6 timer'}</small></div>
+      <div><span>Skydekke</span><b>${Math.round(i.cloud_area_fraction)}%</b><small>fuktighet ${Math.round(i.relative_humidity)}%</small></div>`
+  } catch {}
+}
+
+// Daglig tabell som på yr: maks/min, nedbør, sterkeste vind og symbol midt på dagen
+function dagligVarsel(ts) {
+  const datoAv = t => new Intl.DateTimeFormat('sv-SE', { timeZone: OSLO }).format(new Date(t))
+  const timeAv = t => Number(new Intl.DateTimeFormat('nb-NO', { timeZone: OSLO, hour: '2-digit', hour12: false }).format(new Date(t)))
+  const dager = new Map()
+  for (const t of ts) {
+    const dato = datoAv(t.time), time = timeAv(t.time), x = t.data.instant.details
+    if (!dager.has(dato)) dager.set(dato, { dato, temp: [], nedbor: 0, vind: 0, symbol: null, symTime: 99 })
+    const d = dager.get(dato)
+    d.temp.push(x.air_temperature)
+    d.vind = Math.max(d.vind, x.wind_speed)
+    if (t.data.next_1_hours) d.nedbor += t.data.next_1_hours.details.precipitation_amount || 0
+    else if (t.data.next_6_hours && time % 6 === 0) d.nedbor += t.data.next_6_hours.details.precipitation_amount || 0
+    const sym = (t.data.next_6_hours || t.data.next_1_hours)?.summary?.symbol_code
+    if (sym && Math.abs(time - 12) < Math.abs(d.symTime - 12)) { d.symbol = sym; d.symTime = time }
+  }
+  const iDag = datoAv(Date.now()), iMorgen = datoAv(Date.now() + 864e5)
+  return [...dager.values()].filter(d => d.temp.length >= 4 || d.dato === iDag).slice(0, 7).map(d => {
+    const dt = new Date(d.dato + 'T12:00:00')
+    let navn = d.dato === iDag ? 'I dag' : d.dato === iMorgen ? 'I morgen' : `${UKEDAG[dt.getDay()]} ${dt.getDate()}.`
+    navn = navn[0].toUpperCase() + navn.slice(1)
+    return { navn, symbol: d.symbol, maks: Math.round(Math.max(...d.temp)), min: Math.round(Math.min(...d.temp)), nedbor: d.nedbor, vind: Math.round(d.vind) }
+  })
+}
+async function hentVaer() {
+  LIVEKAMERA.forEach((_, nr) => vaerPaKamera(nr))
+  try {
+    const d = await varsel(STED.lat, STED.lon)
+    $('dager').innerHTML = `<table class="dager">${dagligVarsel(d.properties.timeseries).map(x => `
+      <tr><td class="dag">${x.navn}</td><td class="sym">${IKON(x.symbol)}</td>
+      <td class="maks">${x.maks}°</td><td class="min">${x.min}°</td>
+      <td class="ned">${x.nedbor > 0.05 ? x.nedbor.toFixed(1) + ' mm' : '–'}</td>
+      <td class="vind">${x.vind} m/s</td></tr>`).join('')}</table>`
+  } catch {
+    $('dager').innerHTML = '<div class="tom">Får ikke hentet værvarsel nå</div>'
+  }
+}
+hentVaer(); setInterval(hentVaer, 15 * 60000)
+
+// ─── Farevarsler: Varsom (NVE) og MET ───
+const NVE = 'https://api01.nve.no/hydrology/forecast'
+const nivaBoks = n => `<span class="niva n${Number(n) || 0}">${Number(n) || '–'}</span>`
+// Flom og jordskred: nivå i Bergen, og høyeste nivå ellers i fylket med kommunenavn
+function nveRad(navn, liste) {
+  const naa = new Date()
+  const iDag = (liste || []).filter(w => new Date(w.ValidFrom) <= naa && new Date(w.ValidTo) >= naa)
+  const bruk = iDag.length ? iDag : (liste || []).slice(0, 1)
+  const bergen = bruk.find(w => (w.MunicipalityList || []).some(m => m.Name === STED.navn))
+  const hoyest = bruk.reduce((a, w) => (Number(w.ActivityLevel) > Number(a?.ActivityLevel || 0) ? w : a), null)
+  const niva = Number(hoyest?.ActivityLevel || 0)
+  let tekst = bergen ? `${STED.navn}: ${(bergen.MainText || '').replace(/\.$/, '')}` : 'Ingen varsel'
+  if (niva >= 2) {
+    const steder = (hoyest.MunicipalityList || []).map(m => m.Name).slice(0, 4).join(', ')
+    tekst = `${hoyest.MainText || ''}${steder ? ` – ${steder}` : ''}`
+  }
+  return `<div class="fare-rad">${nivaBoks(niva || bergen?.ActivityLevel)}<span class="fare-navn">${navn}</span><span class="fare-tekst">${esc(tekst)}</span></div>`
+}
+async function hentFarevarsler() {
+  const fra = new Date().toISOString().slice(0, 10)
+  const til = new Date(Date.now() + 864e5).toISOString().slice(0, 10)
+  const [flom, jord, sno, met] = await Promise.allSettled([
+    json(`${NVE}/flood/v1.0.8/api/Warning/County/${FYLKE}/1/${fra}/${til}`),
+    json(`${NVE}/landslide/v1.0.6/api/Warning/County/${FYLKE}/1/${fra}/${til}`),
+    json(`${NVE}/avalanche/v6.3.0/api/RegionSummary/Simple/1/${fra}/${fra}`),
+    json(`https://api.met.no/weatherapi/metalerts/2.0/current.json?county=${FYLKE}`),
+  ])
+  let html = ''
+  if (met.status === 'fulfilled') {
+    const v = met.value.features || []
+    html += v.length
+      ? v.slice(0, 3).map(f => {
+          const p = f.properties, farge = (p.awareness_level || '').split(';')[1]?.trim() || 'yellow'
+          return `<div class="met-varsel ${farge}">${nivaBoks({ yellow: 2, orange: 3, red: 4 }[farge] || 2)}<div>
+            <b>${esc(p.eventAwarenessName || p.event)} · ${esc(p.area || '')}</b>
+            <span class="dempet">${p.eventEndingTime ? 'til kl. ' + kl(p.eventEndingTime) + ' · ' : ''}${esc((p.description || '').slice(0, 160))}</span></div></div>`
+        }).join('')
+      : `<div class="fare-rad">${nivaBoks(1)}<span class="fare-navn">Vær (MET)</span><span class="fare-tekst">Ingen farevarsler for Vestland</span></div>`
+  }
+  if (flom.status === 'fulfilled') html += nveRad('Flom', flom.value)
+  if (jord.status === 'fulfilled') html += nveRad('Jordskred', jord.value)
+  if (sno.status === 'fulfilled') {
+    const reg = sno.value.filter(r => SNOSKRED_REGIONER.includes(r.Id))
+    const niva = r => Number(r.AvalancheWarningList?.[0]?.DangerLevel) || 0
+    html += `<div class="fare-rad">${nivaBoks(Math.max(0, ...reg.map(niva)))}<span class="fare-navn">Snøskred</span>
+      <div class="skred">${reg.map(r => `<span>${nivaBoks(niva(r))}${esc(r.Name)}</span>`).join('')}</div></div>`
+  }
+  $('farevarsler').innerHTML = html || '<div class="tom">Får ikke hentet farevarsler nå</div>'
+  $('fare-tid').textContent = `Varsom · MET · kl. ${kl(Date.now())}`
+}
+hentFarevarsler().catch(() => {}); setInterval(() => hentFarevarsler().catch(() => {}), 10 * 60000)
+
+// ─── Trafikkmeldinger ───
+// Trafikkartet: lastes én gang og frisker seg selv; lastes på nytt hvert 10. minutt
+const KART = `https://embed.waze.com/iframe?zoom=${KART_ZOOM}&lat=${STED.lat}&lon=${STED.lon}&ct=livemap`
+const lastKart = () => { $('kart').src = KART + '&t=' + Date.now() }
+lastKart(); setInterval(lastKart, 10 * 60000)
+$('trafikk').classList.toggle('med-meldinger', !!MELDINGER_URL)
+
+async function hentMeldinger() {
+  if (!MELDINGER_URL) return
+  const boks = $('meldinger')
+  try {
+    const liste = await json(MELDINGER_URL)
+    boks.innerHTML = liste.length
+      ? liste.slice(0, 10).map(m => `<div class="melding ${m.stengt ? 'stengt' : ''}">
+          <div class="melding-tittel">${m.vei ? `<span class="vei">${esc(m.vei)}</span>` : ''}${esc(m.tittel)}</div>
+          ${m.tekst ? `<div class="dempet">${esc(m.tekst)}</div>` : ''}</div>`).join('')
+      : '<div class="tom">Ingen trafikkmeldinger nå</div>'
+  } catch {
+    boks.innerHTML = '<div class="tom">Får ikke hentet trafikkmeldinger nå</div>'
+  }
+}
+hentMeldinger(); setInterval(hentMeldinger, 2 * 60000)
+
+// ─── Start ───
+const start = visninger.find(v => v.dataset.navn.toLowerCase() === (q.get('vis') || '').toLowerCase())
+vis(start || visninger[0])
+byggKameraer()
+
+// Hold skjermen våken, og last siden på nytt kl. 04 hver natt
+const vaaken = () => navigator.wakeLock?.request('screen').catch(() => {})
+vaaken(); document.addEventListener('visibilitychange', vaaken)
+setInterval(() => { const n = new Date(); if (n.getHours() === 4 && n.getMinutes() === 0) location.reload() }, 60000)
+</script>
+</body>
+</html>
