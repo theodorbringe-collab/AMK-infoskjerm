@@ -21,6 +21,10 @@ html,body{margin:0;background:#EEF2F6;overflow:hidden;}
 .fane.aktiv{background:var(--cyan);border-color:var(--cyan);color:var(--navy);}
 .fremdrift{position:absolute;left:0;bottom:0;height:3px;background:var(--navy);opacity:0.5;width:0;animation:frem linear forwards;}
 @keyframes frem{to{width:100%;}}
+.fs-hint{position:fixed;z-index:10;left:50%;bottom:3vh;transform:translateX(-50%);background:rgba(11,37,69,0.92);color:white;
+  font:800 clamp(14px,1.2vw,28px) system-ui,'Segoe UI',sans-serif;padding:0.7em 1.6em;border-radius:999px;box-shadow:0 4px 20px rgba(0,0,0,0.3);
+  display:none;cursor:pointer;animation:puls 2s ease-in-out infinite;}
+.fs-hint.synlig{display:block;}
 .pause{font-size:0.8em;font-weight:700;color:#FCD34D;}
 .klokke{text-align:right;}
 .tid{font-size:2.6em;font-weight:900;font-variant-numeric:tabular-nums;line-height:1;}
@@ -96,6 +100,7 @@ html,body{margin:0;background:#EEF2F6;overflow:hidden;}
 </style>
 </head>
 <body>
+<div class="fs-hint" id="fs-hint">⛶ Trykk hvor som helst for fullskjerm</div>
 <div class="tv">
   <header class="topp">
     <div class="logo">
@@ -253,7 +258,20 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') neste(-1)
   if (e.key === ' ') { pause = !pause; vis(aktiv) }
 })
-document.addEventListener('dblclick', fullskjerm)
+
+// Nettlesere krever ett trykk før fullskjerm. Første klikk eller tast hvor som helst går derfor i fullskjerm,
+// og et hint vises så lenge skjermen ikke er i fullskjerm. I kiosk-modus (snarveien) er vinduet allerede fullskjerm.
+const kiosk = () => document.fullscreenElement || (innerHeight >= screen.height - 2 && innerWidth >= screen.width - 2)
+function oppdaterHint() { $('fs-hint').classList.toggle('synlig', !kiosk()) }
+function forsteTrykk(e) {
+  if (e.type === 'keydown' && ['f', 'F', ' ', 'ArrowLeft', 'ArrowRight'].includes(e.key)) return // egne snarveier
+  if (!kiosk()) document.documentElement.requestFullscreen?.().catch(() => {})
+}
+document.addEventListener('click', forsteTrykk)
+document.addEventListener('keydown', forsteTrykk)
+document.addEventListener('fullscreenchange', oppdaterHint)
+addEventListener('resize', oppdaterHint)
+setTimeout(oppdaterHint, 500)
 
 // ─── Livekamera: begge strømmene går hele tiden i bakgrunnen ───
 const spillere = {}
@@ -478,7 +496,12 @@ byggKameraer()
 // Hold skjermen våken, og last siden på nytt kl. 04 hver natt
 const vaaken = () => navigator.wakeLock?.request('screen').catch(() => {})
 vaaken(); document.addEventListener('visibilitychange', vaaken)
-setInterval(() => { const n = new Date(); if (n.getHours() === 4 && n.getMinutes() === 0) location.reload() }, 60000)
+// Last siden på nytt kl. 04 for å få nye versjoner og rydde minne – men ikke hvis skjermen står i vanlig fullskjerm,
+// for da ville den falle ut av fullskjerm. (I kiosk-modus overlever fullskjermen omlastingen.)
+setInterval(() => {
+  const n = new Date()
+  if (n.getHours() === 4 && n.getMinutes() === 0 && !document.fullscreenElement) location.reload()
+}, 60000)
 </script>
 </body>
 </html>
