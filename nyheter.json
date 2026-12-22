@@ -2,7 +2,19 @@
  "saker": [
   {
    "kilde": "BA",
-   "tittel": "Melding om innbrudd på Nesttun",
+   "tittel": "Har laget sitt eget system for å stanse tyvene: – Må sikre oss i hue og ræva",
+   "tid": "2026-12-21T22:21:59+00:00",
+   "lenke": "https://www.ba.no/har-laget-sitt-eget-system-for-a-stanse-tyvene-ma-sikre-oss-i-hue-og-rava/s/80-8-152974"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Oh là là! Her må byrådet bygge en ɑʋəˈny",
+   "tid": "2026-12-21T22:21:56+00:00",
+   "lenke": "https://www.ba.no/sv-vant-frem-med-a-gjore-damsgardsveien-til-en-aveny/s/80-8-160371"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Melding om mulig innbrudd på Nesttun",
    "tid": "2026-12-21T21:15:08+00:00",
    "lenke": "https://www.ba.no/melding-om-innbrudd-pa-nesttun/s/80-8-165244"
   },
@@ -67,12 +79,6 @@
    "lenke": "https://www.nrk.no/artikkel/ei-av-dei-morkaste-tidene-i-sveio-si-historie-1536714"
   },
   {
-   "kilde": "BT",
-   "tittel": "Da boligdrømmen i Oslo ble for dyr, gjorde familiene noe uvanlig: – Mange syntes vi var gale",
-   "tid": "2026-12-21T18:30:09+00:00",
-   "lenke": "https://www.bt.no/husoghjem/bolig/i/3B67BM/da-boligdroemmen-i-oslo-ble-for-dyr-gjorde-familiene-noe-uvanlig-mange-syntes-vi-var-gaerne?utm_medium=rss"
-  },
-  {
    "kilde": "BA",
    "tittel": "Bak denne porten har tiden stått stille i over 20 år. Så fikk Trond et helt spesielt oppdrag.",
    "tid": "2026-12-21T17:51:44+00:00",
@@ -85,22 +91,10 @@
    "lenke": "https://www.bt.no/trafikk/i/8PBmqE/sotrasambandet-og-koeer-dag-atle-eier-bedrift-paa-askoey-la-om-arbeidsdagen-etter-at-veibyggingen-startet?utm_medium=rss"
   },
   {
-   "kilde": "BA",
-   "tittel": "Havnet i grøften: – Tusen takk for hjelpen",
-   "tid": "2026-12-21T17:15:40+00:00",
-   "lenke": "https://www.ba.no/julegaveturen-til-andreas-endte-i-en-groft/v/80-8-165022"
-  },
-  {
    "kilde": "BT",
    "tittel": "Hovden-prosjektet var hans hjertebarn",
    "tid": "2026-12-21T16:51:09+00:00",
    "lenke": "https://www.bt.no/minneord/i/Ebw5d5/hovden-prosjektet-var-hans-hjertebarn?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Før byråden villedet bystyret, stanset hun vedtaket deres: – Tror de kan styre byen alene",
-   "tid": "2026-12-21T16:13:24+00:00",
-   "lenke": "https://www.ba.no/for-byrad-caroline-sandven-taule-h-villedet-bystyret-i-bergen-stanset-hun-arbeidet-med-vedtaket-til-bystyret/s/80-8-163777"
   },
   {
    "kilde": "BT",
@@ -119,6 +113,12 @@
    "tittel": "Inger (62) får hjemmetjeneste på skjerm",
    "tid": "2026-12-21T15:29:03+00:00",
    "lenke": "https://www.nrk.no/artikkel/inger-62-far-hjemmetjeneste-pa-skjerm-1534926"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Om sjølvbetening og solidaritet",
+   "tid": "2026-12-21T15:08:14+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/dJmnbX/om-sjoelvbetening-og-solidaritet?utm_medium=rss"
   },
   {
    "kilde": "NRK",
