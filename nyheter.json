@@ -2,111 +2,129 @@
  "saker": [
   {
    "kilde": "BT",
-   "tittel": "En pause fra ensomheten",
-   "tid": "2026-12-23T08:49:09+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/j3z1Xw/de-er-ofte-ensomme-en-soendag-i-maaneden-foeler-de-naa-paa-fellesskap?utm_medium=rss"
+   "tittel": "Kommer Eva seg til Molde?",
+   "tid": "2026-12-23T16:14:19+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/yz7nLe/wideroee-kommer-eva-seg-til-molde?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "– Mest stresset av parkeringshuset",
+   "tid": "2026-12-23T16:04:49+00:00",
+   "lenke": "https://www.bt.no/stories/128645?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "– Jeg fikk alt jeg trodde jeg drømte om. Hvorfor var jeg ikke lykkelig?",
+   "tid": "2026-12-23T15:54:46+00:00",
+   "lenke": "https://www.ba.no/jeg-fikk-alt-jeg-trodde-jeg-dromte-om-hvorfor-var-jeg-ikke-lykkelig/f/80-8-165538"
   },
   {
    "kilde": "NRK",
-   "tittel": "Justisministeren om arbeidet med «smutthullet» for barneekteskap: – Ingen barn skal tvinges til å gifte seg",
+   "tittel": "Mann dømt til psykisk helsevern etter valdtekt nord i Vestland",
+   "tid": "2026-12-23T14:36:35+00:00",
+   "lenke": "https://www.nrk.no/artikkel/mann-domt-til-psykisk-helsevern-etter-valdtekt-nord-i-vestland-1533864"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Skuldar byråd for villeiing av bystyret",
+   "tid": "2026-12-23T14:27:26+00:00",
+   "lenke": "https://www.nrk.no/artikkel/skuldar-byrad-for-villeiing-av-bystyret-1536804"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Nkom skjerper cyberberedskapen: – Alvorlig utvikling i trusselbildet",
+   "tid": "2026-12-23T14:18:58+00:00",
+   "lenke": "https://www.bt.no/politikk/i/kM3zvj/nkom-skjerper-cyberberedskapen-alvorlig-utvikling-i-trusselbildet?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Burgeren flytter inn i Kranen: – Det blir en helt annen stil",
+   "tid": "2026-12-23T13:38:00+00:00",
+   "lenke": "https://www.ba.no/burgeren-flytter-inn-i-kranen-det-blir-en-helt-annen-stil/s/80-8-167721"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Fremmed blant mine egne",
+   "tid": "2026-12-23T13:34:58+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/2v38pv/hvilket-spraak-er-det-du-snakker-hjemme-egentlig?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Forfatter dømt til to års fengsel for voldtekt",
+   "tid": "2026-12-23T13:20:37+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/9BEQOW/forfatter-doemt-til-to-aars-fengsel-for-voldtekt?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Stort datainnbrudd: Kundene til Megaflis rammet",
+   "tid": "2026-12-23T13:08:08+00:00",
+   "lenke": "https://www.ba.no/stort-datainnbrudd-kundene-til-megaflis-rammet/s/80-8-167391"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Dom: Faren brøt seg inn og slo moren mens barna så på",
+   "tid": "2026-12-23T12:19:02+00:00",
+   "lenke": "https://www.bt.no/krim/i/EbwgK3/doemt-for-mishandling-av-eksen-og-deres-barn-i-bergen?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Sveio-sikta tidlegare straffa i Danmark",
+   "tid": "2026-12-23T11:59:13+00:00",
+   "lenke": "https://www.nrk.no/artikkel/sveio-sikta-tidlegare-straffa-i-danmark-1536846"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Kø ut døren på lille julaften: – Disse dagene vi lever på",
+   "tid": "2026-12-23T11:29:02+00:00",
+   "lenke": "https://www.ba.no/ko-ut-doren-pa-lille-julaften-disse-dagene-vi-lever-pa/s/80-8-167511"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Årskavalkade: De mest populære",
+   "tid": "2026-12-23T11:19:57+00:00",
+   "lenke": "https://www.bt.no/byliv/i/53nl76/aarets-mest-populaerste-viner?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "El-sparkesyklist påkjørt av bil i Åsane",
+   "tid": "2026-12-23T11:03:43+00:00",
+   "lenke": "https://www.ba.no/politiet-bil-pakjort-av-el-sparkesykkel/s/80-8-167634"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Sier at hun ble utsatt for press av kommunaldirektør",
+   "tid": "2026-12-23T10:55:38+00:00",
+   "lenke": "https://www.ba.no/bt-sier-at-hun-ble-utsatt-for-press-av-kommunaldirektor/s/80-8-167622"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Kommunetopp ringte rett før byråden la seg flat. – Ble forsøkt presset.",
+   "tid": "2026-12-23T10:43:58+00:00",
+   "lenke": "https://www.bt.no/politikk/i/lMzWe7/mo-senterleder-henriette-blattmann-skal-ha-blitt-forsoekt-presset-av-kommunetopp?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Jonas Grønner slutter i BA",
+   "tid": "2026-12-23T10:19:12+00:00",
+   "lenke": "https://www.ba.no/jonas-gronner-slutter-i-ba/s/80-8-136885"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Test av Alma Nutrition Coach: Imponerende AI-app som putter kosthold i lomma",
+   "tid": "2026-12-23T09:48:53+00:00",
+   "lenke": "https://www.ba.no/alma/ernaring/app/test-av-alma-nutrition-coach-imponerende-ai-app-som-koster-flesk/r/80-95-345673"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Justisministeren om «smutthullet» for barneekteskap: – Ingen barn skal tvinges til å gifte seg",
    "tid": "2026-12-23T08:31:03+00:00",
-   "lenke": "https://www.nrk.no/artikkel/justisministeren-om-arbeidet-med-smutthullet-for-barneekteskap-ingen-barn-skal-tvinges-til-a-gifte-seg-1536751"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Dette spiser nordmenn på jul- og nyttårsaften",
-   "tid": "2026-12-23T07:44:29+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/EbwgQ2/tallene-er-klare-ribbe-og-pinnekjoett-til-det-norske-folk-til-jul?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "TV-profilen har flyttet til Åsane: – Skal prøve å holde ut til mai",
-   "tid": "2026-12-23T07:01:56+00:00",
-   "lenke": "https://www.bt.no/lokalfotball/i/PvyLx7/truls-hovland-har-flyttet-til-bergen-skal-spille-for-loev-ham?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Staten svikter si viktigaste oppgåve",
-   "tid": "2026-12-23T07:00:00+00:00",
-   "lenke": "https://www.ba.no/staten-svikter-si-viktigaste-oppgave/o/80-8-164677"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "23. desember julekalender 2026: Vinn Ufesa Rock Crystal blender",
-   "tid": "2026-12-23T06:31:00+00:00",
-   "lenke": "https://www.ba.no/julekalender/adventskalender/jul/julekalender-23-desember-2026-vinn-ufesa-rock-crystal-blender/s/80-95-339292"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Hollywood-legenden Clint Eastwood er død",
-   "tid": "2026-12-23T06:29:50+00:00",
-   "lenke": "https://www.bt.no/kultur/i/yz7peA/clint-eastwood-er-doed?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Fylkeskommunen anmeldte dem. Nå oppretter de eget billettkontor.",
-   "tid": "2026-12-23T06:15:18+00:00",
-   "lenke": "https://www.bt.no/byliv/i/16mAWK/de-ble-politianmeldt-av-fylkeskommunen-naa-oppretter-de-eget-billettkontor?utm_medium=rss"
+   "lenke": "https://www.nrk.no/artikkel/justisministeren-om-smutthullet-for-barneekteskap-ingen-barn-skal-tvinges-til-a-gifte-seg-1536751"
   },
   {
    "kilde": "NRK",
-   "tittel": "Vogntog velta ved Vintertun i Ullensvang",
+   "tittel": "Vogntog på hjul att etter åtte timar på sida: – Måtte stroppe i alle baugar og kantar",
    "tid": "2026-12-23T05:29:30+00:00",
-   "lenke": "https://www.nrk.no/artikkel/vogntog-velta-ved-vintertun-i-ullensvang-1536822"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Her er julevarselet dag for dag",
-   "tid": "2026-12-23T05:22:48+00:00",
-   "lenke": "https://www.bt.no/vaer/i/7P5M2o/her-er-julevarselet-dag-for-dag?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Kirken skal være et trygt sted for alle",
-   "tid": "2026-12-22T22:25:03+00:00",
-   "lenke": "https://www.ba.no/kirkeverge-mette-svanes-og-prost-maren-tischendorf-om-hendelsene-ved-landas-og-fridalen-kirke-kirken-skulle-klart-a-stoppe-det-som-pagikk/o/80-8-165643"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Ofre har meldt seg fra ny kirke: – Vi er rystet",
-   "tid": "2026-12-22T22:24:58+00:00",
-   "lenke": "https://www.ba.no/ofre-har-meldt-seg-fra-fridalen-kirke-vi-er-rystet/f/80-8-165745"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Trues med mistillit: – Byrådet står samlet",
-   "tid": "2026-12-22T22:23:43+00:00",
-   "lenke": "https://www.ba.no/caroline-sandven-taule-h-trues-med-mistillit-na-svarer-byradsleder-chris-jorgen-knudsen-rodland-at-byradet-i-bergen-star-samlet/s/80-8-166213"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Kraftig nedgang i blodgivere i Bergen: – Har lange ventelister",
-   "tid": "2026-12-22T22:22:23+00:00",
-   "lenke": "https://www.ba.no/kraftig-nedgang-i-blodgivere-i-bergen-har-lange-ventelister/s/80-8-94116"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Året som inneholdt det meste: – Livet er ikke for nybegynnere",
-   "tid": "2026-12-22T21:26:51+00:00",
-   "lenke": "https://www.ba.no/aret-som-inneholdt-det-meste-livet-er-ikke-for-nybegynnere/s/80-8-167170"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Eva fikk ikke fly med Widerøe. – Har aldri vært et problem tidligere.",
-   "tid": "2026-12-22T20:59:25+00:00",
-   "lenke": "https://www.bt.no/byliv/i/EbwXyP/bergen-skulle-fly-med-wideroee-i-julen-fikk-ikke-reise?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Parkeringstrøbbel: – Skal få alt tilbakebetalt",
-   "tid": "2026-12-22T20:59:01+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/3B6wVA/parkeringstroebbel-skal-faa-alt-tilbakebetalt?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Fredrik Haugen har signert TV-helt",
-   "tid": "2026-12-22T20:24:19+00:00",
-   "lenke": "https://www.ba.no/fredrik-haugen-har-signert-tv-helt/s/80-8-167215"
+   "lenke": "https://www.nrk.no/artikkel/vogntog-pa-hjul-att-etter-atte-timar-pa-sida-matte-stroppe-i-alle-baugar-og-kantar-1536822"
   },
   {
    "kilde": "NRK",
@@ -125,24 +143,6 @@
    "tittel": "Mann (33) dømt for drap på sin egen svigermor",
    "tid": "2026-12-22T09:47:18+00:00",
    "lenke": "https://www.nrk.no/artikkel/mann-33-domt-for-drap-pa-sin-egen-svigermor-1536635"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Jordskjelv utanfor Florø natt til tysdag",
-   "tid": "2026-12-22T07:53:14+00:00",
-   "lenke": "https://www.nrk.no/artikkel/jordskjelv-utanfor-floro-natt-til-tysdag-1536735"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Fleire bibliotek ber om privat støtte",
-   "tid": "2026-12-21T19:09:46+00:00",
-   "lenke": "https://www.nrk.no/artikkel/fleire-bibliotek-ber-om-privat-stotte-1536195"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Høgre må ha nytt nominasjonsmøte i Sunnfjord: Folk utan stemmerett kunne stemme",
-   "tid": "2026-12-21T18:59:04+00:00",
-   "lenke": "https://www.nrk.no/artikkel/hogre-ma-ha-nytt-nominasjonsmote-i-sunnfjord-folk-utan-stemmerett-kunne-stemme-1536720"
   }
  ]
 }
