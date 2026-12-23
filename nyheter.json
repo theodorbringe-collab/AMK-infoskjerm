@@ -1,6 +1,66 @@
 {
  "saker": [
   {
+   "kilde": "BT",
+   "tittel": "En pause fra ensomheten",
+   "tid": "2026-12-23T08:49:09+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/j3z1Xw/de-er-ofte-ensomme-en-soendag-i-maaneden-foeler-de-naa-paa-fellesskap?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Justisministeren om arbeidet med «smutthullet» for barneekteskap: – Ingen barn skal tvinges til å gifte seg",
+   "tid": "2026-12-23T08:31:03+00:00",
+   "lenke": "https://www.nrk.no/artikkel/justisministeren-om-arbeidet-med-smutthullet-for-barneekteskap-ingen-barn-skal-tvinges-til-a-gifte-seg-1536751"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Dette spiser nordmenn på jul- og nyttårsaften",
+   "tid": "2026-12-23T07:44:29+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/EbwgQ2/tallene-er-klare-ribbe-og-pinnekjoett-til-det-norske-folk-til-jul?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "TV-profilen har flyttet til Åsane: – Skal prøve å holde ut til mai",
+   "tid": "2026-12-23T07:01:56+00:00",
+   "lenke": "https://www.bt.no/lokalfotball/i/PvyLx7/truls-hovland-har-flyttet-til-bergen-skal-spille-for-loev-ham?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Staten svikter si viktigaste oppgåve",
+   "tid": "2026-12-23T07:00:00+00:00",
+   "lenke": "https://www.ba.no/staten-svikter-si-viktigaste-oppgave/o/80-8-164677"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "23. desember julekalender 2026: Vinn Ufesa Rock Crystal blender",
+   "tid": "2026-12-23T06:31:00+00:00",
+   "lenke": "https://www.ba.no/julekalender/adventskalender/jul/julekalender-23-desember-2026-vinn-ufesa-rock-crystal-blender/s/80-95-339292"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Hollywood-legenden Clint Eastwood er død",
+   "tid": "2026-12-23T06:29:50+00:00",
+   "lenke": "https://www.bt.no/kultur/i/yz7peA/clint-eastwood-er-doed?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Fylkeskommunen anmeldte dem. Nå oppretter de eget billettkontor.",
+   "tid": "2026-12-23T06:15:18+00:00",
+   "lenke": "https://www.bt.no/byliv/i/16mAWK/de-ble-politianmeldt-av-fylkeskommunen-naa-oppretter-de-eget-billettkontor?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Vogntog velta ved Vintertun i Ullensvang",
+   "tid": "2026-12-23T05:29:30+00:00",
+   "lenke": "https://www.nrk.no/artikkel/vogntog-velta-ved-vintertun-i-ullensvang-1536822"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Her er julevarselet dag for dag",
+   "tid": "2026-12-23T05:22:48+00:00",
+   "lenke": "https://www.bt.no/vaer/i/7P5M2o/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
    "kilde": "BA",
    "tittel": "Kirken skal være et trygt sted for alle",
    "tid": "2026-12-22T22:25:03+00:00",
@@ -43,58 +103,10 @@
    "lenke": "https://www.bt.no/hendelser/i/3B6wVA/parkeringstroebbel-skal-faa-alt-tilbakebetalt?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Prishopp på multer - peker på klimaendringer",
-   "tid": "2026-12-22T20:34:42+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/kM3LB6/prishopp-paa-multer-peker-paa-klimaendringer?utm_medium=rss"
-  },
-  {
    "kilde": "BA",
    "tittel": "Fredrik Haugen har signert TV-helt",
    "tid": "2026-12-22T20:24:19+00:00",
    "lenke": "https://www.ba.no/fredrik-haugen-har-signert-tv-helt/s/80-8-167215"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Morten var skeptisk til salgssjefens mål, men det holdt: – Har bikket én million besøk i år",
-   "tid": "2026-12-22T20:05:17+00:00",
-   "lenke": "https://www.ba.no/morten-var-skeptisk-til-salgssjefens-mal-men-det-holdt-har-bikket-en-million-besok-i-ar/s/80-8-167047"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Er du bekymret for julefettet? Det er kommunen også",
-   "tid": "2026-12-22T19:40:14+00:00",
-   "lenke": "https://www.ba.no/er-du-bekymret-for-julefettet-det-er-kommunen-ogsa/s/80-8-165019"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Aktiviteten på Sotrasambandet har stupt",
-   "tid": "2026-12-22T19:35:38+00:00",
-   "lenke": "https://www.bt.no/nyheter/okonomi/i/GPQqbl/aktiviteten-paa-sotrasambandet-har-stupt?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "NRK: Kong Haakon var redd for å miste Mette-Marit",
-   "tid": "2026-12-22T18:21:01+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/4EzK7e/nrk-kong-haakon-var-redd-for-aa-miste-mette-marit?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Rekordbesøk for julemarkedet: – Bikker akkurat en million",
-   "tid": "2026-12-22T17:57:28+00:00",
-   "lenke": "https://www.bt.no/byliv/i/Ebw2o2/rekordbesoek-for-julemarkedet-bikker-akkurat-en-million?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Det lyser i stille svinger",
-   "tid": "2026-12-22T17:47:52+00:00",
-   "lenke": "https://www.bt.no/btmeninger/kommentar/i/oM6xva/lys-i-floeysvingene-det-lyser-i-stille-svinger?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "– Jeg stenger nå fordi jeg ikke har mulighet til å fortsette",
-   "tid": "2026-12-22T17:43:28+00:00",
-   "lenke": "https://www.bt.no/kultur/i/r8W9Al/glassblaaseren-i-bergen-fikk-ikke-inngaa-egen-stroemavtale-naa-maa-hun-trolig-stenge?utm_medium=rss"
   },
   {
    "kilde": "NRK",
@@ -131,18 +143,6 @@
    "tittel": "Høgre må ha nytt nominasjonsmøte i Sunnfjord: Folk utan stemmerett kunne stemme",
    "tid": "2026-12-21T18:59:04+00:00",
    "lenke": "https://www.nrk.no/artikkel/hogre-ma-ha-nytt-nominasjonsmote-i-sunnfjord-folk-utan-stemmerett-kunne-stemme-1536720"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "– Ei av dei mørkaste tidene i Sveio si historie",
-   "tid": "2026-12-21T18:30:22+00:00",
-   "lenke": "https://www.nrk.no/artikkel/ei-av-dei-morkaste-tidene-i-sveio-si-historie-1536714"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Inger (62) får hjemmetjeneste på skjerm",
-   "tid": "2026-12-21T15:29:03+00:00",
-   "lenke": "https://www.nrk.no/artikkel/inger-62-far-hjemmetjeneste-pa-skjerm-1534926"
   }
  ]
 }
