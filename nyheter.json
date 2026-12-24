@@ -2,6 +2,54 @@
  "saker": [
   {
    "kilde": "BA",
+   "tittel": "Skal du rundt i byen på julaften? Da bør du lese dette",
+   "tid": "2026-12-24T07:16:36+00:00",
+   "lenke": "https://www.ba.no/skal-du-rundt-i-byen-pa-julaften-da-bor-du-lese-dette/s/80-8-168354"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Her pakker de julegaver for harde livet: – Betyr ekstremt mye",
+   "tid": "2026-12-24T07:05:01+00:00",
+   "lenke": "https://www.ba.no/fjell-rode-kors-ga-over-200-familier-hjelp-i-julen/v/80-8-167484"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Felix om julestress: – Liker de ikke at det er jul?",
+   "tid": "2026-12-24T07:00:00+00:00",
+   "lenke": "https://www.ba.no/felix-snart-fem-om-julestress/o/80-8-167781"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "24. desember julekalender 2026: Vinn Canon SELPHY fotoprinter",
+   "tid": "2026-12-24T06:36:00+00:00",
+   "lenke": "https://www.ba.no/julekalender/adventskalender/jul/julekalender-24-desember-2026-vinn-canon-selphy-fotoprinter/s/80-95-339430"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Klart jeg vil hjelpe deg å flytte!",
+   "tid": "2026-12-24T06:27:17+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/aG2gB4/hun-har-laert-seg-aa-bli-et-nei-menneske?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Sandra (80) ville ikkje vente. – Eg har inga tid å miste.",
+   "tid": "2026-12-24T06:21:36+00:00",
+   "lenke": "https://www.bt.no/btmagasinet/i/dJOklz/sandra-80-ville-ikkje-vente-eg-har-inga-tid-aa-miste?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Oppdatert varsel: Slik blir julaften",
+   "tid": "2026-12-24T06:09:25+00:00",
+   "lenke": "https://www.bt.no/vaer/i/3B6OMe/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Linn Skåber: – Jeg gråter hver eneste jul",
+   "tid": "2026-12-24T05:00:03+00:00",
+   "lenke": "https://www.bt.no/byliv/i/lMz5V3/linn-skaaber-om-jul-ensomhet-sorg-og-fellesskap?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
    "tittel": "Giftet seg etter den brutale beskjeden: – Kanskje siste gang vi feirer jul sammen",
    "tid": "2026-12-23T22:21:20+00:00",
    "lenke": "https://www.ba.no/kai-og-victoria-fra-askoy-giftet-seg-etter-den-brutale-beskjeden-om-tarmkreft-kanskje-siste-gang-vi-feirer-jul-sammen/f/80-8-164188"
@@ -25,22 +73,10 @@
    "lenke": "https://www.ba.no/1-million-coop-kunder-rammet-av-dataangrep/s/80-8-168396"
   },
   {
-   "kilde": "BA",
-   "tittel": "Ute i siste liten: – Kan ødelegge litt",
-   "tid": "2026-12-23T21:50:20+00:00",
-   "lenke": "https://www.ba.no/ute-i-siste-liten-kan-odelegge-litt/v/80-8-168384"
-  },
-  {
    "kilde": "BT",
    "tittel": "1 million Coop-kunder rammet av dataangrep",
    "tid": "2026-12-23T21:19:48+00:00",
    "lenke": "https://www.bt.no/innenriks/i/lMz0qL/coop-rammet-av-dataangrep?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Stort strømbrudd: Nesten 2400 kunder ble berørt",
-   "tid": "2026-12-23T21:11:53+00:00",
-   "lenke": "https://www.ba.no/stort-strombrudd-i-alver-nesten-2400-kunder-berort/s/80-8-168369"
   },
   {
    "kilde": "BT",
@@ -61,46 +97,10 @@
    "lenke": "https://www.bt.no/innenriks/i/9BEQJE/norwegian-fly-avbroet-takeoff-etter-motorsvikt-paa-gardermoen?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Sender julehilsen til hele verden fra Finse",
-   "tid": "2026-12-23T20:00:34+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/GPQgmm/finse-sender-julehilsen-til-hele-verden?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Trolig på vei bort fra Brann",
-   "tid": "2026-12-23T19:40:32+00:00",
-   "lenke": "https://www.ba.no/trolig-pa-vei-bort-fra-brann/s/80-8-168291"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Over 80 prosent auke i salet av alkoholfri drikke",
    "tid": "2026-12-23T19:29:28+00:00",
    "lenke": "https://www.nrk.no/artikkel/over-80-prosent-auke-i-salet-av-alkoholfri-drikke-1536633"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Ukraina: Russland angrep Røde Kors-hovedkvarteret i Kyiv",
-   "tid": "2026-12-23T19:29:01+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/JnE4Ab/ukraina-russland-angrep-roede-kors-hovedkvarteret-i-kyiv?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Lokker stadig flere juleturister til Bergen",
-   "tid": "2026-12-23T19:20:05+00:00",
-   "lenke": "https://www.bt.no/byliv/i/j3za00/juleturismen-i-bergen-vokser?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Da Synnøve dro for å møte kjæresten for første gang, hadde hun brudekjolen med i kofferten",
-   "tid": "2026-12-23T18:31:58+00:00",
-   "lenke": "https://www.ba.no/da-synnove-dro-for-a-mote-kjaresten-for-forste-gang-hadde-hun-brudekjolen-med-i-kofferten/s/80-8-168228"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "BT erfarer: Nær overgang",
-   "tid": "2026-12-23T18:16:17+00:00",
-   "lenke": "https://www.bt.no/sport/ballspark/i/53nQbE/tom-bramel-naer-overgang-til-vitesse?utm_medium=rss"
   },
   {
    "kilde": "NRK",
