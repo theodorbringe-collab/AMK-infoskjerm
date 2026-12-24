@@ -1,6 +1,54 @@
 {
  "saker": [
   {
+   "kilde": "BA",
+   "tittel": "Teknisk trøbbel for Vipps: – Jobber på spreng med å fikse problemet",
+   "tid": "2026-12-24T20:44:47+00:00",
+   "lenke": "https://www.ba.no/teknisk-trobbel-for-vipps-jobber-pa-spreng-med-a-fikse-problemet/s/80-8-168777"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Teknisk trøbbel for Vipps: – Jobber på spreng med å fikse problemet",
+   "tid": "2026-12-24T20:29:45+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/PvyGyR/teknisk-troebbel-for-vipps-jobber-paa-spreng-med-aa-fikse-problemet?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Julenissens sekretær",
+   "tid": "2026-12-24T19:25:31+00:00",
+   "lenke": "https://www.bt.no/amagasinet/i/KLp9ly/hun-har-tatt-imot-barnas-julekort-i-flere-tiaar-det-er-en-ting-som-bekymrer-julenissens-sekretaer?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Kongefamilien besøkte Asker kirke",
+   "tid": "2026-12-24T18:07:33+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/0v4xwo/kongefamilien-besoekte-asker-kirke?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Lina Marie ble født på julaften: Måtte avlyse juleselskapet",
+   "tid": "2026-12-24T17:30:00+00:00",
+   "lenke": "https://www.ba.no/tone-reinsnos-espina-og-jason-espina-fra-indre-arna-fikk-arets-storste-julegave-klokken-seks-julaften-morgen/s/80-8-166315"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Dei held til i Strax-tunnelen. Slik feirar dei jul.",
+   "tid": "2026-12-24T15:44:57+00:00",
+   "lenke": "https://www.bt.no/byliv/i/ezPaKK/dei-held-til-i-strax-tunnelen-slik-feirar-dei-jul?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Varm og vittig oppfølger",
+   "tid": "2026-12-24T15:41:04+00:00",
+   "lenke": "https://www.bt.no/kultur/anmeldelser/i/kM3ObX/varm-og-vittig-oppfoelger?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Han ble Brann-frelst av Azar Karadas. Nå får Christoffer drømmejobben.",
+   "tid": "2026-12-24T15:36:49+00:00",
+   "lenke": "https://www.ba.no/han-ble-brann-frelst-av-azar-karadas-na-far-christoffer-drommejobben/s/80-8-164131"
+  },
+  {
    "kilde": "BT",
    "tittel": "Heimlengt",
    "tid": "2026-12-24T14:35:15+00:00",
@@ -47,54 +95,6 @@
    "tittel": "Ingvald Huseklepp er død",
    "tid": "2026-12-24T10:47:54+00:00",
    "lenke": "https://www.ba.no/ingvald-huseklepp-er-dod/s/80-8-168543"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Tidligere Brann-spiller Erik Solér er død",
-   "tid": "2026-12-24T10:16:39+00:00",
-   "lenke": "https://www.ba.no/tidligere-brann-spiller-erik-sol-r-er-dod/s/80-8-168516"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Jakten på juletrestjernen: – De ryker fort",
-   "tid": "2026-12-24T10:07:25+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/8PBk7Q/jakten-paa-julestjernen-de-ryker-fort?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Ingvald Huseklepp er død",
-   "tid": "2026-12-24T10:05:45+00:00",
-   "lenke": "https://www.bt.no/sport/ballspark/i/oM6xb0/ingvald-huseklepp-er-doed?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Tidligere Brann-spiller Erik Solér er død",
-   "tid": "2026-12-24T09:49:39+00:00",
-   "lenke": "https://www.bt.no/sport/i/KLp917/nrk-tidligere-fotballprofil-erik-soler-er-doed?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Slik unngår du at juleavfallet skaper trøbbel",
-   "tid": "2026-12-24T09:40:29+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/1v7bdJ/slik-unngaar-du-at-juleavfallet-skaper-troebbel?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Gina Barstad blir ny Brann-ekspert for BA",
-   "tid": "2026-12-24T09:01:20+00:00",
-   "lenke": "https://www.ba.no/gina-barstad-blir-ny-brann-ekspert-for-ba/s/80-8-159273"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Da bergenserne sendte julen i posten",
-   "tid": "2026-12-24T08:51:41+00:00",
-   "lenke": "https://www.bt.no/byliv/i/g30dBA/da-bergenserne-sendte-julen-i-posten?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Ferdig i Brann",
-   "tid": "2026-12-24T08:50:17+00:00",
-   "lenke": "https://www.ba.no/ferdig-i-brann/s/80-8-168447"
   },
   {
    "kilde": "NRK",
