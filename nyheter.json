@@ -1,100 +1,112 @@
 {
  "saker": [
   {
-   "kilde": "BT",
-   "tittel": "Chill",
-   "tid": "2026-12-25T07:18:32+00:00",
-   "lenke": "https://www.bt.no/btmeninger/debatt/i/g306AB/hun-var-alltid-produktiv-hun-skulle-ha-chillet?utm_medium=rss"
+   "kilde": "BA",
+   "tittel": "Etterforsker innbrudd på julaften: – Frustrerende og trist å komme hjem til",
+   "tid": "2026-12-25T14:53:12+00:00",
+   "lenke": "https://www.ba.no/etterforsker-innbrudd-pa-julaften-frustrerende-og-trist-a-komme-hjem-til/s/80-8-168942"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Slik rehabiliteres Johanneskirken",
+   "tid": "2026-12-25T14:27:38+00:00",
+   "lenke": "https://www.ba.no/slik-rehabiliteres-johanneskirken/v/80-8-152197"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Nye bilar kan gje falsk tryggleik mot rust: – Kunden kan vere heilt uvitande",
+   "tid": "2026-12-25T13:47:55+00:00",
+   "lenke": "https://www.nrk.no/artikkel/nye-bilar-kan-gje-falsk-tryggleik-mot-rust-kunden-kan-vere-heilt-uvitande-1535216"
   },
   {
    "kilde": "BT",
-   "tittel": "Hjemmetjenesten oppdaget ikke i tide at eldre ble sykere",
-   "tid": "2026-12-25T07:14:58+00:00",
-   "lenke": "https://www.bt.no/helse/i/4Ezvgo/askoey-hjemmetjenesten-oppdaget-for-sent-at-eldre-ble-sykere?utm_medium=rss"
+   "tittel": "Paven ber verden våkne",
+   "tid": "2026-12-25T12:53:23+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/j3zjEb/paven-ber-verden-vaakne?utm_medium=rss"
   },
   {
    "kilde": "BT",
-   "tittel": "Seks-syv-åringene går gjennom en stor forandring",
-   "tid": "2026-12-25T07:11:08+00:00",
-   "lenke": "https://www.bt.no/amagasinet/i/wd8jO1/seks-syv-aaringene-gaar-gjennom-en-stor-forandring?utm_medium=rss"
+   "tittel": "Dronning Sonja om kong Haralds bortgang: – Livsgnisten forsvant",
+   "tid": "2026-12-25T12:39:03+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/vkOjj4/dronning-sonja-om-kong-haralds-bortgang-livsgnisten-forsvant?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "BA-quizen uke 52",
+   "tid": "2026-12-25T12:37:18+00:00",
+   "lenke": "https://www.ba.no/ba-quizen-uke-52/s/80-8-168885"
   },
   {
    "kilde": "BT",
-   "tittel": "Værskifte? Jo, det kommer.",
-   "tid": "2026-12-25T07:02:40+00:00",
-   "lenke": "https://www.bt.no/vaer/i/JnEApb/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+   "tittel": "– Det starter med at keiser Augustus innkrever skatt",
+   "tid": "2026-12-25T12:13:44+00:00",
+   "lenke": "https://www.bt.no/politikk/i/M518kr/slik-er-stoltenbergs-juleevangelium-det-starter-med-at-keiser-augustus-innkrever-skatt?utm_medium=rss"
   },
   {
    "kilde": "BT",
-   "tittel": "I 2026 var Brann virkelig Brann igjen. Nesten litt for mye.",
-   "tid": "2026-12-25T06:45:58+00:00",
-   "lenke": "https://www.bt.no/sport/ballspark/i/R1yK5J/cupfinale-eliteserie-og-europa-spill-slik-var-brann-aaret-2026?utm_medium=rss"
+   "tittel": "Har slitt hele livet: Nå kan Ida (22) endelig oppleve mestring på skolebenken",
+   "tid": "2026-12-25T12:05:52+00:00",
+   "lenke": "https://www.bt.no/karriere/i/2vGalR/har-slitt-hele-livet-naa-kan-ida-22-endelig-mestre-paa-skolebenken?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "71-åringen er frivillig klasse­venn: – Ville ut av huset og være en del av samfunnet igjen",
+   "tid": "2026-12-25T12:00:02+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/Qrxk0A/frivillige-seniorer-bidrar-med-50-milliarder-kroner-i-norge?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Noen har knust 24 busskur i Stavanger: – Ekstremt",
+   "tid": "2026-12-25T11:44:15+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/1v7pGJ/haugevis-av-knuste-busskur?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Forhandler om Brann-profilen",
+   "tid": "2026-12-25T11:17:21+00:00",
+   "lenke": "https://www.bt.no/sport/ballspark/i/aGWEB2/forhandler-om-brann-profilen?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Stubb: Finland skjøt ned russisk missil",
+   "tid": "2026-12-25T10:57:49+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/PvyG2X/stubb-finland-skjoet-ned-russisk-missil?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Julebyen Bergen: Folketomt i sentrum, kø for å leie skøyter",
+   "tid": "2026-12-25T10:55:09+00:00",
+   "lenke": "https://www.ba.no/nesten-bare-turister-som-bruker-bergen-sentrum-1-juledag-2026/s/80-8-168837"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Vi må forstå hvor ensomt det kan være å bli rusfri",
+   "tid": "2026-12-25T08:40:33+00:00",
+   "lenke": "https://www.ba.no/nar-et-menneske-far-kreft-settes-det-i-gang-et-pakkeforlop-hvorfor-klarer-vi-ikke-det-samme-for-de-som-sliter-med-rus-spor-leder-av-kveldsvakten-i-bergen-may-abinda/o/80-8-167406"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Travel natt for politiet",
+   "tid": "2026-12-25T07:53:39+00:00",
+   "lenke": "https://www.nrk.no/artikkel/travel-natt-for-politiet-1536929"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Fysen med Flex: – Jeg er målløs! (5:6)",
+   "tid": "2026-12-25T07:52:43+00:00",
+   "lenke": "https://www.ba.no/fysen-med-julie-thorsen-og-flex-pa-daniel-rullekebab/v/80-8-150406"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Brann-sjefen: – I 2028 er vi en gullkandidat",
+   "tid": "2026-12-25T07:44:23+00:00",
+   "lenke": "https://www.ba.no/brann-sjef-christian-kalvenes-i-2028-er-vi-gullkandidat/s/80-8-157944"
   },
   {
    "kilde": "BA",
    "tittel": "Bytte av julegaver: Dette har du krav på",
    "tid": "2026-12-25T06:35:03+00:00",
    "lenke": "https://www.ba.no/julegaver/bytte-julegaver/rettigheter/bytte-av-julegaver-dette-har-du-krav-pa/s/80-95-365830"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Vannlekkasje og mulig innbrudd i sentrum",
-   "tid": "2026-12-25T06:20:11+00:00",
-   "lenke": "https://www.ba.no/vannlekkasje-og-mulig-innbrudd/s/80-8-168783"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Ble rik på eiendom i all hemmelighet. Nå er han som sunket i jorden.",
-   "tid": "2026-12-24T22:21:25+00:00",
-   "lenke": "https://www.ba.no/ble-rik-pa-eiendom-i-all-hemmelighet-na-er-han-som-sunket-i-jorden/s/80-8-60941"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "«Hele Bergen» gleder seg til Nana blir frisk: – Har vært tøft",
-   "tid": "2026-12-24T22:20:51+00:00",
-   "lenke": "https://www.ba.no/hele-bergen-gleder-seg-til-nana-blir-frisk-har-vart-toft/f/80-8-141397"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Siste jul i Johanneskirken på fire år",
-   "tid": "2026-12-24T22:20:40+00:00",
-   "lenke": "https://www.ba.no/til-hosten-stenges-johanneskirken-den-blir-stengt-i-over-to-ar-mens-den-rehabiliteres-for-nesten-400-millioner-kroner/f/80-8-148957"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Teknisk trøbbel for Vipps: – Jobber på spreng med å fikse problemet",
-   "tid": "2026-12-24T20:44:47+00:00",
-   "lenke": "https://www.ba.no/teknisk-trobbel-for-vipps-jobber-pa-spreng-med-a-fikse-problemet/s/80-8-168777"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Teknisk trøbbel for Vipps: – Jobber på spreng med å fikse problemet",
-   "tid": "2026-12-24T20:29:45+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/PvyGyR/teknisk-troebbel-for-vipps-jobber-paa-spreng-med-aa-fikse-problemet?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Julenissens sekretær",
-   "tid": "2026-12-24T19:25:31+00:00",
-   "lenke": "https://www.bt.no/amagasinet/i/KLp9ly/hun-har-tatt-imot-barnas-julekort-i-flere-tiaar-det-er-en-ting-som-bekymrer-julenissens-sekretaer?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Kongefamilien besøkte Asker kirke",
-   "tid": "2026-12-24T18:07:33+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/0v4xwo/kongefamilien-besoekte-asker-kirke?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Lina Marie ble født på julaften: Måtte avlyse juleselskapet",
-   "tid": "2026-12-24T17:30:00+00:00",
-   "lenke": "https://www.ba.no/tone-reinsnos-espina-og-jason-espina-fra-indre-arna-fikk-arets-storste-julegave-klokken-seks-julaften-morgen/s/80-8-166315"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Han ble Brann-frelst av Azar Karadas. Nå får Christoffer drømmejobben.",
-   "tid": "2026-12-24T15:36:49+00:00",
-   "lenke": "https://www.ba.no/han-ble-brann-frelst-av-azar-karadas-na-far-christoffer-drommejobben/s/80-8-164131"
   },
   {
    "kilde": "NRK",
@@ -131,18 +143,6 @@
    "tittel": "Vogntog på hjul att etter åtte timar på sida: – Måtte stroppe i alle baugar og kantar",
    "tid": "2026-12-23T05:29:30+00:00",
    "lenke": "https://www.nrk.no/artikkel/vogntog-pa-hjul-att-etter-atte-timar-pa-sida-matte-stroppe-i-alle-baugar-og-kantar-1536822"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "To til sjukehus etter frontkollisjon",
-   "tid": "2026-12-22T12:20:28+00:00",
-   "lenke": "https://www.nrk.no/artikkel/to-til-sjukehus-etter-frontkollisjon-1536775"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Marius (45) skal få fart på Sogndal-toget",
-   "tid": "2026-12-22T11:25:24+00:00",
-   "lenke": "https://www.nrk.no/artikkel/marius-45-skal-fa-fart-pa-sogndal-toget-1536764"
   }
  ]
 }
