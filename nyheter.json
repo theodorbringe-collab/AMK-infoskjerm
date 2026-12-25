@@ -1,6 +1,90 @@
 {
  "saker": [
   {
+   "kilde": "BT",
+   "tittel": "Harry Potter-serien hylles av anmeldere",
+   "tid": "2026-12-25T20:10:10+00:00",
+   "lenke": "https://www.bt.no/kultur/i/GPQLl6/harry-potter-serien-hylles-av-anmeldere?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Nye tall: Markant prishopp",
+   "tid": "2026-12-25T19:55:28+00:00",
+   "lenke": "https://www.bt.no/sport/ballspark/i/GPQXoq/brann-spillernes-verdier-ifoelge-transfermarkt-foer-jul?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Bekymret for lovløse tilstander: – Vi er redde",
+   "tid": "2026-12-25T19:26:39+00:00",
+   "lenke": "https://www.ba.no/bekymret-for-lovlose-tilstander-vi-er-redde/s/80-8-141073"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Sotra­sambandet: Her startet problemene",
+   "tid": "2026-12-25T19:18:59+00:00",
+   "lenke": "https://www.bt.no/nyheter/okonomi/i/GPQx0J/sotrasambandet-her-startet-problemene?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Tre dager etter ulykken, vil politiet ha video fra området",
+   "tid": "2026-12-25T18:31:19+00:00",
+   "lenke": "https://www.ba.no/tre-dager-etter-ulykken-vil-politiet-ha-video-fra-omradet/s/80-8-169011"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Oleksandr Gerasymenko har gått bort: – Gjorde inntrykk på mange",
+   "tid": "2026-12-25T18:27:23+00:00",
+   "lenke": "https://www.ba.no/oleksandr-gerasymenko-har-gatt-bort-gjorde-inntrykk-pa-mange/s/80-8-164662"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Politiet ønsker hjelp til å identifisere bil etter ulykke i Fyllingsdalen",
+   "tid": "2026-12-25T18:04:31+00:00",
+   "lenke": "https://www.nrk.no/artikkel/politiet-onsker-hjelp-til-a-identifisere-bil-etter-ulykke-i-fyllingsdalen-1536947"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Pasientinfo kan være på avveie etter stort dataangrep",
+   "tid": "2026-12-25T17:39:40+00:00",
+   "lenke": "https://www.nrk.no/artikkel/pasientinfo-kan-vare-pa-avveie-etter-stort-dataangrep-1536946"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Pasientinfo på avveie: Data kan brukes til svindel",
+   "tid": "2026-12-25T17:37:40+00:00",
+   "lenke": "https://www.ba.no/dataangrep-hos-helsenorge-leverandor-pasientinfo-kan-vare-pa-avveie/s/80-8-168987"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
+   "tid": "2026-12-25T17:33:12+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/mM1jA0/dataangrep-hos-helsenorge-leverandoer-pasientinfo-kan-vaere-paa-avveie?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "– Først tenkte jeg: Dette er tull!",
+   "tid": "2026-12-25T16:31:42+00:00",
+   "lenke": "https://www.bt.no/kultur/i/mM1pd1/frode-unneland-har-blant-annet-spilt-med-a-ha-her-er-han-paa-oeving-med-coverbandet-til-unge-frustrerte-menn?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "I fjor ga Fredrik et hårete løfte. På mandag kan han innfri.",
+   "tid": "2026-12-25T16:28:03+00:00",
+   "lenke": "https://www.ba.no/i-fjor-ga-fredrik-et-harete-lofte-pa-mandag-kan-han-innfri/s/80-8-167763"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Nå er fire generasjoner i sving på Åsane Hagesenter",
+   "tid": "2026-12-25T15:46:50+00:00",
+   "lenke": "https://www.ba.no/na-er-fire-generasjoner-i-sving-pa-asane-hagesenter/s/80-8-168120"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Meteorologen om romjulsværet: – Bare å kle seg godt",
+   "tid": "2026-12-25T15:04:37+00:00",
+   "lenke": "https://www.bt.no/vaer/i/8PBAW2/meteorologen-varsler-regn-og-mildvaer-i-romjulen?utm_medium=rss"
+  },
+  {
    "kilde": "BA",
    "tittel": "Etterforsker innbrudd på julaften: – Frustrerende og trist å komme hjem til",
    "tid": "2026-12-25T14:53:12+00:00",
@@ -31,82 +115,10 @@
    "lenke": "https://www.bt.no/innenriks/i/vkOjj4/dronning-sonja-om-kong-haralds-bortgang-livsgnisten-forsvant?utm_medium=rss"
   },
   {
-   "kilde": "BA",
-   "tittel": "BA-quizen uke 52",
-   "tid": "2026-12-25T12:37:18+00:00",
-   "lenke": "https://www.ba.no/ba-quizen-uke-52/s/80-8-168885"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "– Det starter med at keiser Augustus innkrever skatt",
-   "tid": "2026-12-25T12:13:44+00:00",
-   "lenke": "https://www.bt.no/politikk/i/M518kr/slik-er-stoltenbergs-juleevangelium-det-starter-med-at-keiser-augustus-innkrever-skatt?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Har slitt hele livet: Nå kan Ida (22) endelig oppleve mestring på skolebenken",
-   "tid": "2026-12-25T12:05:52+00:00",
-   "lenke": "https://www.bt.no/karriere/i/2vGalR/har-slitt-hele-livet-naa-kan-ida-22-endelig-mestre-paa-skolebenken?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "71-åringen er frivillig klasse­venn: – Ville ut av huset og være en del av samfunnet igjen",
-   "tid": "2026-12-25T12:00:02+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/Qrxk0A/frivillige-seniorer-bidrar-med-50-milliarder-kroner-i-norge?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Noen har knust 24 busskur i Stavanger: – Ekstremt",
-   "tid": "2026-12-25T11:44:15+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/1v7pGJ/haugevis-av-knuste-busskur?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Forhandler om Brann-profilen",
-   "tid": "2026-12-25T11:17:21+00:00",
-   "lenke": "https://www.bt.no/sport/ballspark/i/aGWEB2/forhandler-om-brann-profilen?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Stubb: Finland skjøt ned russisk missil",
-   "tid": "2026-12-25T10:57:49+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/PvyG2X/stubb-finland-skjoet-ned-russisk-missil?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Julebyen Bergen: Folketomt i sentrum, kø for å leie skøyter",
-   "tid": "2026-12-25T10:55:09+00:00",
-   "lenke": "https://www.ba.no/nesten-bare-turister-som-bruker-bergen-sentrum-1-juledag-2026/s/80-8-168837"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Vi må forstå hvor ensomt det kan være å bli rusfri",
-   "tid": "2026-12-25T08:40:33+00:00",
-   "lenke": "https://www.ba.no/nar-et-menneske-far-kreft-settes-det-i-gang-et-pakkeforlop-hvorfor-klarer-vi-ikke-det-samme-for-de-som-sliter-med-rus-spor-leder-av-kveldsvakten-i-bergen-may-abinda/o/80-8-167406"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Travel natt for politiet",
    "tid": "2026-12-25T07:53:39+00:00",
    "lenke": "https://www.nrk.no/artikkel/travel-natt-for-politiet-1536929"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Fysen med Flex: – Jeg er målløs! (5:6)",
-   "tid": "2026-12-25T07:52:43+00:00",
-   "lenke": "https://www.ba.no/fysen-med-julie-thorsen-og-flex-pa-daniel-rullekebab/v/80-8-150406"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Brann-sjefen: – I 2028 er vi en gullkandidat",
-   "tid": "2026-12-25T07:44:23+00:00",
-   "lenke": "https://www.ba.no/brann-sjef-christian-kalvenes-i-2028-er-vi-gullkandidat/s/80-8-157944"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Bytte av julegaver: Dette har du krav på",
-   "tid": "2026-12-25T06:35:03+00:00",
-   "lenke": "https://www.ba.no/julegaver/bytte-julegaver/rettigheter/bytte-av-julegaver-dette-har-du-krav-pa/s/80-95-365830"
   },
   {
    "kilde": "NRK",
@@ -131,18 +143,6 @@
    "tittel": "Sveio-sikta tidlegare straffa i Danmark",
    "tid": "2026-12-23T11:59:13+00:00",
    "lenke": "https://www.nrk.no/artikkel/sveio-sikta-tidlegare-straffa-i-danmark-1536846"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Justisministeren om «smutthullet» for barneekteskap: – Ingen barn skal tvinges til å gifte seg",
-   "tid": "2026-12-23T08:31:03+00:00",
-   "lenke": "https://www.nrk.no/artikkel/justisministeren-om-smutthullet-for-barneekteskap-ingen-barn-skal-tvinges-til-a-gifte-seg-1536751"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Vogntog på hjul att etter åtte timar på sida: – Måtte stroppe i alle baugar og kantar",
-   "tid": "2026-12-23T05:29:30+00:00",
-   "lenke": "https://www.nrk.no/artikkel/vogntog-pa-hjul-att-etter-atte-timar-pa-sida-matte-stroppe-i-alle-baugar-og-kantar-1536822"
   }
  ]
 }
