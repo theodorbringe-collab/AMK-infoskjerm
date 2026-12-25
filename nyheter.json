@@ -1,6 +1,48 @@
 {
  "saker": [
   {
+   "kilde": "BT",
+   "tittel": "Chill",
+   "tid": "2026-12-25T07:18:32+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/g306AB/hun-var-alltid-produktiv-hun-skulle-ha-chillet?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Hjemmetjenesten oppdaget ikke i tide at eldre ble sykere",
+   "tid": "2026-12-25T07:14:58+00:00",
+   "lenke": "https://www.bt.no/helse/i/4Ezvgo/askoey-hjemmetjenesten-oppdaget-for-sent-at-eldre-ble-sykere?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Seks-syv-åringene går gjennom en stor forandring",
+   "tid": "2026-12-25T07:11:08+00:00",
+   "lenke": "https://www.bt.no/amagasinet/i/wd8jO1/seks-syv-aaringene-gaar-gjennom-en-stor-forandring?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Værskifte? Jo, det kommer.",
+   "tid": "2026-12-25T07:02:40+00:00",
+   "lenke": "https://www.bt.no/vaer/i/JnEApb/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "I 2026 var Brann virkelig Brann igjen. Nesten litt for mye.",
+   "tid": "2026-12-25T06:45:58+00:00",
+   "lenke": "https://www.bt.no/sport/ballspark/i/R1yK5J/cupfinale-eliteserie-og-europa-spill-slik-var-brann-aaret-2026?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Bytte av julegaver: Dette har du krav på",
+   "tid": "2026-12-25T06:35:03+00:00",
+   "lenke": "https://www.ba.no/julegaver/bytte-julegaver/rettigheter/bytte-av-julegaver-dette-har-du-krav-pa/s/80-95-365830"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Vannlekkasje og mulig innbrudd i sentrum",
+   "tid": "2026-12-25T06:20:11+00:00",
+   "lenke": "https://www.ba.no/vannlekkasje-og-mulig-innbrudd/s/80-8-168783"
+  },
+  {
    "kilde": "BA",
    "tittel": "Ble rik på eiendom i all hemmelighet. Nå er han som sunket i jorden.",
    "tid": "2026-12-24T22:21:25+00:00",
@@ -49,52 +91,10 @@
    "lenke": "https://www.ba.no/tone-reinsnos-espina-og-jason-espina-fra-indre-arna-fikk-arets-storste-julegave-klokken-seks-julaften-morgen/s/80-8-166315"
   },
   {
-   "kilde": "BT",
-   "tittel": "Dei held til i Strax-tunnelen. Slik feirar dei jul.",
-   "tid": "2026-12-24T15:44:57+00:00",
-   "lenke": "https://www.bt.no/byliv/i/ezPaKK/dei-held-til-i-strax-tunnelen-slik-feirar-dei-jul?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Varm og vittig oppfølger",
-   "tid": "2026-12-24T15:41:04+00:00",
-   "lenke": "https://www.bt.no/kultur/anmeldelser/i/kM3ObX/varm-og-vittig-oppfoelger?utm_medium=rss"
-  },
-  {
    "kilde": "BA",
    "tittel": "Han ble Brann-frelst av Azar Karadas. Nå får Christoffer drømmejobben.",
    "tid": "2026-12-24T15:36:49+00:00",
    "lenke": "https://www.ba.no/han-ble-brann-frelst-av-azar-karadas-na-far-christoffer-drommejobben/s/80-8-164131"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Heimlengt",
-   "tid": "2026-12-24T14:35:15+00:00",
-   "lenke": "https://www.bt.no/btmeninger/kommentar/i/M517r5/heimlengt?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Her sparer Jon nesten 40.000: – En fin julegave til meg selv",
-   "tid": "2026-12-24T14:30:57+00:00",
-   "lenke": "https://www.ba.no/1-januar-endres-momsreglene-pa-nye-elbiler-og-moller-bil-i-bergen-jobber-pa-spreng-for-a-levere-innen-nyttar/s/80-8-167436"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Julehilsen: – De har alltid tatt godt vare på meg",
-   "tid": "2026-12-24T13:23:14+00:00",
-   "lenke": "https://www.ba.no/julehilsen-de-har-alltid-tatt-godt-vare-pa-meg/v/80-8-167005"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "– En fantastisk måte å gå inn i høytiden på",
-   "tid": "2026-12-24T12:10:23+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/QrxAOA/en-fantastisk-maate-aa-gaa-inn-i-hoeytiden-paa?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Må julen være sunn?",
-   "tid": "2026-12-24T12:07:54+00:00",
-   "lenke": "https://www.bt.no/sprek/i/8PBkAG/maa-julen-vaere-sunn?utm_medium=rss"
   },
   {
    "kilde": "NRK",
