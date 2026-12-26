@@ -1,6 +1,72 @@
 {
  "saker": [
   {
+   "kilde": "BA",
+   "tittel": "Det Kavli-sjefen har i smøreosten overrasker",
+   "tid": "2026-12-26T18:14:37+00:00",
+   "lenke": "https://www.ba.no/det-kavli-sjefen-har-i-smoreosten-overrasker/f/80-8-169509"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Her river hun BAs ark i stykker: – Det er helt feil!",
+   "tid": "2026-12-26T16:31:50+00:00",
+   "lenke": "https://www.ba.no/her-river-hun-bas-ark-i-stykker-det-er-helt-feil/s/80-8-122220"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "– Som sild i tønne",
+   "tid": "2026-12-26T16:31:42+00:00",
+   "lenke": "https://www.ba.no/slik-er-det-a-vare-tilskuer-pa-basketballkamp-i-bergen/v/80-8-159660"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Denne menyen er virkelig verdt å få med seg!",
+   "tid": "2026-12-26T16:30:45+00:00",
+   "lenke": "https://www.bt.no/kultur/anmeldelser/i/JnEXRm/steppeulven-uler-etter-nye-gjester-og-jeg-kommer-loepende?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Oransje snøskredfare i fjellet – og no kjem det også varsel om kraftig snøfokk",
+   "tid": "2026-12-26T16:18:30+00:00",
+   "lenke": "https://www.nrk.no/artikkel/oransje-snoskredfare-i-fjellet-og-no-kjem-det-ogsa-varsel-om-kraftig-snofokk-1536981"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Meteorologen med klar oppfordring: – Styr unna",
+   "tid": "2026-12-26T16:04:23+00:00",
+   "lenke": "https://www.ba.no/meteorologen-med-klar-oppfordring-styr-unna/s/80-8-169398"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "En aldeles utsøkt film",
+   "tid": "2026-12-26T15:40:01+00:00",
+   "lenke": "https://www.bt.no/kultur/anmeldelser/i/6Pkeao/en-aldeles-utsoekt-film?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Trafikkulykke på E16: – Skremmende",
+   "tid": "2026-12-26T15:33:56+00:00",
+   "lenke": "https://www.ba.no/trafikkulykke-pa-e16-skremmende/s/80-8-169419"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Ni råd parterapeutene gjentar og gjentar",
+   "tid": "2026-12-26T15:23:39+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/QrxbvQ/ni-raad-parterapeutene-gjentar-og-gjentar?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Opna for fri ferdsel ved Fossmark etter trafikkulukke",
+   "tid": "2026-12-26T14:40:51+00:00",
+   "lenke": "https://www.nrk.no/artikkel/opna-for-fri-ferdsel-ved-fossmark-etter-trafikkulukke-1536976"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Påfunnet på Askøy bare vokser og vokser: – Startet som et veddemål",
+   "tid": "2026-12-26T14:24:49+00:00",
+   "lenke": "https://www.ba.no/trond-minde-arrangerte-mindelopet-pa-askoy-andre-juledag/s/80-8-169308"
+  },
+  {
    "kilde": "BT",
    "tittel": "Boligen ble solgt like etter de flyttet inn. Så fikk de oppsigelsen.",
    "tid": "2026-12-26T13:07:39+00:00",
@@ -14,7 +80,7 @@
   },
   {
    "kilde": "BT",
-   "tittel": "Inkassoselskap er også rammet av dataangrep",
+   "tittel": "Inkassoselskap rammet av dataangrep",
    "tid": "2026-12-26T11:28:19+00:00",
    "lenke": "https://www.bt.no/digital/i/8PB87d/dataangrep-hos-inkassoselskap-rammer-flere-vestlandskommuner?utm_medium=rss"
   },
@@ -31,18 +97,6 @@
    "lenke": "https://www.ba.no/arbeidsulykke-i-oygarden/s/80-8-169224"
   },
   {
-   "kilde": "BA",
-   "tittel": "Hadde Alex og jeg møtt de kostnadene, hadde Norge gått glipp av en verdensmester",
-   "tid": "2026-12-26T10:48:24+00:00",
-   "lenke": "https://www.ba.no/robin-dale-oen-om-de-hoye-kostnadene-i-ungdomsidretten-i-dag-hadde-alex-og-jeg-mott-de-kostnadene-hadde-norge-gatt-glipp-av-en-verdensmester/o/80-8-167994"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "En hobby utenom det vanlige: – Jeg takler ikke den moderne verden",
-   "tid": "2026-12-26T10:14:54+00:00",
-   "lenke": "https://www.ba.no/en-hobby-utenom-det-vanlige-jeg-takler-ikke-den-moderne-verden/v/80-8-167601"
-  },
-  {
    "kilde": "BT",
    "tittel": "Juniorgapet: Hvem får jobb når KI tar nybegynneroppgavene?",
    "tid": "2026-12-26T09:51:48+00:00",
@@ -53,12 +107,6 @@
    "tittel": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
    "tid": "2026-12-26T09:51:21+00:00",
    "lenke": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Familieferien måtte vike – nå jakter Alexandersson Premier League-drømmen",
-   "tid": "2026-12-26T09:50:00+00:00",
-   "lenke": "https://www.ba.no/familieferien-matte-vike-na-jakter-alexandersson-premier-league-drommen/f/80-8-169197"
   },
   {
    "kilde": "BT",
@@ -73,46 +121,10 @@
    "lenke": "https://www.bt.no/vaer/i/8PB8XW/her-er-julevarselet-dag-for-dag?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Vinterføre: Kvinner senker oftere farten enn menn",
-   "tid": "2026-12-26T08:40:42+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/g30n4q/vinterfoere-kvinner-senker-oftere-farten-enn-menn?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Mann skal ha utsatt kjæresten for vold - ble oppdaget av matbudet",
-   "tid": "2026-12-26T08:15:16+00:00",
-   "lenke": "https://www.bt.no/krim/i/7P5Om9/bergen-matbudet-grep-inn-da-kvinne-skal-ha-blitt-utsatt-for-vold?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Mia (20) har noe de fleste bare kan drømme om",
-   "tid": "2026-12-26T07:38:10+00:00",
-   "lenke": "https://www.ba.no/mia-20-har-noe-de-fleste-bare-kan-dromme-om/s/80-8-167526"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Dette er Hordalands største talenter 2026",
-   "tid": "2026-12-26T07:37:11+00:00",
-   "lenke": "https://www.ba.no/dette-er-hordalands-storste-talenter-2026/f/80-8-132556"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Ung bilførar mista førarkortet etter å ha køyrt inn i hage i Blomsterdalen",
    "tid": "2026-12-26T07:29:59+00:00",
    "lenke": "https://www.nrk.no/artikkel/ung-bilforar-mista-forarkortet-etter-a-ha-koyrt-inn-i-hage-i-blomsterdalen-1536957"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Når voksne barn er hjemme til jul",
-   "tid": "2026-12-26T07:00:10+00:00",
-   "lenke": "https://www.bt.no/familieogoppvekst/i/oM6bvg/voksne-barn-hjemme-til-jul?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Matbud måtte hjelpe kvinne i nød: Politiet pågrep kjæresten",
-   "tid": "2026-12-26T06:50:15+00:00",
-   "lenke": "https://www.ba.no/mann-i-20-arene-ble-pagrepet-etter-at-han-skal-ha-utovd-vold-mot-kjaresten-sin-i-bergen-sor-natt-til-2-juledag/s/80-8-169107"
   },
   {
    "kilde": "NRK",
@@ -131,18 +143,6 @@
    "tittel": "Nye bilar kan gje falsk tryggleik mot rust: – Kunden kan vere heilt uvitande",
    "tid": "2026-12-25T13:47:55+00:00",
    "lenke": "https://www.nrk.no/artikkel/nye-bilar-kan-gje-falsk-tryggleik-mot-rust-kunden-kan-vere-heilt-uvitande-1535216"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Travel natt for politiet",
-   "tid": "2026-12-25T07:53:39+00:00",
-   "lenke": "https://www.nrk.no/artikkel/travel-natt-for-politiet-1536929"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Over 80 prosent auke i salet av alkoholfri drikke",
-   "tid": "2026-12-23T19:29:28+00:00",
-   "lenke": "https://www.nrk.no/artikkel/over-80-prosent-auke-i-salet-av-alkoholfri-drikke-1536633"
   }
  ]
 }
