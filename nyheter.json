@@ -2,6 +2,30 @@
  "saker": [
   {
    "kilde": "BT",
+   "tittel": "Våpenhvilen er over – nytt angrep mot Kyiv",
+   "tid": "2026-12-25T23:49:15+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/53ngnX/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Slik skal Haukeland og en liten bedrift på Nordmøre styrke norsk blodberedskap",
+   "tid": "2026-12-25T22:21:01+00:00",
+   "lenke": "https://www.ba.no/slik-skal-haukeland-sykehus-og-en-liten-bedrift-pa-nordmore-styrke-norsk-blodberedskap/s/80-8-99451"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Rådene byrådet aldri ba om: Her er de uenige",
+   "tid": "2026-12-25T22:20:55+00:00",
+   "lenke": "https://www.ba.no/radene-byradet-i-bergen-ikke-ba-om-fra-politiet-helse-bergen-og-etat-for-psykisk-helse-og-rustjenester/s/80-8-164035"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Skrekkvarsel: – Vi utsetter!",
+   "tid": "2026-12-25T20:39:34+00:00",
+   "lenke": "https://www.ba.no/skrekkvarsel-vi-utsetter/s/80-8-169029"
+  },
+  {
+   "kilde": "BT",
    "tittel": "Harry Potter-serien hylles av anmeldere",
    "tid": "2026-12-25T20:10:10+00:00",
    "lenke": "https://www.bt.no/kultur/i/GPQLl6/harry-potter-serien-hylles-av-anmeldere?utm_medium=rss"
@@ -26,7 +50,7 @@
   },
   {
    "kilde": "BA",
-   "tittel": "Tre dager etter ulykken, vil politiet ha video fra området",
+   "tittel": "Tre dager etter ulykken vil politiet ha video fra området",
    "tid": "2026-12-25T18:31:19+00:00",
    "lenke": "https://www.ba.no/tre-dager-etter-ulykken-vil-politiet-ha-video-fra-omradet/s/80-8-169011"
   },
@@ -44,9 +68,9 @@
   },
   {
    "kilde": "NRK",
-   "tittel": "Pasientinfo kan være på avveie etter stort dataangrep",
+   "tittel": "«Cecilie» (20) ble forsøkt svindlet etter sykehustime",
    "tid": "2026-12-25T17:39:40+00:00",
-   "lenke": "https://www.nrk.no/artikkel/pasientinfo-kan-vare-pa-avveie-etter-stort-dataangrep-1536946"
+   "lenke": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946"
   },
   {
    "kilde": "BA",
@@ -73,28 +97,10 @@
    "lenke": "https://www.ba.no/i-fjor-ga-fredrik-et-harete-lofte-pa-mandag-kan-han-innfri/s/80-8-167763"
   },
   {
-   "kilde": "BA",
-   "tittel": "Nå er fire generasjoner i sving på Åsane Hagesenter",
-   "tid": "2026-12-25T15:46:50+00:00",
-   "lenke": "https://www.ba.no/na-er-fire-generasjoner-i-sving-pa-asane-hagesenter/s/80-8-168120"
-  },
-  {
    "kilde": "BT",
    "tittel": "Meteorologen om romjulsværet: – Bare å kle seg godt",
    "tid": "2026-12-25T15:04:37+00:00",
    "lenke": "https://www.bt.no/vaer/i/8PBAW2/meteorologen-varsler-regn-og-mildvaer-i-romjulen?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Etterforsker innbrudd på julaften: – Frustrerende og trist å komme hjem til",
-   "tid": "2026-12-25T14:53:12+00:00",
-   "lenke": "https://www.ba.no/etterforsker-innbrudd-pa-julaften-frustrerende-og-trist-a-komme-hjem-til/s/80-8-168942"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Slik rehabiliteres Johanneskirken",
-   "tid": "2026-12-25T14:27:38+00:00",
-   "lenke": "https://www.ba.no/slik-rehabiliteres-johanneskirken/v/80-8-152197"
   },
   {
    "kilde": "NRK",
@@ -107,12 +113,6 @@
    "tittel": "Paven ber verden våkne",
    "tid": "2026-12-25T12:53:23+00:00",
    "lenke": "https://www.bt.no/utenriks/i/j3zjEb/paven-ber-verden-vaakne?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Dronning Sonja om kong Haralds bortgang: – Livsgnisten forsvant",
-   "tid": "2026-12-25T12:39:03+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/vkOjj4/dronning-sonja-om-kong-haralds-bortgang-livsgnisten-forsvant?utm_medium=rss"
   },
   {
    "kilde": "NRK",
