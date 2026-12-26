@@ -2,6 +2,60 @@
  "saker": [
   {
    "kilde": "BA",
+   "tittel": "Brannutrykning til Ole Bull Scene etter utløst brannalarm",
+   "tid": "2026-12-26T21:28:02+00:00",
+   "lenke": "https://www.ba.no/brannalarm-utlost-pa-ole-bull-scene/s/80-8-169533"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "De geniale AirPods-funksjonene du ikke kjenner til",
+   "tid": "2026-12-26T21:05:08+00:00",
+   "lenke": "https://www.ba.no/airpods/orepropper/apple/de-fleste-bruker-airpods-feil-disse-innstillingene-bor-du-sla-pa-na/s/80-95-368407"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Progresjon-sjefen åpner opp om julaften-drama: – Plutselig var vi på Finn på billigsalg",
+   "tid": "2026-12-26T20:54:11+00:00",
+   "lenke": "https://www.ba.no/progresjon-sjefen-apner-opp-om-julaften-drama-plutselig-var-vi-pa-finn-pa-billigsalg/s/80-8-169413"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "På jakt etter to streker",
+   "tid": "2026-12-26T20:20:09+00:00",
+   "lenke": "https://www.bt.no/amagasinet/i/yz72RJ/gynekolog-aage-huseby-de-fleste-kommer-i-maal-paa-et-eller-annet-vis?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Politiet: – Mor skal ha rygget på barn (1) i Alver",
+   "tid": "2026-12-26T19:23:13+00:00",
+   "lenke": "https://www.ba.no/politiet-mor-skal-ha-ha-rygget-pa-barn-1/s/80-8-169521"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Karateroboten gjekk verda rundt",
+   "tid": "2026-12-26T19:09:44+00:00",
+   "lenke": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "– Aggressiv mann har låst seg inn på Burger Kings toalett",
+   "tid": "2026-12-26T18:56:46+00:00",
+   "lenke": "https://www.ba.no/aggressiv-mann-har-last-seg-inn-pa-burger-kings-toalett/s/80-8-169515"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Kebabkonge og velgjører: – Det var noen tøffe år i starten",
+   "tid": "2026-12-26T18:37:50+00:00",
+   "lenke": "https://www.ba.no/kebabkonge-og-velgjorer-det-var-noen-toffe-ar-i-starten/s/80-8-146449"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Lei av å tape i Monopol?",
+   "tid": "2026-12-26T18:30:08+00:00",
+   "lenke": "https://www.bt.no/sprek/i/yz7dLe/lei-av-aa-tape-i-monopol?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
    "tittel": "Det Kavli-sjefen har i smøreosten overrasker",
    "tid": "2026-12-26T18:14:37+00:00",
    "lenke": "https://www.ba.no/det-kavli-sjefen-har-i-smoreosten-overrasker/f/80-8-169509"
@@ -11,12 +65,6 @@
    "tittel": "Her river hun BAs ark i stykker: – Det er helt feil!",
    "tid": "2026-12-26T16:31:50+00:00",
    "lenke": "https://www.ba.no/her-river-hun-bas-ark-i-stykker-det-er-helt-feil/s/80-8-122220"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "– Som sild i tønne",
-   "tid": "2026-12-26T16:31:42+00:00",
-   "lenke": "https://www.ba.no/slik-er-det-a-vare-tilskuer-pa-basketballkamp-i-bergen/v/80-8-159660"
   },
   {
    "kilde": "BT",
@@ -31,22 +79,10 @@
    "lenke": "https://www.nrk.no/artikkel/oransje-snoskredfare-i-fjellet-og-no-kjem-det-ogsa-varsel-om-kraftig-snofokk-1536981"
   },
   {
-   "kilde": "BA",
-   "tittel": "Meteorologen med klar oppfordring: – Styr unna",
-   "tid": "2026-12-26T16:04:23+00:00",
-   "lenke": "https://www.ba.no/meteorologen-med-klar-oppfordring-styr-unna/s/80-8-169398"
-  },
-  {
    "kilde": "BT",
    "tittel": "En aldeles utsøkt film",
    "tid": "2026-12-26T15:40:01+00:00",
    "lenke": "https://www.bt.no/kultur/anmeldelser/i/6Pkeao/en-aldeles-utsoekt-film?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Trafikkulykke på E16: – Skremmende",
-   "tid": "2026-12-26T15:33:56+00:00",
-   "lenke": "https://www.ba.no/trafikkulykke-pa-e16-skremmende/s/80-8-169419"
   },
   {
    "kilde": "BT",
@@ -61,22 +97,10 @@
    "lenke": "https://www.nrk.no/artikkel/opna-for-fri-ferdsel-ved-fossmark-etter-trafikkulukke-1536976"
   },
   {
-   "kilde": "BA",
-   "tittel": "Påfunnet på Askøy bare vokser og vokser: – Startet som et veddemål",
-   "tid": "2026-12-26T14:24:49+00:00",
-   "lenke": "https://www.ba.no/trond-minde-arrangerte-mindelopet-pa-askoy-andre-juledag/s/80-8-169308"
-  },
-  {
    "kilde": "BT",
    "tittel": "Boligen ble solgt like etter de flyttet inn. Så fikk de oppsigelsen.",
    "tid": "2026-12-26T13:07:39+00:00",
    "lenke": "https://www.bt.no/husoghjem/i/lMEk1G/vi-foeler-oss-som-en-brikke-i-spillet-sier-ingeborg-skrede?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "BA erfarer: På vei til Brann",
-   "tid": "2026-12-26T12:14:50+00:00",
-   "lenke": "https://www.ba.no/ba-erfarer-aalesund-spiller-pa-vei-til-brann/s/80-8-169260"
   },
   {
    "kilde": "BT",
@@ -91,12 +115,6 @@
    "lenke": "https://www.nrk.no/artikkel/frykta-89-meter-langt-lasteskip-skulle-driva-pa-land-i-bremanger-1536968"
   },
   {
-   "kilde": "BA",
-   "tittel": "Mann kjørt til Haukeland etter arbeidsulykke",
-   "tid": "2026-12-26T11:12:38+00:00",
-   "lenke": "https://www.ba.no/arbeidsulykke-i-oygarden/s/80-8-169224"
-  },
-  {
    "kilde": "BT",
    "tittel": "Juniorgapet: Hvem får jobb når KI tar nybegynneroppgavene?",
    "tid": "2026-12-26T09:51:48+00:00",
@@ -107,18 +125,6 @@
    "tittel": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
    "tid": "2026-12-26T09:51:21+00:00",
    "lenke": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Listhaug om budsjettkrisen: – Vi forberedte oss selvsagt",
-   "tid": "2026-12-26T09:35:31+00:00",
-   "lenke": "https://www.bt.no/politikk/i/pMpel1/listhaug-om-budsjettkrisen-vi-forberedte-oss-selvsagt?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Nå venter noen ekstra drøye timer",
-   "tid": "2026-12-26T09:00:48+00:00",
-   "lenke": "https://www.bt.no/vaer/i/8PB8XW/her-er-julevarselet-dag-for-dag?utm_medium=rss"
   },
   {
    "kilde": "NRK",
@@ -137,12 +143,6 @@
    "tittel": "«Cecilie» (20) ble forsøkt svindlet etter sykehustime",
    "tid": "2026-12-25T17:39:40+00:00",
    "lenke": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Nye bilar kan gje falsk tryggleik mot rust: – Kunden kan vere heilt uvitande",
-   "tid": "2026-12-25T13:47:55+00:00",
-   "lenke": "https://www.nrk.no/artikkel/nye-bilar-kan-gje-falsk-tryggleik-mot-rust-kunden-kan-vere-heilt-uvitande-1535216"
   }
  ]
 }
