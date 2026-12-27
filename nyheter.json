@@ -2,6 +2,48 @@
  "saker": [
   {
    "kilde": "BA",
+   "tittel": "Delte intim historie for å advare andre: – Kunne gått forferdelig galt",
+   "tid": "2026-12-27T23:04:28+00:00",
+   "lenke": "https://www.ba.no/ingeborg-bjerksund-gikk-med-samme-tampong-i-to-uker-na-advarer-hun-andre/s/80-8-151735"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Dette er byens mest sindige 16-åring",
+   "tid": "2026-12-27T22:44:13+00:00",
+   "lenke": "https://www.ba.no/malte-fismen-er-bergens-mest-sindige-16-aring/s/80-8-160975"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Treningssenter ble tvangsoppløst – håper å åpne i januar",
+   "tid": "2026-12-27T21:04:40+00:00",
+   "lenke": "https://www.bt.no/nyheter/okonomi/i/EbwePo/treningssenter-ble-tvangsopploest-haaper-aa-aapne-i-januar?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
+   "tid": "2026-12-27T20:37:23+00:00",
+   "lenke": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Sjekk prislisten: Betaler 20.000 for heiskort til hele familien",
+   "tid": "2026-12-27T20:28:42+00:00",
+   "lenke": "https://www.ba.no/familie-betaler-20-690-kroner-for-familiekort-i-alpinbakken-i-myrkdalen/s/80-8-169209"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "No kan ville dyr merke seg sjølve: – Ser eit stort potensial",
+   "tid": "2026-12-27T19:49:25+00:00",
+   "lenke": "https://www.nrk.no/artikkel/no-kan-ville-dyr-merke-seg-sjolve-ser-eit-stort-potensial-1534061"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Bil havnet i Sognefjorden: – Det så ut som de hadde panikk",
+   "tid": "2026-12-27T19:46:08+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/Pvy8pp/bil-havnet-i-sognefjorden-brukte-stopper-og-skjoeteledninger?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
    "tittel": "Reiste helt fra Sotra for å se de omdiskuterte lysene: – Aldri vært her på kveldstid",
    "tid": "2026-12-27T19:24:22+00:00",
    "lenke": "https://www.ba.no/reiste-helt-fra-sotra-for-a-se-de-omdiskuterte-lysene-aldri-vart-her-pa-kveldstid/s/80-8-170031"
@@ -14,7 +56,7 @@
   },
   {
    "kilde": "BA",
-   "tittel": "Båt sperrer vei i Godviksvingene: – Oi, håper vi kommer oss forbi",
+   "tittel": "Båt sperret veien i Godviksvingene: – Oi, håper vi kommer oss forbi",
    "tid": "2026-12-27T18:36:06+00:00",
    "lenke": "https://www.ba.no/bat-sperrer-vei/s/80-8-170073"
   },
@@ -49,12 +91,6 @@
    "lenke": "https://www.ba.no/slik-er-det-a-vare-tilskuer-pa-volleyball-i-bergen/v/80-8-158712"
   },
   {
-   "kilde": "BA",
-   "tittel": "Hvor er det best å være tilskuer?",
-   "tid": "2026-12-27T15:27:50+00:00",
-   "lenke": "https://www.ba.no/hvor-er-det-best-a-vare-tilskuer/s/80-8-162178"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Vassproblem for julejobbande arbeidarar på Stord – no er dei fleste kopla på igjen",
    "tid": "2026-12-27T15:26:01+00:00",
@@ -71,18 +107,6 @@
    "tittel": "Morten kjøpte en rønne. Nå skal han drive gård i Fyllingsdalen.",
    "tid": "2026-12-27T14:45:39+00:00",
    "lenke": "https://www.bt.no/byliv/i/g30BOL/saelen-gaard-skal-gjenoppstaa-morten-fredriksen-viser-rundt-og-forteller-om-planene?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Husker du dette nakenstuntet? Det endte med salgssuksess",
-   "tid": "2026-12-27T13:33:10+00:00",
-   "lenke": "https://www.ba.no/eiendomsmegler-eivind-kalve-i-bergen-kastet-klarne-og-fikk-400-000-visninger-pa-boligvideo/s/80-8-169104"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Her brenner bilen: – Fyfaen! Vi må løpe!",
-   "tid": "2026-12-27T13:24:49+00:00",
-   "lenke": "https://www.ba.no/her-brenner-bilen-fyfaen-vi-ma-lope/v/80-8-169785"
   },
   {
    "kilde": "NRK",
@@ -119,30 +143,6 @@
    "tittel": "Skal du bytte julegaven? Her er ekspertenes råd",
    "tid": "2026-12-27T08:07:54+00:00",
    "lenke": "https://www.bt.no/innenriks/i/lMz2a3/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Slik blir værskiftet",
-   "tid": "2026-12-27T08:05:46+00:00",
-   "lenke": "https://www.bt.no/vaer/i/g30lR1/her-er-julevarselet-dag-for-dag?utm_medium=rss"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Lastebilar for over 15 millionar kroner opp i røyk i Førde",
-   "tid": "2026-12-27T07:54:52+00:00",
-   "lenke": "https://www.nrk.no/artikkel/lastebilar-for-over-15-millionar-kroner-opp-i-royk-i-forde-1536999"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Fire lastebiler totalskadet: – Observerte flammer og hørte eksplosjonslyder",
-   "tid": "2026-12-27T07:13:03+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/Xo61e7/foerde-brann-i-fire-lastebiler-paa-norsk-gjenvinning-sitt-resirkuleringsanlegg?utm_medium=rss"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Karateroboten gjekk verda rundt",
-   "tid": "2026-12-26T19:09:44+00:00",
-   "lenke": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987"
   }
  ]
 }
