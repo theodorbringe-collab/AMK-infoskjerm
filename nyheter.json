@@ -1,6 +1,72 @@
 {
  "saker": [
   {
+   "kilde": "BA",
+   "tittel": "Reiste helt fra Sotra for å se de omdiskuterte lysene: – Aldri vært her på kveldstid",
+   "tid": "2026-12-27T19:24:22+00:00",
+   "lenke": "https://www.ba.no/reiste-helt-fra-sotra-for-a-se-de-omdiskuterte-lysene-aldri-vart-her-pa-kveldstid/s/80-8-170031"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Båt fall av hengar i Godviksvingene",
+   "tid": "2026-12-27T18:40:57+00:00",
+   "lenke": "https://www.nrk.no/artikkel/bat-fall-av-hengar-i-godviksvingene-1537034"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Båt sperrer vei i Godviksvingene: – Oi, håper vi kommer oss forbi",
+   "tid": "2026-12-27T18:36:06+00:00",
+   "lenke": "https://www.ba.no/bat-sperrer-vei/s/80-8-170073"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "«Heil Hitler!»",
+   "tid": "2026-12-27T18:21:15+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/EbwweK/hat-og-ekstremisme-begynner-i-det-smaa?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "– Det er så vidt det er nok snø, men det går bra",
+   "tid": "2026-12-27T18:12:36+00:00",
+   "lenke": "https://www.nrk.no/artikkel/det-er-sa-vidt-det-er-nok-sno-men-det-gar-bra-1536769"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Disse møtene kommer Steinar til å savne",
+   "tid": "2026-12-27T18:12:29+00:00",
+   "lenke": "https://www.ba.no/steinar-sellevoll-har-ledet-nordnes-verksteder-i-ti-ar-na-blir-han-pensjonist/f/80-8-164704"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Kvinne pågrepet etter knivepisode i sentrum",
+   "tid": "2026-12-27T16:03:03+00:00",
+   "lenke": "https://www.ba.no/kvinne-pagrepet-etter-knivepisode-i-sandviken/s/80-8-169950"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "– Kjempestemning",
+   "tid": "2026-12-27T15:54:04+00:00",
+   "lenke": "https://www.ba.no/slik-er-det-a-vare-tilskuer-pa-volleyball-i-bergen/v/80-8-158712"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Hvor er det best å være tilskuer?",
+   "tid": "2026-12-27T15:27:50+00:00",
+   "lenke": "https://www.ba.no/hvor-er-det-best-a-vare-tilskuer/s/80-8-162178"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Vassproblem for julejobbande arbeidarar på Stord – no er dei fleste kopla på igjen",
+   "tid": "2026-12-27T15:26:01+00:00",
+   "lenke": "https://www.nrk.no/artikkel/vassproblem-for-julejobbande-arbeidarar-pa-stord-no-er-dei-fleste-kopla-pa-igjen-1537022"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Fant noe de ikke visste at de savnet",
+   "tid": "2026-12-27T15:06:28+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/kM3VnA/fant-noe-de-ikke-visste-at-de-savnet?utm_medium=rss"
+  },
+  {
    "kilde": "BT",
    "tittel": "Morten kjøpte en rønne. Nå skal han drive gård i Fyllingsdalen.",
    "tid": "2026-12-27T14:45:39+00:00",
@@ -19,12 +85,6 @@
    "lenke": "https://www.ba.no/her-brenner-bilen-fyfaen-vi-ma-lope/v/80-8-169785"
   },
   {
-   "kilde": "BA",
-   "tittel": "Trafikkulykke ved Hardangervidda",
-   "tid": "2026-12-27T13:01:00+00:00",
-   "lenke": "https://www.ba.no/trafikkulykke-ved-hardangervidda/s/80-8-169776"
-  },
-  {
    "kilde": "NRK",
    "tittel": "To personar til sjukehus etter trafikkulukke på Rv. 7 i Eidfjord",
    "tid": "2026-12-27T12:59:54+00:00",
@@ -32,45 +92,15 @@
   },
   {
    "kilde": "BT",
-   "tittel": "Datainnbrudd hos DNB: – Tar hendelsen svært alvorlig",
+   "tittel": "Datainnbrudd hos DNB: Kan ha fått info om nesten 10.000 kunder",
    "tid": "2026-12-27T12:56:06+00:00",
    "lenke": "https://www.bt.no/innenriks/i/Br39Q9/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Datainnbrudd hos DNB: – Tar hendelsen svært alvorlig",
-   "tid": "2026-12-27T12:15:34+00:00",
-   "lenke": "https://www.ba.no/datainnbrudd-hos-dnb-tar-hendelsen-svart-alvorlig/s/80-8-169770"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Her brenner bilen",
-   "tid": "2026-12-27T11:04:31+00:00",
-   "lenke": "https://www.ba.no/her-brenner-bilen/v/80-8-169707"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Her brenner bilen",
-   "tid": "2026-12-27T10:51:20+00:00",
-   "lenke": "https://www.ba.no/bilbrann-prproj/v/80-8-169668"
   },
   {
    "kilde": "NRK",
    "tittel": "Bil hamna i fjorden i Sogn – alvorleg tilstand for ein person",
    "tid": "2026-12-27T10:27:29+00:00",
    "lenke": "https://www.nrk.no/artikkel/bil-hamna-i-fjorden-i-sogn-alvorleg-tilstand-for-ein-person-1537009"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Christina har et ønske: – Ta heller kontakt nå enn i romjulen!",
-   "tid": "2026-12-27T10:23:00+00:00",
-   "lenke": "https://www.ba.no/christina-har-et-onske-ta-heller-kontakt-na-enn-i-romjulen/s/80-8-169644"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Her får hun beskjeden",
-   "tid": "2026-12-27T09:48:57+00:00",
-   "lenke": "https://www.ba.no/her-far-hun-beskjeden/v/80-8-169368"
   },
   {
    "kilde": "NRK",
@@ -109,40 +139,10 @@
    "lenke": "https://www.bt.no/hendelser/i/Xo61e7/foerde-brann-i-fire-lastebiler-paa-norsk-gjenvinning-sitt-resirkuleringsanlegg?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Kvinne pågrepet for vold: – Hun skallet til en politibetjent",
-   "tid": "2026-12-27T06:30:18+00:00",
-   "lenke": "https://www.bt.no/krim/i/ezPg6a/80-politioppdrag-i-bergen-natt-til-3-juledag-en-kvinne-skallet-til-en-politibetjent?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "De ansatte fikk tariffavtale. Så ble flere av dem sagt opp.",
-   "tid": "2026-12-27T06:21:31+00:00",
-   "lenke": "https://www.bt.no/byliv/i/lMz149/bergen-brunsj-mener-de-har-faatt-paa-plass-en-avtale-og-drift-som-er-baerekraftig?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Karateroboten gjekk verda rundt",
    "tid": "2026-12-26T19:09:44+00:00",
    "lenke": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Oransje snøskredfare i fjellet – og no kjem det også varsel om kraftig snøfokk",
-   "tid": "2026-12-26T16:18:30+00:00",
-   "lenke": "https://www.nrk.no/artikkel/oransje-snoskredfare-i-fjellet-og-no-kjem-det-ogsa-varsel-om-kraftig-snofokk-1536981"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Opna for fri ferdsel ved Fossmark etter trafikkulukke",
-   "tid": "2026-12-26T14:40:51+00:00",
-   "lenke": "https://www.nrk.no/artikkel/opna-for-fri-ferdsel-ved-fossmark-etter-trafikkulukke-1536976"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Frykta 89 meter langt lasteskip skulle driva på land i Bremanger",
-   "tid": "2026-12-26T11:24:48+00:00",
-   "lenke": "https://www.nrk.no/artikkel/frykta-89-meter-langt-lasteskip-skulle-driva-pa-land-i-bremanger-1536968"
   }
  ]
 }
