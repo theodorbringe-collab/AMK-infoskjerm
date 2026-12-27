@@ -1,10 +1,106 @@
 {
  "saker": [
   {
+   "kilde": "BT",
+   "tittel": "Morten kjøpte en rønne. Nå skal han drive gård i Fyllingsdalen.",
+   "tid": "2026-12-27T14:45:39+00:00",
+   "lenke": "https://www.bt.no/byliv/i/g30BOL/saelen-gaard-skal-gjenoppstaa-morten-fredriksen-viser-rundt-og-forteller-om-planene?utm_medium=rss"
+  },
+  {
    "kilde": "BA",
-   "tittel": "Travel natt for politiet: 80 oppdrag fra midnatt",
-   "tid": "2026-12-27T07:20:00+00:00",
-   "lenke": "https://www.ba.no/travel-natt-for-politiet-80-oppdrag-fra-midnatt/s/80-8-169584"
+   "tittel": "Husker du dette nakenstuntet? Det endte med salgssuksess",
+   "tid": "2026-12-27T13:33:10+00:00",
+   "lenke": "https://www.ba.no/eiendomsmegler-eivind-kalve-i-bergen-kastet-klarne-og-fikk-400-000-visninger-pa-boligvideo/s/80-8-169104"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Her brenner bilen: – Fyfaen! Vi må løpe!",
+   "tid": "2026-12-27T13:24:49+00:00",
+   "lenke": "https://www.ba.no/her-brenner-bilen-fyfaen-vi-ma-lope/v/80-8-169785"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Trafikkulykke ved Hardangervidda",
+   "tid": "2026-12-27T13:01:00+00:00",
+   "lenke": "https://www.ba.no/trafikkulykke-ved-hardangervidda/s/80-8-169776"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "To personar til sjukehus etter trafikkulukke på Rv. 7 i Eidfjord",
+   "tid": "2026-12-27T12:59:54+00:00",
+   "lenke": "https://www.nrk.no/artikkel/to-personar-til-sjukehus-etter-trafikkulukke-pa-rv-7-i-eidfjord-1537015"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Datainnbrudd hos DNB: – Tar hendelsen svært alvorlig",
+   "tid": "2026-12-27T12:56:06+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/Br39Q9/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Datainnbrudd hos DNB: – Tar hendelsen svært alvorlig",
+   "tid": "2026-12-27T12:15:34+00:00",
+   "lenke": "https://www.ba.no/datainnbrudd-hos-dnb-tar-hendelsen-svart-alvorlig/s/80-8-169770"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Her brenner bilen",
+   "tid": "2026-12-27T11:04:31+00:00",
+   "lenke": "https://www.ba.no/her-brenner-bilen/v/80-8-169707"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Her brenner bilen",
+   "tid": "2026-12-27T10:51:20+00:00",
+   "lenke": "https://www.ba.no/bilbrann-prproj/v/80-8-169668"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Bil hamna i fjorden i Sogn – alvorleg tilstand for ein person",
+   "tid": "2026-12-27T10:27:29+00:00",
+   "lenke": "https://www.nrk.no/artikkel/bil-hamna-i-fjorden-i-sogn-alvorleg-tilstand-for-ein-person-1537009"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Christina har et ønske: – Ta heller kontakt nå enn i romjulen!",
+   "tid": "2026-12-27T10:23:00+00:00",
+   "lenke": "https://www.ba.no/christina-har-et-onske-ta-heller-kontakt-na-enn-i-romjulen/s/80-8-169644"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Her får hun beskjeden",
+   "tid": "2026-12-27T09:48:57+00:00",
+   "lenke": "https://www.ba.no/her-far-hun-beskjeden/v/80-8-169368"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Travel natt for politiet i Vestland – tre sikta for vald",
+   "tid": "2026-12-27T08:40:49+00:00",
+   "lenke": "https://www.nrk.no/artikkel/travel-natt-for-politiet-i-vestland-tre-sikta-for-vald-1537005"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Siste frist for redusert skatt",
+   "tid": "2026-12-27T08:32:27+00:00",
+   "lenke": "https://www.bt.no/politikk/i/0v4dzM/siste-frist-for-redusert-skatt?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Skal du bytte julegaven? Her er ekspertenes råd",
+   "tid": "2026-12-27T08:07:54+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/lMz2a3/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slik blir værskiftet",
+   "tid": "2026-12-27T08:05:46+00:00",
+   "lenke": "https://www.bt.no/vaer/i/g30lR1/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Lastebilar for over 15 millionar kroner opp i røyk i Førde",
+   "tid": "2026-12-27T07:54:52+00:00",
+   "lenke": "https://www.nrk.no/artikkel/lastebilar-for-over-15-millionar-kroner-opp-i-royk-i-forde-1536999"
   },
   {
    "kilde": "BT",
@@ -25,88 +121,16 @@
    "lenke": "https://www.bt.no/byliv/i/lMz149/bergen-brunsj-mener-de-har-faatt-paa-plass-en-avtale-og-drift-som-er-baerekraftig?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Familien har tatt tilbake «hustelefonen»: – Håper det blir en bølge",
-   "tid": "2026-12-27T06:05:59+00:00",
-   "lenke": "https://www.bt.no/familieogoppvekst/i/6PkQy0/familien-har-tatt-tilbake-hustelefonen-haaper-det-blir-en-boelge?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Bilbrann i sentrum",
-   "tid": "2026-12-26T23:52:37+00:00",
-   "lenke": "https://www.ba.no/bilbrann-i-sentrum/s/80-8-169557"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Gamblet der Brann ikke ville",
-   "tid": "2026-12-26T22:57:06+00:00",
-   "lenke": "https://www.ba.no/viking-sjef-eirik-bjorno-slik-traff-han-med-millionveddemalet/s/80-8-159444"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Johanne (28) er aldri edru på første date: – Alkohol er nesten blitt en selvfølge",
-   "tid": "2026-12-26T22:30:57+00:00",
-   "lenke": "https://www.ba.no/johanne-austrheim-var-pa-sin-forste-edru-date-alkohol-er-nesten-en-selvfolge/s/80-8-147295"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Brannutrykning til Ole Bull Scene etter utløst brannalarm",
-   "tid": "2026-12-26T21:28:02+00:00",
-   "lenke": "https://www.ba.no/brannalarm-utlost-pa-ole-bull-scene/s/80-8-169533"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "De geniale AirPods-funksjonene du ikke kjenner til",
-   "tid": "2026-12-26T21:05:08+00:00",
-   "lenke": "https://www.ba.no/airpods/orepropper/apple/de-fleste-bruker-airpods-feil-disse-innstillingene-bor-du-sla-pa-na/s/80-95-368407"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Progresjon-sjefen åpner opp om julaften-drama: – Plutselig var vi på Finn på billigsalg",
-   "tid": "2026-12-26T20:54:11+00:00",
-   "lenke": "https://www.ba.no/progresjon-sjefen-apner-opp-om-julaften-drama-plutselig-var-vi-pa-finn-pa-billigsalg/s/80-8-169413"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "På jakt etter to streker",
-   "tid": "2026-12-26T20:20:09+00:00",
-   "lenke": "https://www.bt.no/amagasinet/i/yz72RJ/gynekolog-aage-huseby-de-fleste-kommer-i-maal-paa-et-eller-annet-vis?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Politiet: – Mor rygget på barn (1) i Alver",
-   "tid": "2026-12-26T19:23:13+00:00",
-   "lenke": "https://www.ba.no/politiet-mor-skal-ha-ha-rygget-pa-barn-1/s/80-8-169521"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Karateroboten gjekk verda rundt",
    "tid": "2026-12-26T19:09:44+00:00",
    "lenke": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987"
   },
   {
-   "kilde": "BT",
-   "tittel": "Lei av å tape i Monopol?",
-   "tid": "2026-12-26T18:30:08+00:00",
-   "lenke": "https://www.bt.no/sprek/i/yz7dLe/lei-av-aa-tape-i-monopol?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Denne menyen er virkelig verdt å få med seg!",
-   "tid": "2026-12-26T16:30:45+00:00",
-   "lenke": "https://www.bt.no/kultur/anmeldelser/i/JnEXRm/steppeulven-uler-etter-nye-gjester-og-jeg-kommer-loepende?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Oransje snøskredfare i fjellet – og no kjem det også varsel om kraftig snøfokk",
    "tid": "2026-12-26T16:18:30+00:00",
    "lenke": "https://www.nrk.no/artikkel/oransje-snoskredfare-i-fjellet-og-no-kjem-det-ogsa-varsel-om-kraftig-snofokk-1536981"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "En aldeles utsøkt film",
-   "tid": "2026-12-26T15:40:01+00:00",
-   "lenke": "https://www.bt.no/kultur/anmeldelser/i/6Pkeao/en-aldeles-utsoekt-film?utm_medium=rss"
   },
   {
    "kilde": "NRK",
@@ -119,30 +143,6 @@
    "tittel": "Frykta 89 meter langt lasteskip skulle driva på land i Bremanger",
    "tid": "2026-12-26T11:24:48+00:00",
    "lenke": "https://www.nrk.no/artikkel/frykta-89-meter-langt-lasteskip-skulle-driva-pa-land-i-bremanger-1536968"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
-   "tid": "2026-12-26T09:51:21+00:00",
-   "lenke": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Ung bilførar mista førarkortet etter å ha køyrt inn i hage i Blomsterdalen",
-   "tid": "2026-12-26T07:29:59+00:00",
-   "lenke": "https://www.nrk.no/artikkel/ung-bilforar-mista-forarkortet-etter-a-ha-koyrt-inn-i-hage-i-blomsterdalen-1536957"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Politiet ønsker hjelp til å identifisere bil etter ulykke i Fyllingsdalen",
-   "tid": "2026-12-25T18:04:31+00:00",
-   "lenke": "https://www.nrk.no/artikkel/politiet-onsker-hjelp-til-a-identifisere-bil-etter-ulykke-i-fyllingsdalen-1536947"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "«Cecilie» (20) ble forsøkt svindlet etter sykehustime",
-   "tid": "2026-12-25T17:39:40+00:00",
-   "lenke": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946"
   }
  ]
 }
