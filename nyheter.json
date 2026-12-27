@@ -2,6 +2,24 @@
  "saker": [
   {
    "kilde": "BA",
+   "tittel": "Bilbrann i sentrum",
+   "tid": "2026-12-26T23:52:37+00:00",
+   "lenke": "https://www.ba.no/bilbrann-i-sentrum/s/80-8-169557"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Gamblet der Brann ikke ville",
+   "tid": "2026-12-26T22:57:06+00:00",
+   "lenke": "https://www.ba.no/viking-sjef-eirik-bjorno-slik-traff-han-med-millionveddemalet/s/80-8-159444"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Johanne (28) er aldri edru på første date: – Alkohol er nesten blitt en selvfølge",
+   "tid": "2026-12-26T22:30:57+00:00",
+   "lenke": "https://www.ba.no/johanne-austrheim-var-pa-sin-forste-edru-date-alkohol-er-nesten-en-selvfolge/s/80-8-147295"
+  },
+  {
+   "kilde": "BA",
    "tittel": "Brannutrykning til Ole Bull Scene etter utløst brannalarm",
    "tid": "2026-12-26T21:28:02+00:00",
    "lenke": "https://www.ba.no/brannalarm-utlost-pa-ole-bull-scene/s/80-8-169533"
@@ -26,7 +44,7 @@
   },
   {
    "kilde": "BA",
-   "tittel": "Politiet: – Mor skal ha rygget på barn (1) i Alver",
+   "tittel": "Politiet: – Mor rygget på barn (1) i Alver",
    "tid": "2026-12-26T19:23:13+00:00",
    "lenke": "https://www.ba.no/politiet-mor-skal-ha-ha-rygget-pa-barn-1/s/80-8-169521"
   },
@@ -43,28 +61,10 @@
    "lenke": "https://www.ba.no/aggressiv-mann-har-last-seg-inn-pa-burger-kings-toalett/s/80-8-169515"
   },
   {
-   "kilde": "BA",
-   "tittel": "Kebabkonge og velgjører: – Det var noen tøffe år i starten",
-   "tid": "2026-12-26T18:37:50+00:00",
-   "lenke": "https://www.ba.no/kebabkonge-og-velgjorer-det-var-noen-toffe-ar-i-starten/s/80-8-146449"
-  },
-  {
    "kilde": "BT",
    "tittel": "Lei av å tape i Monopol?",
    "tid": "2026-12-26T18:30:08+00:00",
    "lenke": "https://www.bt.no/sprek/i/yz7dLe/lei-av-aa-tape-i-monopol?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Det Kavli-sjefen har i smøreosten overrasker",
-   "tid": "2026-12-26T18:14:37+00:00",
-   "lenke": "https://www.ba.no/det-kavli-sjefen-har-i-smoreosten-overrasker/f/80-8-169509"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Her river hun BAs ark i stykker: – Det er helt feil!",
-   "tid": "2026-12-26T16:31:50+00:00",
-   "lenke": "https://www.ba.no/her-river-hun-bas-ark-i-stykker-det-er-helt-feil/s/80-8-122220"
   },
   {
    "kilde": "BT",
