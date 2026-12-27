@@ -2,6 +2,36 @@
  "saker": [
   {
    "kilde": "BA",
+   "tittel": "Travel natt for politiet: 80 oppdrag fra midnatt",
+   "tid": "2026-12-27T07:20:00+00:00",
+   "lenke": "https://www.ba.no/travel-natt-for-politiet-80-oppdrag-fra-midnatt/s/80-8-169584"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Fire lastebiler totalskadet: – Observerte flammer og hørte eksplosjonslyder",
+   "tid": "2026-12-27T07:13:03+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/Xo61e7/foerde-brann-i-fire-lastebiler-paa-norsk-gjenvinning-sitt-resirkuleringsanlegg?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Kvinne pågrepet for vold: – Hun skallet til en politibetjent",
+   "tid": "2026-12-27T06:30:18+00:00",
+   "lenke": "https://www.bt.no/krim/i/ezPg6a/80-politioppdrag-i-bergen-natt-til-3-juledag-en-kvinne-skallet-til-en-politibetjent?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "De ansatte fikk tariffavtale. Så ble flere av dem sagt opp.",
+   "tid": "2026-12-27T06:21:31+00:00",
+   "lenke": "https://www.bt.no/byliv/i/lMz149/bergen-brunsj-mener-de-har-faatt-paa-plass-en-avtale-og-drift-som-er-baerekraftig?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Familien har tatt tilbake «hustelefonen»: – Håper det blir en bølge",
+   "tid": "2026-12-27T06:05:59+00:00",
+   "lenke": "https://www.bt.no/familieogoppvekst/i/6PkQy0/familien-har-tatt-tilbake-hustelefonen-haaper-det-blir-en-boelge?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
    "tittel": "Bilbrann i sentrum",
    "tid": "2026-12-26T23:52:37+00:00",
    "lenke": "https://www.ba.no/bilbrann-i-sentrum/s/80-8-169557"
@@ -55,12 +85,6 @@
    "lenke": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987"
   },
   {
-   "kilde": "BA",
-   "tittel": "– Aggressiv mann har låst seg inn på Burger Kings toalett",
-   "tid": "2026-12-26T18:56:46+00:00",
-   "lenke": "https://www.ba.no/aggressiv-mann-har-last-seg-inn-pa-burger-kings-toalett/s/80-8-169515"
-  },
-  {
    "kilde": "BT",
    "tittel": "Lei av å tape i Monopol?",
    "tid": "2026-12-26T18:30:08+00:00",
@@ -85,40 +109,16 @@
    "lenke": "https://www.bt.no/kultur/anmeldelser/i/6Pkeao/en-aldeles-utsoekt-film?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Ni råd parterapeutene gjentar og gjentar",
-   "tid": "2026-12-26T15:23:39+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/QrxbvQ/ni-raad-parterapeutene-gjentar-og-gjentar?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Opna for fri ferdsel ved Fossmark etter trafikkulukke",
    "tid": "2026-12-26T14:40:51+00:00",
    "lenke": "https://www.nrk.no/artikkel/opna-for-fri-ferdsel-ved-fossmark-etter-trafikkulukke-1536976"
   },
   {
-   "kilde": "BT",
-   "tittel": "Boligen ble solgt like etter de flyttet inn. Så fikk de oppsigelsen.",
-   "tid": "2026-12-26T13:07:39+00:00",
-   "lenke": "https://www.bt.no/husoghjem/i/lMEk1G/vi-foeler-oss-som-en-brikke-i-spillet-sier-ingeborg-skrede?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Inkassoselskap rammet av dataangrep",
-   "tid": "2026-12-26T11:28:19+00:00",
-   "lenke": "https://www.bt.no/digital/i/8PB87d/dataangrep-hos-inkassoselskap-rammer-flere-vestlandskommuner?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Frykta 89 meter langt lasteskip skulle driva på land i Bremanger",
    "tid": "2026-12-26T11:24:48+00:00",
    "lenke": "https://www.nrk.no/artikkel/frykta-89-meter-langt-lasteskip-skulle-driva-pa-land-i-bremanger-1536968"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Juniorgapet: Hvem får jobb når KI tar nybegynneroppgavene?",
-   "tid": "2026-12-26T09:51:48+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/4EzeVG/juniorgapet-hvem-faar-jobb-naar-ki-tar-nybegynneroppgavene?utm_medium=rss"
   },
   {
    "kilde": "NRK",
