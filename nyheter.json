@@ -1,6 +1,84 @@
 {
  "saker": [
   {
+   "kilde": "BT",
+   "tittel": "Nesten 145.000 pakker er ikke hentet hos Posten",
+   "tid": "2026-12-28T11:05:07+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/Vx17pp/nesten-145-000-pakker-er-ikke-hentet-hos-posten?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "– Begge ble skrevet ut i dag",
+   "tid": "2026-12-28T11:02:39+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/Oy35mE/bil-i-fjorden-i-sogndal-begge-ble-skrevet-ut-i-dag?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Juletrafikken over fjellet – her er det heilt stengt",
+   "tid": "2026-12-28T09:46:02+00:00",
+   "lenke": "https://www.nrk.no/artikkel/juletrafikken-over-fjellet-her-er-det-heilt-stengt-1537052"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Test av flekkfjerner: Billig såpestykke slår Vanish og OMO",
+   "tid": "2026-12-28T09:21:01+00:00",
+   "lenke": "https://www.ba.no/flekkfjerning/best-i-test-flekkfjerning/vanish/test-av-flekkfjerner-billig-sapestykke-slar-vanish-og-omo/r/80-95-370801"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Dette er ein desperat president",
+   "tid": "2026-12-28T09:16:35+00:00",
+   "lenke": "https://www.bt.no/btmeninger/kommentar/i/yz7bAg/cuba-viser-at-trump-er-desperat?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "– Hærverk med drittungefaktor",
+   "tid": "2026-12-28T07:14:15+00:00",
+   "lenke": "https://www.ba.no/politiet-innbrudd-pa-mohlenpris/s/80-8-170274"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "USA bombet mål i Havanna – eksperter avviser at Cuba utgjør militær trussel",
+   "tid": "2026-12-28T07:13:35+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/kM3gnB/trump-usa-har-gjennomfoert-et-angrep-mot-cuba?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Én død og flere savnet etter at boligblokk raste i Tyskland",
+   "tid": "2026-12-28T07:04:14+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/j3zeyq/elleve-savnet-etter-at-boligblokk-raste-i-tyskland?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Bergens rederistolthet som døde, men lever",
+   "tid": "2026-12-28T07:00:00+00:00",
+   "lenke": "https://www.ba.no/finn-bjorn-tonder-om-det-det-bergenske-dampskibsselskab-175-arsjubileum-i-2026/o/80-8-164353"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Når himmelen faller ned",
+   "tid": "2026-12-28T07:00:00+00:00",
+   "lenke": "https://www.ba.no/nar-himmelen-faller-ned/o/80-8-169443"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slik tror økonomene folks økonomi blir i 2027: Mer i lommeboken, men økt rente",
+   "tid": "2026-12-28T06:48:52+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/Br3PPE/slik-tror-oekonomene-folks-oekonomi-blir-i-2027?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Stadig flere spør om Donald Trump er egnet som president",
+   "tid": "2026-12-28T06:24:34+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/4Ezkea/stadig-flere-spoer-om-donald-trump-er-egnet-som-president?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Nyttårsværet: Her er siste nytt",
+   "tid": "2026-12-28T06:02:53+00:00",
+   "lenke": "https://www.bt.no/vaer/i/Qrx4A4/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
    "kilde": "BA",
    "tittel": "Delte intim historie for å advare andre: – Kunne gått forferdelig galt",
    "tid": "2026-12-27T23:04:28+00:00",
@@ -11,12 +89,6 @@
    "tittel": "Dette er byens mest sindige 16-åring",
    "tid": "2026-12-27T22:44:13+00:00",
    "lenke": "https://www.ba.no/malte-fismen-er-bergens-mest-sindige-16-aring/s/80-8-160975"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Treningssenter ble tvangsoppløst – håper å åpne i januar",
-   "tid": "2026-12-27T21:04:40+00:00",
-   "lenke": "https://www.bt.no/nyheter/okonomi/i/EbwePo/treningssenter-ble-tvangsopploest-haaper-aa-aapne-i-januar?utm_medium=rss"
   },
   {
    "kilde": "NRK",
@@ -37,12 +109,6 @@
    "lenke": "https://www.nrk.no/artikkel/no-kan-ville-dyr-merke-seg-sjolve-ser-eit-stort-potensial-1534061"
   },
   {
-   "kilde": "BT",
-   "tittel": "Bil havnet i Sognefjorden: – Det så ut som de hadde panikk",
-   "tid": "2026-12-27T19:46:08+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/Pvy8pp/bil-havnet-i-sognefjorden-brukte-stopper-og-skjoeteledninger?utm_medium=rss"
-  },
-  {
    "kilde": "BA",
    "tittel": "Reiste helt fra Sotra for å se de omdiskuterte lysene: – Aldri vært her på kveldstid",
    "tid": "2026-12-27T19:24:22+00:00",
@@ -55,40 +121,10 @@
    "lenke": "https://www.nrk.no/artikkel/bat-fall-av-hengar-i-godviksvingene-1537034"
   },
   {
-   "kilde": "BA",
-   "tittel": "Båt sperret veien i Godviksvingene: – Oi, håper vi kommer oss forbi",
-   "tid": "2026-12-27T18:36:06+00:00",
-   "lenke": "https://www.ba.no/bat-sperrer-vei/s/80-8-170073"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "«Heil Hitler!»",
-   "tid": "2026-12-27T18:21:15+00:00",
-   "lenke": "https://www.bt.no/btmeninger/debatt/i/EbwweK/hat-og-ekstremisme-begynner-i-det-smaa?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "– Det er så vidt det er nok snø, men det går bra",
    "tid": "2026-12-27T18:12:36+00:00",
    "lenke": "https://www.nrk.no/artikkel/det-er-sa-vidt-det-er-nok-sno-men-det-gar-bra-1536769"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Disse møtene kommer Steinar til å savne",
-   "tid": "2026-12-27T18:12:29+00:00",
-   "lenke": "https://www.ba.no/steinar-sellevoll-har-ledet-nordnes-verksteder-i-ti-ar-na-blir-han-pensjonist/f/80-8-164704"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Kvinne pågrepet etter knivepisode i sentrum",
-   "tid": "2026-12-27T16:03:03+00:00",
-   "lenke": "https://www.ba.no/kvinne-pagrepet-etter-knivepisode-i-sandviken/s/80-8-169950"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "– Kjempestemning",
-   "tid": "2026-12-27T15:54:04+00:00",
-   "lenke": "https://www.ba.no/slik-er-det-a-vare-tilskuer-pa-volleyball-i-bergen/v/80-8-158712"
   },
   {
    "kilde": "NRK",
@@ -97,52 +133,16 @@
    "lenke": "https://www.nrk.no/artikkel/vassproblem-for-julejobbande-arbeidarar-pa-stord-no-er-dei-fleste-kopla-pa-igjen-1537022"
   },
   {
-   "kilde": "BT",
-   "tittel": "Fant noe de ikke visste at de savnet",
-   "tid": "2026-12-27T15:06:28+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/kM3VnA/fant-noe-de-ikke-visste-at-de-savnet?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Morten kjøpte en rønne. Nå skal han drive gård i Fyllingsdalen.",
-   "tid": "2026-12-27T14:45:39+00:00",
-   "lenke": "https://www.bt.no/byliv/i/g30BOL/saelen-gaard-skal-gjenoppstaa-morten-fredriksen-viser-rundt-og-forteller-om-planene?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "To personar til sjukehus etter trafikkulukke på Rv. 7 i Eidfjord",
    "tid": "2026-12-27T12:59:54+00:00",
    "lenke": "https://www.nrk.no/artikkel/to-personar-til-sjukehus-etter-trafikkulukke-pa-rv-7-i-eidfjord-1537015"
   },
   {
-   "kilde": "BT",
-   "tittel": "Datainnbrudd hos DNB: Kan ha fått info om nesten 10.000 kunder",
-   "tid": "2026-12-27T12:56:06+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/Br39Q9/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Bil hamna i fjorden i Sogn – alvorleg tilstand for ein person",
    "tid": "2026-12-27T10:27:29+00:00",
    "lenke": "https://www.nrk.no/artikkel/bil-hamna-i-fjorden-i-sogn-alvorleg-tilstand-for-ein-person-1537009"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Travel natt for politiet i Vestland – tre sikta for vald",
-   "tid": "2026-12-27T08:40:49+00:00",
-   "lenke": "https://www.nrk.no/artikkel/travel-natt-for-politiet-i-vestland-tre-sikta-for-vald-1537005"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Siste frist for redusert skatt",
-   "tid": "2026-12-27T08:32:27+00:00",
-   "lenke": "https://www.bt.no/politikk/i/0v4dzM/siste-frist-for-redusert-skatt?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Skal du bytte julegaven? Her er ekspertenes råd",
-   "tid": "2026-12-27T08:07:54+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/lMz2a3/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss"
   }
  ]
 }
