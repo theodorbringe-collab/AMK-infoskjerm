@@ -1,6 +1,42 @@
 {
  "saker": [
   {
+   "kilde": "BA",
+   "tittel": "Medaljenes skjulte prislapp",
+   "tid": "2026-12-28T22:31:15+00:00",
+   "lenke": "https://www.ba.no/medaljenes-skjulte-prislapp/s/80-8-164044"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Har vært stengt i to år: Sjekk forvandlingen",
+   "tid": "2026-12-28T22:31:13+00:00",
+   "lenke": "https://www.ba.no/na-flytter-350-nye-og-gamle-leietakere-tilbake-i-handelens-og-sjofartens-hus-i-bergen-etter-oppussingen/s/80-8-164866"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Slik blir nyttårsaften 2026",
+   "tid": "2026-12-28T22:30:09+00:00",
+   "lenke": "https://www.ba.no/slik-blir-nyttarsaften-2026/s/80-8-170304"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Ferge mistet redningsflåte på sjøen",
+   "tid": "2026-12-28T21:44:07+00:00",
+   "lenke": "https://www.ba.no/har-mistet-redningsflate-pa-sjoen/s/80-8-170823"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Demonstranter samles over hele verden etter angrepet på Cuba",
+   "tid": "2026-12-28T21:41:02+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/oM6obj/demonstranter-samles-over-hele-verden-etter-angrepet-paa-cuba?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Finlands president: Putin innrømmer at det var en russisk rakett i finsk luftrom",
+   "tid": "2026-12-28T21:40:47+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/j3z5Eo/finlands-president-putin-innroemmer-at-det-var-en-russisk-rakett-i-finsk-luftrom?utm_medium=rss"
+  },
+  {
    "kilde": "BT",
    "tittel": "Hver bil er verdt millioner. Sjefen fikk sjokk.",
    "tid": "2026-12-28T20:56:00+00:00",
@@ -55,12 +91,6 @@
    "lenke": "https://www.bt.no/utenriks/i/ezPpX4/ud-gjeninnfoerer-reiseadvarsel-for-cuba?utm_medium=rss"
   },
   {
-   "kilde": "BA",
-   "tittel": "Smell i tidenes første finale",
-   "tid": "2026-12-28T18:39:18+00:00",
-   "lenke": "https://www.ba.no/bergen-handball-overkjores-i-cupfinalen-mot-elverum/s/80-8-170649"
-  },
-  {
    "kilde": "BT",
    "tittel": "Den unike boligen er tegnet som et tre: – Skaper en fantastisk følelse av ro",
    "tid": "2026-12-28T18:30:05+00:00",
@@ -79,40 +109,10 @@
    "lenke": "https://www.bt.no/btmeninger/kommentar/i/Vx1BGV/fjorden-baby?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Innbyggere på Cuba: – Fortsatt litt redde",
-   "tid": "2026-12-28T17:34:57+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/wd8oxG/innbyggere-paa-cuba-fortsatt-litt-redde?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Takker for seg: – Familien kommer først",
-   "tid": "2026-12-28T17:28:16+00:00",
-   "lenke": "https://www.ba.no/takker-for-seg-familien-kommer-forst/s/80-8-124980"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Spektakulære skyer farget himmelen over «hele» byen",
-   "tid": "2026-12-28T17:02:27+00:00",
-   "lenke": "https://www.ba.no/spektakulare-skyer-farget-himmelen-over-hele-byen/s/80-8-170589"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "VM-tittelen glapp for Carlsen: – Klarte ikke å holde nervene i sjakk",
-   "tid": "2026-12-28T16:46:29+00:00",
-   "lenke": "https://www.bt.no/sport/i/pMpanj/vm-tittelen-glapp-for-carlsen-klarte-ikke-aa-holde-nervene-i-sjakk?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Bønder må velje om å satse eller legge ned – Lina (32) investerer for millionar",
    "tid": "2026-12-28T16:38:10+00:00",
    "lenke": "https://www.nrk.no/artikkel/bonder-ma-velje-om-a-satse-eller-legge-ned-lina-32-investerer-for-millionar-1535919"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Så mye koster hyttekosen: – Vel anvendte penger!",
-   "tid": "2026-12-28T15:32:07+00:00",
-   "lenke": "https://www.ba.no/sa-mye-koster-hyttedrommen-100-000-kroner-i-aret/s/80-8-169167"
   },
   {
    "kilde": "NRK",
