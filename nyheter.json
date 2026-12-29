@@ -1,28 +1,136 @@
 {
  "saker": [
   {
-   "kilde": "BT",
-   "tittel": "Ny forsinkelse for Augebygget etter brannen",
-   "tid": "2026-12-29T12:03:54+00:00",
-   "lenke": "https://www.bt.no/helse/i/Br3QBg/etter-brannen-paa-haukeland-ny-forsinkelse-for-augebygget-flere-tusen-pasienter-blir-rammet?utm_medium=rss"
+   "kilde": "BA",
+   "tittel": "Nokre sekund med «moro» kosta hunden min livet",
+   "tid": "2026-12-29T19:46:51+00:00",
+   "lenke": "https://www.ba.no/bitta-bothun-bjornsdotter-matte-ta-farvel-med-hunden-sin-etter-ulovleg-fyrverkeri-eg-er-djupt-fortvila/o/80-8-171030"
   },
   {
    "kilde": "BA",
-   "tittel": "Kvinne dømt for drapsforsøk på psykiatrisk institusjon",
-   "tid": "2026-12-29T11:57:22+00:00",
-   "lenke": "https://www.ba.no/kvinne-domt-for-drapsforsok-pa-psykiatrisk-institusjon/s/80-8-171057"
+   "tittel": "På dette dansegulvet oppstår magi",
+   "tid": "2026-12-29T19:41:51+00:00",
+   "lenke": "https://www.ba.no/skipperstuen-har-blitt-en-institusjon-for-unge-og-eldre-med-bade-karaoke-og-tedans/f/80-8-83784"
   },
   {
    "kilde": "BT",
-   "tittel": "Trump hevder Cuba truet amerikansk olje- og gasseksport",
-   "tid": "2026-12-29T11:49:07+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/4EzpMV/trump-hevder-cuba-truet-amerikansk-olje-og-gasseksport?utm_medium=rss"
+   "tittel": "Slår alarm: – Ungene det går ut over",
+   "tid": "2026-12-29T19:39:30+00:00",
+   "lenke": "https://www.bt.no/sport/i/M53lbm/stroemprisene-skaper-problemer-for-idrettslag?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "150 personar evakuerte frå hotell etter propanbrann",
+   "tid": "2026-12-29T19:19:22+00:00",
+   "lenke": "https://www.nrk.no/artikkel/150-personar-evakuerte-fra-hotell-etter-propanbrann-1537199"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Meldt om brann i propantank utenfor hotell i Øygarden",
+   "tid": "2026-12-29T19:12:25+00:00",
+   "lenke": "https://www.ba.no/politiet-brann-i-propantank-pa-hotell/s/80-8-171723"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Tre trafikkuhell i Nordhordland på under ein time",
+   "tid": "2026-12-29T18:29:59+00:00",
+   "lenke": "https://www.nrk.no/artikkel/tre-trafikkuhell-i-nordhordland-pa-under-ein-time-1537195"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Randi har gått 900 mil i år",
+   "tid": "2026-12-29T18:24:17+00:00",
+   "lenke": "https://www.ba.no/randi-har-gatt-900-mil-i-ar/s/80-8-170493"
   },
   {
    "kilde": "BT",
-   "tittel": "Arve hus eller hytte? Sjekk de nye skattereglene som gjelder fra nyttår.",
-   "tid": "2026-12-29T11:22:48+00:00",
-   "lenke": "https://www.bt.no/nyheter/okonomi/i/dJmK8w/arve-hus-eller-hytte-nye-lover-og-regler-fra-1-januar?utm_medium=rss"
+   "tittel": "Fortviler over ny dyrlegevakt",
+   "tid": "2026-12-29T18:18:37+00:00",
+   "lenke": "https://www.bt.no/byliv/i/Lo1bk9/veterinaer-reagerer-paa-bergen-kommunes-fremgangsmaate-i-dyreklinikk-sakene?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Lindvik utklasset konkurrentene i åpningsrennet i hoppuka: – Fullstendig knockout",
+   "tid": "2026-12-29T18:01:33+00:00",
+   "lenke": "https://www.bt.no/sport/i/qORqde/marius-lindvik-vant-aapningsrennet-i-den-tysk-oesterrikske-hoppuka?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Oppgradert snøskredvarsel: Skiløpere advares i Hardanger og på Voss",
+   "tid": "2026-12-29T18:01:21+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/aGWVoa/oppgradert-snoeskredvarsel-skiloepere-advares-i-hardanger-og-paa-voss?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Tre biler i trafikkulykke ved Arnanipatunnelen",
+   "tid": "2026-12-29T17:51:23+00:00",
+   "lenke": "https://www.ba.no/politiet-tre-biler-har-krasjet-i-arnanipatunnelen/s/80-8-171582"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Front mot front i Voss: – Passasjer kjørt til legevakt",
+   "tid": "2026-12-29T17:32:16+00:00",
+   "lenke": "https://www.ba.no/politiet-front-mot-front-pa-voss/s/80-8-171555"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Boktog på Landås: 200 skolebarn bidro til bibliotekflyttingen",
+   "tid": "2026-12-29T17:21:14+00:00",
+   "lenke": "https://www.ba.no/boktog-pa-landas-200-skolebarn-bidro-til-bibliotekflyttingen/v/80-8-162799"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Disse sentrumsgatene skal graves opp: – Fornuftig bruk av bergensernes penger",
+   "tid": "2026-12-29T17:17:01+00:00",
+   "lenke": "https://www.bt.no/byliv/i/Br3QmQ/klostergaten-og-domkirkegaten-skal-graves-opp-i-2027?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Tre singelulykker i Alver: – Tre blir tilsett av helse",
+   "tid": "2026-12-29T17:03:04+00:00",
+   "lenke": "https://www.ba.no/to-ulykker-pa-samme-sted/s/80-8-171558"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "3,7 millioner Teslaer granskes i USA etter klager på dørhåndtak",
+   "tid": "2026-12-29T16:27:21+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/ezPV0a/3-7-millioner-teslaer-granskes-i-usa-etter-klager-paa-doerhaandtak?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "De tok sjansen. Nå prøver de noe helt nytt.",
+   "tid": "2026-12-29T16:24:53+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/wd8qOM/de-tok-sjansen-naa-proever-de-noe-helt-nytt?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Tre vogntog kollidert",
+   "tid": "2026-12-29T15:40:00+00:00",
+   "lenke": "https://www.nrk.no/artikkel/tre-vogntog-kollidert-1537189"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Rosépepper tilbakekalles – kan være giftig",
+   "tid": "2026-12-29T15:29:41+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/Oy3Va3/rosepepper-tilbakekalles-kan-vaere-giftig?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Her går det gale i feiringa: – Ser ein knust pokal i den eine handa",
+   "tid": "2026-12-29T14:23:16+00:00",
+   "lenke": "https://www.nrk.no/artikkel/her-gar-det-gale-i-feiringa-ser-ein-knust-pokal-i-den-eine-handa-1537165"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Pasient ville drepe med barberblad – no er ho dømt",
+   "tid": "2026-12-29T13:28:38+00:00",
+   "lenke": "https://www.nrk.no/artikkel/pasient-ville-drepe-med-barberblad-no-er-ho-domt-1536766"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Død hval skylt på land i Øygarden",
+   "tid": "2026-12-29T12:47:49+00:00",
+   "lenke": "https://www.nrk.no/artikkel/dod-hval-skylt-pa-land-i-oygarden-1537174"
   },
   {
    "kilde": "NRK",
@@ -31,118 +139,10 @@
    "lenke": "https://www.nrk.no/artikkel/slik-blir-veret-nyttarsaftan-1537060"
   },
   {
-   "kilde": "BT",
-   "tittel": "Småbruk med småbarn",
-   "tid": "2026-12-29T11:17:23+00:00",
-   "lenke": "https://www.bt.no/husoghjem/bolig/i/g30Mlk/smaabarnsfamilien-droemte-om-aa-slippe-hamsterhjulet-fant-smaabruk?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Stor test av 26 treningstights: Disse er best i test",
-   "tid": "2026-12-29T11:13:37+00:00",
-   "lenke": "https://www.ba.no/tights/trening/treningstights/test-av-26-treningstights-2026-her-er-vinnerne-i-alle-kategorier/s/80-95-374179"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Strengere regler for solarium – må sjekke alderen hver gang",
-   "tid": "2026-12-29T10:30:30+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/yz7A2R/strengere-regler-for-solarium-maa-sjekke-alderen-hver-gang?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Smalahove-kongen: – Hyttefolk og turister er livsviktige for oss",
-   "tid": "2026-12-29T10:10:00+00:00",
-   "lenke": "https://www.ba.no/smalahove-kongen-hyttefolk-og-turister-er-livsviktige-for-oss/s/80-8-170067"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Kinobilletter burde skrives ut på blå resept",
-   "tid": "2026-12-29T10:01:59+00:00",
-   "lenke": "https://www.bt.no/btmeninger/debatt/i/yz77jE/kino-er-bra-for-den-mentale-helsen-hvorfor-er-det-saa-dyrt?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Stor test av 17 strømpebukser: Disse holder seg oppe uten å rakne",
-   "tid": "2026-12-29T09:16:28+00:00",
-   "lenke": "https://www.ba.no/stromper/strompebukser/best-i-test-strompebukser/test-av-strompebukser-disse-rakner-ikke-og-sklir-ikke-ned/r/80-95-373780"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Slovakisk hockeytalent beklager skrekktakling på nordmann: – Dypt lei meg",
-   "tid": "2026-12-29T08:58:39+00:00",
-   "lenke": "https://www.bt.no/sport/i/KLp5Go/beklager-skrekktaklingen-dypt-lei-meg?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Strengere regler for solarium – må sjekke alderen hver gang",
-   "tid": "2026-12-29T08:26:49+00:00",
-   "lenke": "https://www.ba.no/strengere-regler-for-solarium-ma-sjekke-alderen-hver-gang/s/80-8-170961"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Nyskapte Polymarket-kontoer tjente årslønner på Cuba-angrepet",
-   "tid": "2026-12-29T08:25:02+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/yz7AxE/tjente-aarsloenner-paa-cuba-angrepet?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "BA i pausekonkurransen: – Oi, det var dårlig",
-   "tid": "2026-12-29T08:10:55+00:00",
-   "lenke": "https://www.ba.no/ba-i-pausekonkurransen-oi-det-var-darlig/v/80-8-165229"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Lodd i ambulanse-lotteriet",
-   "tid": "2026-12-29T07:00:00+00:00",
-   "lenke": "https://www.ba.no/lodd-i-ambulanse-lotteriet/o/80-8-170496"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Fryktar råvaremangel i Europa – norsk industri gir full gass",
    "tid": "2026-12-29T06:55:33+00:00",
    "lenke": "https://www.nrk.no/artikkel/fryktar-ravaremangel-i-europa-norsk-industri-gir-full-gass-1536887"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Medaljenes skjulte prislapp",
-   "tid": "2026-12-28T22:31:15+00:00",
-   "lenke": "https://www.ba.no/medaljenes-skjulte-prislapp/s/80-8-164044"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "– Folk prøver å lura til seg julehjelp til fattige",
-   "tid": "2026-12-28T19:56:56+00:00",
-   "lenke": "https://www.nrk.no/artikkel/folk-prover-a-lura-til-seg-julehjelp-til-fattige-1536722"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Elverum tok sin sjette NM-tittel",
-   "tid": "2026-12-28T17:47:17+00:00",
-   "lenke": "https://www.nrk.no/artikkel/elverum-tok-sin-sjette-nm-tittel-1537091"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Bønder må velja om å satsa eller leggja ned – Lina (32) investerer for millionar",
-   "tid": "2026-12-28T16:38:10+00:00",
-   "lenke": "https://www.nrk.no/artikkel/bonder-ma-velja-om-a-satsa-eller-leggja-ned-lina-32-investerer-for-millionar-1535919"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Storma til då bil gjekk i fjorden: – Å komme seg på land der er heilt umogleg",
-   "tid": "2026-12-28T15:27:45+00:00",
-   "lenke": "https://www.nrk.no/artikkel/storma-til-da-bil-gjekk-i-fjorden-a-komme-seg-pa-land-der-er-heilt-umogleg-1537051"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Cubanere i Norge: – Håper ikke menneskeliv går tapt",
-   "tid": "2026-12-28T12:54:49+00:00",
-   "lenke": "https://www.nrk.no/artikkel/cubanere-i-norge-haper-ikke-menneskeliv-gar-tapt-1537064"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Juletrafikken over fjellet – her er det heilt stengt",
-   "tid": "2026-12-28T09:46:02+00:00",
-   "lenke": "https://www.nrk.no/artikkel/juletrafikken-over-fjellet-her-er-det-heilt-stengt-1537052"
   }
  ]
 }
