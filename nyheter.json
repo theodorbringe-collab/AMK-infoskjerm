@@ -1,64 +1,112 @@
 {
  "saker": [
   {
+   "kilde": "BT",
+   "tittel": "Ny forsinkelse for Augebygget etter brannen",
+   "tid": "2026-12-29T12:03:54+00:00",
+   "lenke": "https://www.bt.no/helse/i/Br3QBg/etter-brannen-paa-haukeland-ny-forsinkelse-for-augebygget-flere-tusen-pasienter-blir-rammet?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Kvinne dømt for drapsforsøk på psykiatrisk institusjon",
+   "tid": "2026-12-29T11:57:22+00:00",
+   "lenke": "https://www.ba.no/kvinne-domt-for-drapsforsok-pa-psykiatrisk-institusjon/s/80-8-171057"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Trump hevder Cuba truet amerikansk olje- og gasseksport",
+   "tid": "2026-12-29T11:49:07+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/4EzpMV/trump-hevder-cuba-truet-amerikansk-olje-og-gasseksport?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Arve hus eller hytte? Sjekk de nye skattereglene som gjelder fra nyttår.",
+   "tid": "2026-12-29T11:22:48+00:00",
+   "lenke": "https://www.bt.no/nyheter/okonomi/i/dJmK8w/arve-hus-eller-hytte-nye-lover-og-regler-fra-1-januar?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Slik blir vêret nyttårsaftan",
+   "tid": "2026-12-29T11:21:55+00:00",
+   "lenke": "https://www.nrk.no/artikkel/slik-blir-veret-nyttarsaftan-1537060"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Småbruk med småbarn",
+   "tid": "2026-12-29T11:17:23+00:00",
+   "lenke": "https://www.bt.no/husoghjem/bolig/i/g30Mlk/smaabarnsfamilien-droemte-om-aa-slippe-hamsterhjulet-fant-smaabruk?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Stor test av 26 treningstights: Disse er best i test",
+   "tid": "2026-12-29T11:13:37+00:00",
+   "lenke": "https://www.ba.no/tights/trening/treningstights/test-av-26-treningstights-2026-her-er-vinnerne-i-alle-kategorier/s/80-95-374179"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Strengere regler for solarium – må sjekke alderen hver gang",
+   "tid": "2026-12-29T10:30:30+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/yz7A2R/strengere-regler-for-solarium-maa-sjekke-alderen-hver-gang?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Smalahove-kongen: – Hyttefolk og turister er livsviktige for oss",
+   "tid": "2026-12-29T10:10:00+00:00",
+   "lenke": "https://www.ba.no/smalahove-kongen-hyttefolk-og-turister-er-livsviktige-for-oss/s/80-8-170067"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Kinobilletter burde skrives ut på blå resept",
+   "tid": "2026-12-29T10:01:59+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/yz77jE/kino-er-bra-for-den-mentale-helsen-hvorfor-er-det-saa-dyrt?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Stor test av 17 strømpebukser: Disse holder seg oppe uten å rakne",
+   "tid": "2026-12-29T09:16:28+00:00",
+   "lenke": "https://www.ba.no/stromper/strompebukser/best-i-test-strompebukser/test-av-strompebukser-disse-rakner-ikke-og-sklir-ikke-ned/r/80-95-373780"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slovakisk hockeytalent beklager skrekktakling på nordmann: – Dypt lei meg",
+   "tid": "2026-12-29T08:58:39+00:00",
+   "lenke": "https://www.bt.no/sport/i/KLp5Go/beklager-skrekktaklingen-dypt-lei-meg?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Strengere regler for solarium – må sjekke alderen hver gang",
+   "tid": "2026-12-29T08:26:49+00:00",
+   "lenke": "https://www.ba.no/strengere-regler-for-solarium-ma-sjekke-alderen-hver-gang/s/80-8-170961"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Nyskapte Polymarket-kontoer tjente årslønner på Cuba-angrepet",
+   "tid": "2026-12-29T08:25:02+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/yz7AxE/tjente-aarsloenner-paa-cuba-angrepet?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "BA i pausekonkurransen: – Oi, det var dårlig",
+   "tid": "2026-12-29T08:10:55+00:00",
+   "lenke": "https://www.ba.no/ba-i-pausekonkurransen-oi-det-var-darlig/v/80-8-165229"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Lodd i ambulanse-lotteriet",
+   "tid": "2026-12-29T07:00:00+00:00",
+   "lenke": "https://www.ba.no/lodd-i-ambulanse-lotteriet/o/80-8-170496"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Fryktar råvaremangel i Europa – norsk industri gir full gass",
+   "tid": "2026-12-29T06:55:33+00:00",
+   "lenke": "https://www.nrk.no/artikkel/fryktar-ravaremangel-i-europa-norsk-industri-gir-full-gass-1536887"
+  },
+  {
    "kilde": "BA",
    "tittel": "Medaljenes skjulte prislapp",
    "tid": "2026-12-28T22:31:15+00:00",
    "lenke": "https://www.ba.no/medaljenes-skjulte-prislapp/s/80-8-164044"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Har vært stengt i to år: Sjekk forvandlingen",
-   "tid": "2026-12-28T22:31:13+00:00",
-   "lenke": "https://www.ba.no/na-flytter-350-nye-og-gamle-leietakere-tilbake-i-handelens-og-sjofartens-hus-i-bergen-etter-oppussingen/s/80-8-164866"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Slik blir nyttårsaften 2026",
-   "tid": "2026-12-28T22:30:09+00:00",
-   "lenke": "https://www.ba.no/slik-blir-nyttarsaften-2026/s/80-8-170304"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Ferge mistet redningsflåte på sjøen",
-   "tid": "2026-12-28T21:44:07+00:00",
-   "lenke": "https://www.ba.no/har-mistet-redningsflate-pa-sjoen/s/80-8-170823"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Demonstranter samles over hele verden etter angrepet på Cuba",
-   "tid": "2026-12-28T21:41:02+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/oM6obj/demonstranter-samles-over-hele-verden-etter-angrepet-paa-cuba?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Finlands president: Putin innrømmer at det var en russisk rakett i finsk luftrom",
-   "tid": "2026-12-28T21:40:47+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/j3z5Eo/finlands-president-putin-innroemmer-at-det-var-en-russisk-rakett-i-finsk-luftrom?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Hver bil er verdt millioner. Sjefen fikk sjokk.",
-   "tid": "2026-12-28T20:56:00+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/8PBdAA/brannen-i-bossbiler-i-foerde-man-faar-jo-sjokk?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Sikkerhetsrådet skal ha krisemøte om angrepet på Cuba",
-   "tid": "2026-12-28T20:48:35+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/bkzl2e/sikkerhetsraadet-skal-ha-krisemoete-om-angrepet-paa-cuba?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "– Vi ble litt overkjørt",
-   "tid": "2026-12-28T20:32:27+00:00",
-   "lenke": "https://www.ba.no/vi-blir-litt-overkjort/s/80-8-170763"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Den patriotiske Nordnes-jenten som flyttet til Oslo - helt frivillig",
-   "tid": "2026-12-28T19:59:56+00:00",
-   "lenke": "https://www.ba.no/fhi-direktor-guri-rortveit-fra-nordnes-har-vart-opptatt-av-folkehelse-hele-sin-karriere-na-ma-hun-selv-kutte-i-instituttets-rekker/f/80-8-157914"
   },
   {
    "kilde": "NRK",
@@ -67,52 +115,16 @@
    "lenke": "https://www.nrk.no/artikkel/folk-prover-a-lura-til-seg-julehjelp-til-fattige-1536722"
   },
   {
-   "kilde": "BA",
-   "tittel": "Her har «alle» samme ærend: – Det er minus i kassen",
-   "tid": "2026-12-28T19:32:27+00:00",
-   "lenke": "https://www.ba.no/den-store-byttedagen-pa-lagunen-storsenter-i-bergen-pa-scabal-gar-de-i-minus/s/80-8-170664"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Hvem er Brann-damenes største surrekopp?",
-   "tid": "2026-12-28T19:28:10+00:00",
-   "lenke": "https://www.ba.no/brann-damene-har-karet-hverandre-i-ulike-kategorier/v/80-8-128194"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Kvinne dømt for drapsforsøk og vold mot ansatte",
-   "tid": "2026-12-28T19:22:58+00:00",
-   "lenke": "https://www.bt.no/krim/i/GPQBnm/doemt-til-tvungent-psykisk-helsevern-etter-drapsforsoek?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "UD gjeninnfører reiseadvarsel for Cuba",
-   "tid": "2026-12-28T19:00:36+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/ezPpX4/ud-gjeninnfoerer-reiseadvarsel-for-cuba?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Den unike boligen er tegnet som et tre: – Skaper en fantastisk følelse av ro",
-   "tid": "2026-12-28T18:30:05+00:00",
-   "lenke": "https://www.bt.no/husoghjem/bolig/i/j3z5gn/den-unike-boligen-er-tegnet-som-et-tre-skaper-en-fantastisk-foelelse-av-ro?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Elverum tok sin sjette NM-tittel",
    "tid": "2026-12-28T17:47:17+00:00",
    "lenke": "https://www.nrk.no/artikkel/elverum-tok-sin-sjette-nm-tittel-1537091"
   },
   {
-   "kilde": "BT",
-   "tittel": "Vi vil høre disse sangene igjen og igjen og igjen",
-   "tid": "2026-12-28T17:46:23+00:00",
-   "lenke": "https://www.bt.no/btmeninger/kommentar/i/Vx1BGV/fjorden-baby?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
-   "tittel": "Bønder må velje om å satse eller legge ned – Lina (32) investerer for millionar",
+   "tittel": "Bønder må velja om å satsa eller leggja ned – Lina (32) investerer for millionar",
    "tid": "2026-12-28T16:38:10+00:00",
-   "lenke": "https://www.nrk.no/artikkel/bonder-ma-velje-om-a-satse-eller-legge-ned-lina-32-investerer-for-millionar-1535919"
+   "lenke": "https://www.nrk.no/artikkel/bonder-ma-velja-om-a-satsa-eller-leggja-ned-lina-32-investerer-for-millionar-1535919"
   },
   {
    "kilde": "NRK",
@@ -131,18 +143,6 @@
    "tittel": "Juletrafikken over fjellet – her er det heilt stengt",
    "tid": "2026-12-28T09:46:02+00:00",
    "lenke": "https://www.nrk.no/artikkel/juletrafikken-over-fjellet-her-er-det-heilt-stengt-1537052"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
-   "tid": "2026-12-27T20:37:23+00:00",
-   "lenke": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "No kan ville dyr merke seg sjølve: – Ser eit stort potensial",
-   "tid": "2026-12-27T19:49:25+00:00",
-   "lenke": "https://www.nrk.no/artikkel/no-kan-ville-dyr-merke-seg-sjolve-ser-eit-stort-potensial-1534061"
   }
  ]
 }
