@@ -2,6 +2,60 @@
  "saker": [
   {
    "kilde": "BA",
+   "tittel": "Børsliens deltidsjobb er ikke som alle andre",
+   "tid": "2026-12-29T22:46:08+00:00",
+   "lenke": "https://www.ba.no/borsliens-deltidsjobb-er-ikke-som-alle-andre/s/80-8-134734"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Hun kjøpte huset for 25,7 millioner: Tjente 3.300.000,-",
+   "tid": "2026-12-29T22:45:38+00:00",
+   "lenke": "https://www.ba.no/hun-kjopte-huset-for-25-7-millioner-tjente-3-300-000/s/80-8-163780"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Først smalt det. Så spratt bilen til side. – Ganske stygt",
+   "tid": "2026-12-29T21:58:22+00:00",
+   "lenke": "https://www.ba.no/thomas-tussoy-38-og-familien-havnet-i-en-trafikkulykke-ved-arnanipatunnelen-pa-vei-hjem-fra-visning-i-myrkdalen/s/80-8-171810"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Dette er årets beste produkter",
+   "tid": "2026-12-29T21:39:47+00:00",
+   "lenke": "https://www.ba.no/best-i-test/elektronikk/tester/dette-er-arets-beste-produkter/f/80-95-376417"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Jentene fikk penger på Vipps. Avsender var overgrepsdømt mann.",
+   "tid": "2026-12-29T21:18:51+00:00",
+   "lenke": "https://www.bt.no/krim/i/r8Wx13/jentene-ble-kjent-med-mannen-paa-snapchat-saa-ble-de-med-paa-kjoeretur?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Mehl ser ikke Frp-regjering som aktuelt",
+   "tid": "2026-12-29T21:00:03+00:00",
+   "lenke": "https://www.bt.no/politikk/i/lMzq6L/mehl-ser-ikke-frp-regjering-som-aktuelt?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Harde ord i FNs sikkerhetsråd etter USAs angrep på Cuba",
+   "tid": "2026-12-29T20:59:19+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/g30qbB/harde-ord-i-fns-sikkerhetsraad-etter-usas-angrep-paa-cuba?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slik blir nyttårsaften i Bergen",
+   "tid": "2026-12-29T20:51:16+00:00",
+   "lenke": "https://www.bt.no/byliv/i/M51ya5/slik-blir-nyttaarsaften-i-bergen?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Kommunen vil ufarleggjere døden",
+   "tid": "2026-12-29T19:53:14+00:00",
+   "lenke": "https://www.nrk.no/artikkel/kommunen-vil-ufarleggjere-doden-1535712"
+  },
+  {
+   "kilde": "BA",
    "tittel": "Nokre sekund med «moro» kosta hunden min livet",
    "tid": "2026-12-29T19:46:51+00:00",
    "lenke": "https://www.ba.no/bitta-bothun-bjornsdotter-matte-ta-farvel-med-hunden-sin-etter-ulovleg-fyrverkeri-eg-er-djupt-fortvila/o/80-8-171030"
@@ -26,9 +80,15 @@
   },
   {
    "kilde": "BA",
-   "tittel": "Meldt om brann i propantank utenfor hotell i Øygarden",
+   "tittel": "Resepsjonist oppdaget flammene. Så eksploderte glasset.",
    "tid": "2026-12-29T19:12:25+00:00",
    "lenke": "https://www.ba.no/politiet-brann-i-propantank-pa-hotell/s/80-8-171723"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.",
+   "tid": "2026-12-29T18:36:11+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/PvyVxp/hvordan-kan-man-slutte-aa-overtenke?utm_medium=rss"
   },
   {
    "kilde": "NRK",
@@ -55,64 +115,10 @@
    "lenke": "https://www.bt.no/sport/i/qORqde/marius-lindvik-vant-aapningsrennet-i-den-tysk-oesterrikske-hoppuka?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Oppgradert snøskredvarsel: Skiløpere advares i Hardanger og på Voss",
-   "tid": "2026-12-29T18:01:21+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/aGWVoa/oppgradert-snoeskredvarsel-skiloepere-advares-i-hardanger-og-paa-voss?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Tre biler i trafikkulykke ved Arnanipatunnelen",
-   "tid": "2026-12-29T17:51:23+00:00",
-   "lenke": "https://www.ba.no/politiet-tre-biler-har-krasjet-i-arnanipatunnelen/s/80-8-171582"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Front mot front i Voss: – Passasjer kjørt til legevakt",
-   "tid": "2026-12-29T17:32:16+00:00",
-   "lenke": "https://www.ba.no/politiet-front-mot-front-pa-voss/s/80-8-171555"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Boktog på Landås: 200 skolebarn bidro til bibliotekflyttingen",
-   "tid": "2026-12-29T17:21:14+00:00",
-   "lenke": "https://www.ba.no/boktog-pa-landas-200-skolebarn-bidro-til-bibliotekflyttingen/v/80-8-162799"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Disse sentrumsgatene skal graves opp: – Fornuftig bruk av bergensernes penger",
-   "tid": "2026-12-29T17:17:01+00:00",
-   "lenke": "https://www.bt.no/byliv/i/Br3QmQ/klostergaten-og-domkirkegaten-skal-graves-opp-i-2027?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Tre singelulykker i Alver: – Tre blir tilsett av helse",
-   "tid": "2026-12-29T17:03:04+00:00",
-   "lenke": "https://www.ba.no/to-ulykker-pa-samme-sted/s/80-8-171558"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "3,7 millioner Teslaer granskes i USA etter klager på dørhåndtak",
-   "tid": "2026-12-29T16:27:21+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/ezPV0a/3-7-millioner-teslaer-granskes-i-usa-etter-klager-paa-doerhaandtak?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "De tok sjansen. Nå prøver de noe helt nytt.",
-   "tid": "2026-12-29T16:24:53+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/wd8qOM/de-tok-sjansen-naa-proever-de-noe-helt-nytt?utm_medium=rss"
-  },
-  {
    "kilde": "NRK",
    "tittel": "Tre vogntog kollidert",
    "tid": "2026-12-29T15:40:00+00:00",
    "lenke": "https://www.nrk.no/artikkel/tre-vogntog-kollidert-1537189"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Rosépepper tilbakekalles – kan være giftig",
-   "tid": "2026-12-29T15:29:41+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/Oy3Va3/rosepepper-tilbakekalles-kan-vaere-giftig?utm_medium=rss"
   },
   {
    "kilde": "NRK",
@@ -137,12 +143,6 @@
    "tittel": "Slik blir vêret nyttårsaftan",
    "tid": "2026-12-29T11:21:55+00:00",
    "lenke": "https://www.nrk.no/artikkel/slik-blir-veret-nyttarsaftan-1537060"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Fryktar råvaremangel i Europa – norsk industri gir full gass",
-   "tid": "2026-12-29T06:55:33+00:00",
-   "lenke": "https://www.nrk.no/artikkel/fryktar-ravaremangel-i-europa-norsk-industri-gir-full-gass-1536887"
   }
  ]
 }
