@@ -1,6 +1,84 @@
 {
  "saker": [
   {
+   "kilde": "BT",
+   "tittel": "Klart for kong Haakon VIIIs første nyttårstale",
+   "tid": "2026-12-31T08:59:19+00:00",
+   "lenke": "https://www.bt.no/politikk/i/wd8aa1/klart-for-kong-haakon-viiis-foerste-nyttaarstale?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Beboer kritisk skadet etter voldshendelse på sykehjem",
+   "tid": "2026-12-31T08:42:40+00:00",
+   "lenke": "https://www.ba.no/alvorlig-hendelse-pa-sykehjem/s/80-8-172722"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Alvorleg valdshending på sjukeheim i Bergen – kvinne kritisk skadd",
+   "tid": "2026-12-31T08:41:49+00:00",
+   "lenke": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-kvinne-kritisk-skadd-1537301"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Stortingets visepresident meldte fra om aksjekjøp for sent",
+   "tid": "2026-12-31T08:22:44+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/Pvy77R/stortingets-visepresident-meldte-fra-om-aksjekjoep-for-sent?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Test av Introni Lucera: Kan denne klessteameren erstatte strykejernet?",
+   "tid": "2026-12-31T08:12:47+00:00",
+   "lenke": "https://www.ba.no/introni/introni-lucera/klessteamer/test-av-introni-lucera-klessteamer-kjapp-pa-t-skjorter-sliter-pa-jeans/r/80-95-375265"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Årets sportsnavn: Vi overrasker Beatrice Llano (og tester sleggekasting!)",
+   "tid": "2026-12-31T07:25:59+00:00",
+   "lenke": "https://www.ba.no/arets-sportsnavn-vi-overrasker-beatrice-llano-og-tester-sleggekasting/v/80-8-167224"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "En skjennepreken ble vendepunktet for Beatrice (29): – Det var vondt, men jeg trengte å høre det",
+   "tid": "2026-12-31T07:25:54+00:00",
+   "lenke": "https://www.ba.no/beatrice-llano-er-arets-sportsnavn-i-ba-na-er-jeg-helt-sjokkert/f/80-8-167179"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Såpeglatte vegar i Vestland - her strør gjengen på fotballtur E39",
+   "tid": "2026-12-31T07:07:05+00:00",
+   "lenke": "https://www.nrk.no/artikkel/sapeglatte-vegar-i-vestland-her-stror-gjengen-pa-fotballtur-e39-1537289"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Presten i Corps de Garde",
+   "tid": "2026-12-31T07:00:00+00:00",
+   "lenke": "https://www.ba.no/presten-i-corps-de-garde/o/80-8-171435"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slik blir starten",
+   "tid": "2026-12-31T06:35:19+00:00",
+   "lenke": "https://www.bt.no/vaer/i/8PBnM2/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Advarer bilister: – Skamglatt!",
+   "tid": "2026-12-31T06:12:38+00:00",
+   "lenke": "https://www.bt.no/trafikk/i/z0rajb/advarer-bilister-skamglatt?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Vil erstatte hver tredje nattevakt på sykehjemmene i Bergen",
+   "tid": "2026-12-31T05:07:49+00:00",
+   "lenke": "https://www.bt.no/helse/i/kMJ27v/bergen-kommunen-vil-spare-millioner-paa-erstatte-nattevakter-med-digitalt-tilsyn-paa-sykehjem?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "– Han får ikke lov til å drukne alene",
+   "tid": "2026-12-31T05:04:03+00:00",
+   "lenke": "https://www.bt.no/btmagasinet/i/1v75Xq/stadhavet-rita-og-ole-borgund-reddet-seg-i-land-paa-holme?utm_medium=rss"
+  },
+  {
    "kilde": "BA",
    "tittel": "Avnish (30) kjøpte fastlegepraksis i fjor. Tjente 3,3 millioner: – Ikke lukrativt",
    "tid": "2026-12-30T22:35:00+00:00",
@@ -25,76 +103,10 @@
    "lenke": "https://www.bt.no/utenriks/i/M51OjM/russland-sier-at-vaapenhvilen-er-traadt-i-kraft?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Formsterke Rashford frelste Manchester United i ny seier – straffesituasjoner skapte reaksjoner",
-   "tid": "2026-12-30T21:56:15+00:00",
-   "lenke": "https://www.bt.no/sport/i/vkOaw4/formsterke-rashford-frelste-manchester-united-i-ny-seier-straffesituasjoner-skapte-reaksjoner?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Cuba strammer grepet om regimekritikere",
-   "tid": "2026-12-30T21:55:46+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/wd8aK1/cuba-strammer-grepet-om-regimekritikere?utm_medium=rss"
-  },
-  {
    "kilde": "BA",
    "tittel": "Nå kan du stå på venteliste til flere fastleger samtidig",
    "tid": "2026-12-30T21:37:24+00:00",
    "lenke": "https://www.ba.no/na-kan-du-sta-pa-venteliste-til-flere-fastleger-samtidig-over-9000-ledige-plasser-i-bergen/s/80-8-171900"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Norgespris: – Det var en enkel avgjørelse",
-   "tid": "2026-12-30T21:12:12+00:00",
-   "lenke": "https://www.bt.no/nyheter/okonomi/i/ezPQwO/de-velger-norgespris?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Bussjåfør John (50) fortviler: – Når vi stopper en rute, er det ille",
-   "tid": "2026-12-30T21:08:19+00:00",
-   "lenke": "https://www.ba.no/bussjafor-john-50-fortviler-nar-vi-stopper-en-rute-er-det-ille/s/80-8-172638"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Kjedekollisjon i Åsane: – Før vi visste ordet av det, snurret bilen",
-   "tid": "2026-12-30T20:20:35+00:00",
-   "lenke": "https://www.ba.no/glatt-pa-e39-tre-biler-involvert-i-trafikkuhell-i-asane/s/80-8-172653"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "2026 ga oss en ny bergens­bølge, kråke­sang og en overdose rødt, hvitt og blått",
-   "tid": "2026-12-30T20:18:28+00:00",
-   "lenke": "https://www.bt.no/btmeninger/kommentar/i/0v4qAB/aarsoppsummering-om-harmonien-brann-bergenfest-norge-og-den-nye-bergensboelgen?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Her mener han løsningen ligger for Brann",
-   "tid": "2026-12-30T19:58:43+00:00",
-   "lenke": "https://www.ba.no/her-mener-han-losningen-ligger-for-brann/s/80-8-158301"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Meldingene renner inn: – Klink is!",
-   "tid": "2026-12-30T19:03:23+00:00",
-   "lenke": "https://www.ba.no/meldingene-renner-inn-klink-is/s/80-8-172629"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Ellie (12) er blitt flykunstner: – Broren min er litt sjalu!",
-   "tid": "2026-12-30T18:28:57+00:00",
-   "lenke": "https://www.ba.no/ellie-dyrkorn-halstensgard-er-en-av-32-barn-som-far-tegningen-sin-pa-halen-til-et-norwegian-fly/s/80-8-164596"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Israel planlegger flere hundre nye boliger på den okkuperte Vestbredden",
-   "tid": "2026-12-30T18:02:40+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/z0rnv1/israel-planlegger-flere-hundre-nye-boliger-paa-den-okkuperte-vestbredden?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Svar skyldig",
-   "tid": "2026-12-30T17:32:22+00:00",
-   "lenke": "https://www.bt.no/btmeninger/debatt/i/dJm40J/oeyvind-tror-det-rare-spoersmaalet-reddet-ekteskapet-hans?utm_medium=rss"
   },
   {
    "kilde": "NRK",
@@ -131,18 +143,6 @@
    "tittel": "Tre trafikkuhell i Nordhordland på under ein time",
    "tid": "2026-12-29T18:29:59+00:00",
    "lenke": "https://www.nrk.no/artikkel/tre-trafikkuhell-i-nordhordland-pa-under-ein-time-1537195"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Tre vogntog kollidert",
-   "tid": "2026-12-29T15:40:00+00:00",
-   "lenke": "https://www.nrk.no/artikkel/tre-vogntog-kollidert-1537189"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Her går det gale i feiringa: – Ser ein knust pokal i den eine handa",
-   "tid": "2026-12-29T14:23:16+00:00",
-   "lenke": "https://www.nrk.no/artikkel/her-gar-det-gale-i-feiringa-ser-ein-knust-pokal-i-den-eine-handa-1537165"
   }
  ]
 }
