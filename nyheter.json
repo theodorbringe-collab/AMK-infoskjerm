@@ -1,112 +1,124 @@
 {
  "saker": [
   {
+   "kilde": "BA",
+   "tittel": "Strikker tusenvis av bamser til syke barn: – En skjult helt",
+   "tid": "2026-12-31T17:16:33+00:00",
+   "lenke": "https://www.ba.no/strikker-tusenvis-av-bamser-til-syke-barn-en-skjult-helt/s/80-8-161218"
+  },
+  {
    "kilde": "BT",
-   "tittel": "Klart for kong Haakon VIIIs første nyttårstale",
-   "tid": "2026-12-31T08:59:19+00:00",
-   "lenke": "https://www.bt.no/politikk/i/wd8aa1/klart-for-kong-haakon-viiis-foerste-nyttaarstale?utm_medium=rss"
+   "tittel": "– Rett og slett ubegripelig",
+   "tid": "2026-12-31T17:02:25+00:00",
+   "lenke": "https://www.bt.no/krim/i/7P5gJK/reagerer-paa-at-snapchat-overgripere-ikke-blir-fratatt-kontoen?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slik holder du nyttårs­forsettet når hverdagen kommer",
+   "tid": "2026-12-31T16:53:25+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/0v4P02/slik-holder-du-nyttaarsforsettet-naar-hverdagen-kommer?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slik var 2026: Se blinkskuddene fra året som gikk",
+   "tid": "2026-12-31T16:32:41+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/1vB44Q/bt-fotografenes-beste-bilder-fra-2026?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "Beboer kritisk skadet etter voldshendelse på sykehjem",
-   "tid": "2026-12-31T08:42:40+00:00",
-   "lenke": "https://www.ba.no/alvorlig-hendelse-pa-sykehjem/s/80-8-172722"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Alvorleg valdshending på sjukeheim i Bergen – kvinne kritisk skadd",
-   "tid": "2026-12-31T08:41:49+00:00",
-   "lenke": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-kvinne-kritisk-skadd-1537301"
+   "tittel": "Brannvesenet kommer med en klar beskjed",
+   "tid": "2026-12-31T16:10:15+00:00",
+   "lenke": "https://www.ba.no/brannvesenet-kommer-med-en-klar-beskjed/v/80-8-170952"
   },
   {
    "kilde": "BT",
+   "tittel": "Historien om hvordan jeg fikk de fineste sokkene mine",
+   "tid": "2026-12-31T15:41:58+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/4EzO19/historien-om-hvordan-jeg-fikk-de-fineste-sokkene-mine?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Verden feirer nyttår – største fyrverkeri noensinne i Sydney",
+   "tid": "2026-12-31T15:28:55+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/Vx1Wpr/verden-feirer-nyttaar-stoerste-fyrverkeri-noensinne-i-sydney?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Kulturåret i bilder",
+   "tid": "2026-12-31T14:48:34+00:00",
+   "lenke": "https://www.bt.no/kultur/i/7PKkmv/kulturaaret-i-bilder?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Det sitter i øyet",
+   "tid": "2026-12-31T14:07:00+00:00",
+   "lenke": "https://www.bt.no/amagasinet/i/0v4P3E/hallvar-sagoey-paa-diamantjakt-i-antwerpen?utm_medium=rss"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Klar advarsel før nyttårsfeiringen: – Folk kommer til å skli",
+   "tid": "2026-12-31T13:39:36+00:00",
+   "lenke": "https://www.ba.no/klar-advarsel-for-nyttarsfeiringen-folk-kommer-til-a-skli/s/80-8-172734"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Stolen er blitt et ikon: – De varer i generasjoner",
+   "tid": "2026-12-31T13:31:15+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/8PBewW/stolt-lokal-arv-selv-fyrst-albert-i-monaco-har-en-jaerstol-fra-hjelmeland?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Kvalen som stranda i Øygarden: Framleis ikkje funnen",
+   "tid": "2026-12-31T12:05:27+00:00",
+   "lenke": "https://www.nrk.no/artikkel/kvalen-som-stranda-i-oygarden-framleis-ikkje-funnen-1537323"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Betrygger pårørende: – Dette er et trygt sykehjem",
+   "tid": "2026-12-31T11:55:15+00:00",
+   "lenke": "https://www.ba.no/betrygger-parorende-dette-er-et-trygt-sykehjem/s/80-8-172947"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Desse endringane slår ut i lommeboka di i 2027",
+   "tid": "2026-12-31T10:57:56+00:00",
+   "lenke": "https://www.nrk.no/artikkel/desse-endringane-slar-ut-i-lommeboka-di-i-2027-1536754"
+  },
+  {
+   "kilde": "BA",
+   "tittel": "Ser på mulighetene for Stadion-tak",
+   "tid": "2026-12-31T10:53:07+00:00",
+   "lenke": "https://www.ba.no/ser-pa-mulighetene-for-stadion-tak/s/80-8-172899"
+  },
+  {
+   "kilde": "BA",
    "tittel": "Stortingets visepresident meldte fra om aksjekjøp for sent",
-   "tid": "2026-12-31T08:22:44+00:00",
-   "lenke": "https://www.bt.no/innenriks/i/Pvy77R/stortingets-visepresident-meldte-fra-om-aksjekjoep-for-sent?utm_medium=rss"
+   "tid": "2026-12-31T10:15:26+00:00",
+   "lenke": "https://www.ba.no/stortingets-visepresident-meldte-fra-om-aksjekjop-for-sent/s/80-8-172839"
   },
   {
    "kilde": "BA",
-   "tittel": "Test av Introni Lucera: Kan denne klessteameren erstatte strykejernet?",
-   "tid": "2026-12-31T08:12:47+00:00",
-   "lenke": "https://www.ba.no/introni/introni-lucera/klessteamer/test-av-introni-lucera-klessteamer-kjapp-pa-t-skjorter-sliter-pa-jeans/r/80-95-375265"
+   "tittel": "Beboer i 70-årene er siktet",
+   "tid": "2026-12-31T09:55:29+00:00",
+   "lenke": "https://www.ba.no/beboer-i-70-arene-er-siktet/v/80-8-172818"
   },
   {
    "kilde": "BA",
-   "tittel": "Årets sportsnavn: Vi overrasker Beatrice Llano (og tester sleggekasting!)",
-   "tid": "2026-12-31T07:25:59+00:00",
-   "lenke": "https://www.ba.no/arets-sportsnavn-vi-overrasker-beatrice-llano-og-tester-sleggekasting/v/80-8-167224"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "En skjennepreken ble vendepunktet for Beatrice (29): – Det var vondt, men jeg trengte å høre det",
-   "tid": "2026-12-31T07:25:54+00:00",
-   "lenke": "https://www.ba.no/beatrice-llano-er-arets-sportsnavn-i-ba-na-er-jeg-helt-sjokkert/f/80-8-167179"
+   "tittel": "Over 60 personer har ringt siden i går kveld: – Ta det rolig",
+   "tid": "2026-12-31T09:47:12+00:00",
+   "lenke": "https://www.ba.no/over-60-personer-har-ringt-siden-i-gar-kveld-ta-det-forsiktig/s/80-8-172698"
   },
   {
    "kilde": "NRK",
-   "tittel": "Såpeglatte vegar i Vestland - her strør gjengen på fotballtur E39",
+   "tittel": "Alvorleg valdshending på sjukeheim i Bergen – person sikta for drapsforsøk",
+   "tid": "2026-12-31T08:41:49+00:00",
+   "lenke": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-person-sikta-for-drapsforsok-1537301"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Såpeglatte vegar i Vestland – her strør gjengen på fotballtur E39",
    "tid": "2026-12-31T07:07:05+00:00",
    "lenke": "https://www.nrk.no/artikkel/sapeglatte-vegar-i-vestland-her-stror-gjengen-pa-fotballtur-e39-1537289"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Presten i Corps de Garde",
-   "tid": "2026-12-31T07:00:00+00:00",
-   "lenke": "https://www.ba.no/presten-i-corps-de-garde/o/80-8-171435"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Slik blir starten",
-   "tid": "2026-12-31T06:35:19+00:00",
-   "lenke": "https://www.bt.no/vaer/i/8PBnM2/her-er-julevarselet-dag-for-dag?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Advarer bilister: – Skamglatt!",
-   "tid": "2026-12-31T06:12:38+00:00",
-   "lenke": "https://www.bt.no/trafikk/i/z0rajb/advarer-bilister-skamglatt?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Vil erstatte hver tredje nattevakt på sykehjemmene i Bergen",
-   "tid": "2026-12-31T05:07:49+00:00",
-   "lenke": "https://www.bt.no/helse/i/kMJ27v/bergen-kommunen-vil-spare-millioner-paa-erstatte-nattevakter-med-digitalt-tilsyn-paa-sykehjem?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "– Han får ikke lov til å drukne alene",
-   "tid": "2026-12-31T05:04:03+00:00",
-   "lenke": "https://www.bt.no/btmagasinet/i/1v75Xq/stadhavet-rita-og-ole-borgund-reddet-seg-i-land-paa-holme?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Avnish (30) kjøpte fastlegepraksis i fjor. Tjente 3,3 millioner: – Ikke lukrativt",
-   "tid": "2026-12-30T22:35:00+00:00",
-   "lenke": "https://www.ba.no/avnish-gupta-30-kjopte-fastlegepraksis-i-bergen-i-fjor-tjente-3-3-millioner-ikke-lukrativt/s/80-8-132640"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Benkesliteren Chiesa ble Liverpool-helt – vill snuoperasjon mot Villa",
-   "tid": "2026-12-30T22:26:38+00:00",
-   "lenke": "https://www.bt.no/sport/i/2v3Qj4/benkesliteren-chiesa-ble-liverpool-helt-vill-snuoperasjon-mot-villa?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Henrik hadde skyhøyt Foodora-forbruk: – Jeg måtte roe meg",
-   "tid": "2026-12-30T22:24:45+00:00",
-   "lenke": "https://www.ba.no/henrik-hadde-skyhoyt-foodora-forbruk-jeg-matte-roe-meg/s/80-8-158994"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Russland sier at våpenhvilen er trådt i kraft",
-   "tid": "2026-12-30T21:56:28+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/M51OjM/russland-sier-at-vaapenhvilen-er-traadt-i-kraft?utm_medium=rss"
-  },
-  {
-   "kilde": "BA",
-   "tittel": "Nå kan du stå på venteliste til flere fastleger samtidig",
-   "tid": "2026-12-30T21:37:24+00:00",
-   "lenke": "https://www.ba.no/na-kan-du-sta-pa-venteliste-til-flere-fastleger-samtidig-over-9000-ledige-plasser-i-bergen/s/80-8-171900"
   },
   {
    "kilde": "NRK",
@@ -131,18 +143,6 @@
    "tittel": "Kommunen vil ufarleggjere døden",
    "tid": "2026-12-29T19:53:14+00:00",
    "lenke": "https://www.nrk.no/artikkel/kommunen-vil-ufarleggjere-doden-1535712"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "150 personar evakuerte frå hotell etter propanbrann",
-   "tid": "2026-12-29T19:19:22+00:00",
-   "lenke": "https://www.nrk.no/artikkel/150-personar-evakuerte-fra-hotell-etter-propanbrann-1537199"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Tre trafikkuhell i Nordhordland på under ein time",
-   "tid": "2026-12-29T18:29:59+00:00",
-   "lenke": "https://www.nrk.no/artikkel/tre-trafikkuhell-i-nordhordland-pa-under-ein-time-1537195"
   }
  ]
 }
