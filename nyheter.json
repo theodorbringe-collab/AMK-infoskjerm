@@ -1,100 +1,118 @@
 {
  "saker": [
   {
-   "kilde": "BA",
-   "tittel": "Kroppen sa stopp for stortalentet: – Det er ekkelt",
-   "tid": "2026-12-31T23:07:14+00:00",
-   "lenke": "https://www.ba.no/kroppen-sa-stopp-for-stortalentet-det-er-ekkelt/s/80-8-134857"
+   "kilde": "BT",
+   "tittel": "Vil be om fire ukers fengsling for sykehjemsbeboer som er siktet for drapsforsøk",
+   "tid": "2027-01-01T11:18:11+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/lMzpLo/politiet-om-skadet-kvinne-helsetilstanden-er-forbedret?utm_medium=rss"
   },
   {
    "kilde": "BT",
-   "tittel": "– En «bombe» smeller midt på plassen nå",
-   "tid": "2026-12-31T23:04:35+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/vkO0M5/en-bombe-smeller-midt-paa-plassen-naa?utm_medium=rss"
+   "tittel": "Ti personer fikk øyeskader av nyttårsfyrverkeriet",
+   "tid": "2027-01-01T11:07:58+00:00",
+   "lenke": "https://www.bt.no/hendelser/i/QrxdaV/ti-personer-fikk-oeyeskader-av-nyttaarsfyrverkeriet?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "ChatGPT og Tinder ble redningen for Trygve",
-   "tid": "2026-12-31T23:04:18+00:00",
-   "lenke": "https://www.ba.no/chatgpt-og-tinder-ble-redningen-for-trygve/f/80-8-145015"
+   "tittel": "Travel natt på legevakten: – En pasient hvert fjerde minutt",
+   "tid": "2027-01-01T11:07:08+00:00",
+   "lenke": "https://www.ba.no/travel-natt-pa-legevakten-en-pasient-hvert-fjerde-minutt/s/80-8-173604"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "– Det siste kvarteret før midnatt knep jeg igjen",
+   "tid": "2027-01-01T10:57:46+00:00",
+   "lenke": "https://www.bt.no/innenriks/i/z0rdX5/foedt-ett-minutt-over-midnatt?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "10 personar fekk augeskadar på nyttårsaftan",
+   "tid": "2027-01-01T10:51:04+00:00",
+   "lenke": "https://www.nrk.no/artikkel/10-personar-fekk-augeskadar-pa-nyttarsaftan-1537330"
   },
   {
    "kilde": "BA",
-   "tittel": "Se årets nyttårsbilder!",
-   "tid": "2026-12-31T22:59:37+00:00",
-   "lenke": "https://www.ba.no/se-arets-nyttarsbilder/g/80-8-173412"
+   "tittel": "Meteorologen: – En rolig og fin start på året",
+   "tid": "2027-01-01T10:49:55+00:00",
+   "lenke": "https://www.ba.no/meteorologen-en-rolig-og-fin-start-pa-aret/s/80-8-173544"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Drømmestart! Slik blir helgen.",
+   "tid": "2027-01-01T10:28:16+00:00",
+   "lenke": "https://www.bt.no/vaer/i/Qrxd5R/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Harald vart nyttårsbarn i Vest: – Fekk sjå fyrverkeriet mellom riene",
+   "tid": "2027-01-01T10:05:58+00:00",
+   "lenke": "https://www.nrk.no/artikkel/harald-vart-nyttarsbarn-i-vest-fekk-sja-fyrverkeriet-mellom-riene-1537367"
+  },
+  {
+   "kilde": "NRK",
+   "tittel": "Hektisk nyttårsnatt for politiet: – Ein del har nok ikkje hatt den beste starten på 2027",
+   "tid": "2027-01-01T09:28:22+00:00",
+   "lenke": "https://www.nrk.no/artikkel/hektisk-nyttarsnatt-for-politiet-ein-del-har-nok-ikkje-hatt-den-beste-starten-pa-2027-1537353"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Seniorer i sommersol",
+   "tid": "2027-01-01T09:20:13+00:00",
+   "lenke": "https://www.bt.no/kultur/anmeldelser/i/0v40X0/seniorer-i-sommersol?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "Stålsetter seg: – Forventer at det blir travelt",
-   "tid": "2026-12-31T22:47:56+00:00",
-   "lenke": "https://www.ba.no/stalsetter-seg-forventer-at-det-blir-travelt/s/80-8-173463"
+   "tittel": "Elisabeth (41) støvsugde og vasket på nyttårsaften. Noen timer senere ble årets første bergenser født",
+   "tid": "2027-01-01T09:15:05+00:00",
+   "lenke": "https://www.ba.no/elisabeth-41-stovsugde-og-vasket-pa-nyttarsaften-noen-timer-senere-ble-arets-forste-bergenser-fodt/f/80-8-173553"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "En skole er mer enn et bygg",
+   "tid": "2027-01-01T08:53:12+00:00",
+   "lenke": "https://www.bt.no/btmeninger/debatt/i/Lo117P/en-skole-er-mer-enn-et-bygg?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Amerikanske demokrater gjør seg klare til D-dag: – Blir dramatisk",
+   "tid": "2027-01-01T08:27:43+00:00",
+   "lenke": "https://www.bt.no/utenriks/i/vkO4np/amerikanske-demokrater-gjoer-seg-klare-til-d-dag-blir-dramatisk?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "Her tok det fyr",
-   "tid": "2026-12-31T22:40:42+00:00",
-   "lenke": "https://www.ba.no/df1982193f42d96708fc770db460a3b4/v/80-8-173445"
+   "tittel": "Fysen med Flex: Folk kommer langveis fra for Kebabkongen (6:6)",
+   "tid": "2027-01-01T08:27:09+00:00",
+   "lenke": "https://www.ba.no/fysen-tatiana-miss-tati-palanca-og-flex-besoker-olsvik-kebab-pizza/v/80-8-150382"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Slik blir økonomien din i 2027",
+   "tid": "2027-01-01T08:14:02+00:00",
+   "lenke": "https://www.bt.no/btmeninger/kommentar/i/yz7ArJ/slik-blir-oekonomien-din-i-2027?utm_medium=rss"
   },
   {
    "kilde": "BA",
-   "tittel": "Kontainer-brann ved Kirkevoll skole slukket",
-   "tid": "2026-12-31T22:22:37+00:00",
-   "lenke": "https://www.ba.no/kontainer-brann-pa-kirkevoll-skole/s/80-8-173418"
+   "tittel": "Er du like god på flagg som Brann-spiller Tomine Svendheim?",
+   "tid": "2027-01-01T08:12:43+00:00",
+   "lenke": "https://www.ba.no/er-du-like-god-pa-flagg-som-brann-spiller-tomine-svendheim/v/80-8-124497"
   },
   {
    "kilde": "BA",
-   "tittel": "Mann skal ha blottet seg i sentrum",
-   "tid": "2026-12-31T21:54:38+00:00",
-   "lenke": "https://www.ba.no/mann-skal-ha-blottet-seg-i-sentrum/s/80-8-173385"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Her feirer verdens skarpeste hoder nyåret i Bergen",
-   "tid": "2026-12-31T21:48:16+00:00",
-   "lenke": "https://www.bt.no/byliv/i/aGWgRO/her-feirer-verdens-skarpeste-hoder-nyaaret-i-bergen?utm_medium=rss"
+   "tittel": "Travel nyttårsnatt for politiet: – Vi har ti personer i kjelleren",
+   "tid": "2027-01-01T06:19:26+00:00",
+   "lenke": "https://www.ba.no/travel-nyttarsnatt-for-politiet-vi-har-ti-personer-i-kjelleren/s/80-8-173520"
   },
   {
    "kilde": "BA",
-   "tittel": "Mann i 50-årene skal ha blitt slått i hodet med en flaske",
-   "tid": "2026-12-31T21:06:53+00:00",
-   "lenke": "https://www.ba.no/person-skal-ha-blitt-slatt-i-hodet-med-en-flaske-i-byparken/s/80-8-173310"
+   "tittel": "– Var ufin mot kvinnelig taxisjåfør",
+   "tid": "2027-01-01T05:57:22+00:00",
+   "lenke": "https://www.ba.no/var-ufin-mot-kvinnelig-taxisjafor/s/80-8-173538"
   },
   {
-   "kilde": "BT",
-   "tittel": "– Veldig sosialt for hunder og for mennesker",
-   "tid": "2026-12-31T20:28:05+00:00",
-   "lenke": "https://www.bt.no/byliv/i/Oy3w9O/hunder-og-hundeiere-soeker-tilflukt-fra-fyrverkeri-paa-flyplasshotell?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Mindre formalitet og mer føleri",
-   "tid": "2026-12-31T20:18:22+00:00",
-   "lenke": "https://www.bt.no/btmeninger/kommentar/i/4EzyKE/nyttaarstalen-til-kong-haakon?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Ukraina: Tre sivile drept etter våpenhvilen",
-   "tid": "2026-12-31T19:00:04+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/aGWgEE/ukraina-tre-sivile-drept-etter-vaapenhvilen?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "– Rett og slett ubegripelig",
-   "tid": "2026-12-31T17:02:25+00:00",
-   "lenke": "https://www.bt.no/krim/i/7P5gJK/reagerer-paa-at-snapchat-overgripere-ikke-blir-fratatt-kontoen?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Slik holder du nyttårs­forsettet når hverdagen kommer",
-   "tid": "2026-12-31T16:53:25+00:00",
-   "lenke": "https://www.bt.no/utenriks/i/0v4P02/slik-holder-du-nyttaarsforsettet-naar-hverdagen-kommer?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Slik var 2026: Se blinkskuddene fra året som gikk",
-   "tid": "2026-12-31T16:32:41+00:00",
-   "lenke": "https://www.bt.no/hendelser/i/1vB44Q/bt-fotografenes-beste-bilder-fra-2026?utm_medium=rss"
+   "kilde": "BA",
+   "tittel": "Skjøt opp raketter fra Den blå steinen",
+   "tid": "2027-01-01T05:33:22+00:00",
+   "lenke": "https://www.ba.no/skjot-opp-raketter-fra-den-bla-steinen/s/80-8-173523"
   },
   {
    "kilde": "NRK",
@@ -125,24 +143,6 @@
    "tittel": "Stranda kval i Øygarden – har slite seg",
    "tid": "2026-12-30T17:10:09+00:00",
    "lenke": "https://www.nrk.no/artikkel/stranda-kval-i-oygarden-har-slite-seg-1537269"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Fann plasttau i endetarmen på den døde kvalen",
-   "tid": "2026-12-30T11:10:30+00:00",
-   "lenke": "https://www.nrk.no/artikkel/fann-plasttau-i-endetarmen-pa-den-dode-kvalen-1537233"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Mista bygget hun har drevet i snart 30 år: – Det er veldig, veldig synd",
-   "tid": "2026-12-30T04:32:03+00:00",
-   "lenke": "https://www.nrk.no/artikkel/mista-bygget-hun-har-drevet-i-snart-30-ar-det-er-veldig-veldig-synd-1537207"
-  },
-  {
-   "kilde": "NRK",
-   "tittel": "Kommunen vil ufarleggjere døden",
-   "tid": "2026-12-29T19:53:14+00:00",
-   "lenke": "https://www.nrk.no/artikkel/kommunen-vil-ufarleggjere-doden-1535712"
   }
  ]
 }
