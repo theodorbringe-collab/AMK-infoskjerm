@@ -1,6 +1,24 @@
 {
  "saker": [
   {
+   "kilde": "BA",
+   "tittel": "Det beste nyttårsforsettet",
+   "tid": "2027-01-02T07:00:00+00:00",
+   "lenke": "https://www.ba.no/det-beste-nyttarsforsettet/o/80-8-171441"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Denne skolen skiller seg fra nesten alle i Bergen",
+   "tid": "2027-01-02T06:15:05+00:00",
+   "lenke": "https://www.bt.no/btmagasinet/i/VgdB36/hege-fra-os-er-laerer-i-finland-der-er-tilfluktsrom-lovpaalagt?utm_medium=rss"
+  },
+  {
+   "kilde": "BT",
+   "tittel": "Nytt varsel: Så kaldt skal det bli",
+   "tid": "2027-01-02T05:32:34+00:00",
+   "lenke": "https://www.bt.no/vaer/i/3B6lKP/her-er-julevarselet-dag-for-dag?utm_medium=rss"
+  },
+  {
    "kilde": "BT",
    "tittel": "USA og Israel har angrepet Iran – eksplosjoner i mange byer",
    "tid": "2027-01-01T22:52:30+00:00",
@@ -43,12 +61,6 @@
    "lenke": "https://www.bt.no/innenriks/i/nLw8Bo/jan-vokste-opp-uten-aa-vite-hvem-han-var?utm_medium=rss"
   },
   {
-   "kilde": "BT",
-   "tittel": "Listhaug om nyttårstalen: – Ikke et ord om innvandring og integrering",
-   "tid": "2027-01-01T20:29:31+00:00",
-   "lenke": "https://www.bt.no/politikk/i/Lo1vAq/listhaug-om-nyttaarstalen-ikke-et-ord-om-innvandring-og-integrering?utm_medium=rss"
-  },
-  {
    "kilde": "BA",
    "tittel": "Byrådet lovte økt renhold. På årets første dag lå det 41 sprøyter i narkotunnelen.",
    "tid": "2027-01-01T20:17:50+00:00",
@@ -73,12 +85,6 @@
    "lenke": "https://www.ba.no/massasje/flowlife/massasjepute/denne-massasjeputen-har-fatt-fast-plass-i-sofaen/r/80-95-381567"
   },
   {
-   "kilde": "BA",
-   "tittel": "Innbrudd på Nygårdshøyden: – Fant mistenkte inne i bygget",
-   "tid": "2027-01-01T19:12:09+00:00",
-   "lenke": "https://www.ba.no/innbrudd-pa-nygardshoyden-fant-mistenkte-inne-i-bygget/s/80-8-174123"
-  },
-  {
    "kilde": "BT",
    "tittel": "Støres med helsebudskap i nyttårstalen: – Dette må vi gjøre noe med",
    "tid": "2027-01-01T18:45:10+00:00",
@@ -89,12 +95,6 @@
    "tittel": "Slik så sentrum ut dagen derpå",
    "tid": "2027-01-01T18:41:25+00:00",
    "lenke": "https://www.bt.no/byliv/i/Br3Ao0/forsoepling-og-knuste-flasker-dagen-derpaa-nyttaarsaften-i-bergen?utm_medium=rss"
-  },
-  {
-   "kilde": "BT",
-   "tittel": "Hva funker når verden går av hengslene? Leppestift og Jane Austen.",
-   "tid": "2027-01-01T18:12:32+00:00",
-   "lenke": "https://www.bt.no/btmeninger/kommentar/i/Xo6O3b/hva-funker-naar-verden-gaar-av-hengslene-leppestift-og-jane-austen?utm_medium=rss"
   },
   {
    "kilde": "NRK",
